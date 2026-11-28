@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <!-- Filtro de Tráfico Interno (Capa 1: ?soy_erik=1 / localhost / localStorage) -->
+  <script id="ew-internal-filter">
+    (function() {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik');
+        if (mode === '1') { localStorage.setItem('ew_ignore_analytics', '1'); }
+        else if (mode === '0') { localStorage.removeItem('ew_ignore_analytics'); }
+        if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' || localStorage.getItem('ew_ignore_analytics') === '1') {
+          window._ewIgnoreAnalytics = true;
+          window['ga-disable-G-KWD0WYVK4J'] = true;
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Excursión a Ischigualasto y Talampaya desde San Juan</title>
+  <meta name="description" content="Reservá la excursión full day a Ischigualasto (Valle de la Luna) y Talampaya desde San Juan. Retiro por hotel, guía local, horarios y tarifa $115.000.">
+  <link rel="canonical" href="https://erikwebsite.com/demos/agencia-viajes/san-juan/ischigualasto-talampaya/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://erikwebsite.com/demos/agencia-viajes/san-juan/ischigualasto-talampaya/">
+  <meta property="og:title" content="Excursión a Ischigualasto y Talampaya desde San Juan">
+  <meta property="og:description" content="Itinerario completo hora por hora, qué incluye, recomendaciones y reserva por WhatsApp para visitar Ischigualasto y Talampaya en el día.">
+  <meta property="og:image" content="https://erikwebsite.com/images/turismo/ischigualasto.webp">
+  <meta property="og:locale" content="es_AR">
+
+  <!-- Google Tag GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWD0WYVK4J"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (!window._ewIgnoreAnalytics) { gtag('js', new Date()); gtag('config', 'G-KWD0WYVK4J'); }
+  </script>
+
+  <!-- Meta Pixel -->
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1143177121539028');
+    if (!window._ewIgnoreAnalytics) fbq('track', 'PageView');
+  </script>
+
+  <!-- Tipografía Editorial Cálida -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/src/styles/main.css">
+  <link rel="stylesheet" href="../../turismo.css">
+
+  <!-- Datos Estructurados Schema.org: TouristTrip + Offer + BreadcrumbList + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TouristTrip",
+        "name": "Excursión a Ischigualasto y Talampaya en un Día desde San Juan",
+        "description": "Excursión full day de 14 horas saliendo desde hoteles céntricos de San Juan Capital para recorrer el Parque Provincial Ischigualasto (Valle de la Luna) y el Parque Nacional Talampaya.",
+        "touristType": ["Familias", "Parejas", "Viajeros de naturaleza"],
+        "provider": {
+          "@type": "TravelAgency",
+          "name": "Andes & Mundo Viajes",
+          "url": "https://erikwebsite.com/demos/agencia-viajes/"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "115000",
+          "priceCurrency": "ARS",
+          "availability": "https://schema.org/InStock",
+          "url": "https://erikwebsite.com/demos/agencia-viajes/san-juan/ischigualasto-talampaya/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://erikwebsite.com/demos/agencia-viajes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Viví San Juan",
+            "item": "https://erikwebsite.com/demos/agencia-viajes/san-juan/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Ischigualasto y Talampaya",
+            "item": "https://erikwebsite.com/demos/agencia-viajes/san-juan/ischigualasto-talampaya/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Las entradas a los parques Ischigualasto y Talampaya están incluidas en la tarifa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Los tickets de ingreso a los parques y el servicio interno de combis del Cañón de Talampaya se abonan directo en boletería el día de la excursión, ya que varían según seas residente argentino, jubilado, estudiante o extranjero."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Es una excursión apta para niños o adultos mayores?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. La mayor parte del recorrido dentro de ambos parques se hace en vehículo con paradas cortas y planas para sacar fotos y escuchar al guía. No requiere exigencia física alta."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué pasa si el clima impide el ingreso a alguno de los parques?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Si las autoridades de parques cierran los circuitos por lluvia intensa o viento Zonda, reprogramamos tu salida sin costo para otro día o reintegramos el 100% de la seña."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="bg-[#FAF8F5] text-[#1C1917] flex flex-col min-h-screen has-mobile-dock selection:bg-[#C4532E] selection:text-white">
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1143177121539028&ev=PageView&noscript=1" alt=""></noscript>
+
+  <!-- Barra superior de Demo Erik Website -->
+  <aside aria-label="Aviso de demo interactiva" class="bg-[#1C1917] text-[#E6DDD0] text-[11px] sm:text-xs border-b border-white/10 sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-[#C4532E]"></span>
+        <span class="font-semibold text-white">Demo Boutique para Agencias de Viajes</span>
+        <span class="hidden md:inline text-[#A8A29E]">• Ejemplo de ficha de excursión receptiva completa</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="/demos/agencia-viajes/#propuesta-erik-agencias" class="text-emerald-400 hover:text-emerald-300 font-bold underline">
+          Ver inversión y mantenimiento
+        </a>
+        <a href="/" class="px-2.5 py-1 rounded-md bg-white/10 hover:bg-white/20 text-white font-semibold transition-colors">
+          Volver a Erik Website
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Header Principal -->
+  <header class="bg-[#FAF8F5]/95 backdrop-blur-md border-b border-[#E6DDD0] sticky top-[36px] sm:top-[38px] z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <a href="/demos/agencia-viajes/" class="flex items-center gap-3 group">
+        <span class="w-9 h-9 rounded-full bg-[#1E4635] text-[#FAF8F5] flex items-center justify-center font-serif-editorial font-bold text-base shrink-0">AM</span>
+        <div class="flex flex-col leading-tight">
+          <span class="font-serif-editorial font-bold text-lg sm:text-xl text-[#1C1917] tracking-tight">Andes &amp; Mundo</span>
+          <span class="text-[10px] uppercase tracking-[0.18em] text-[#57534E] font-semibold">Viajes &amp; Experiencias · San Juan</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-7 text-sm font-medium text-[#44403C]">
+        <a href="/demos/agencia-viajes/" class="hover:text-[#C4532E] transition-colors">Inicio</a>
+        <a href="/demos/agencia-viajes/san-juan/" class="text-[#C4532E] font-semibold">Viví San Juan</a>
+        <a href="/demos/agencia-viajes/argentina/" class="hover:text-[#C4532E] transition-colors">Argentina</a>
+        <a href="/demos/agencia-viajes/internacional/" class="hover:text-[#C4532E] transition-colors">Internacional</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <a href="#am-booking-widget" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-full am-btn-primary text-xs font-bold shadow-sm">
+          <span>Reservar excursión</span>
+        </a>
+        <button id="am-mobile-menu-btn" type="button" aria-expanded="false" aria-controls="am-mobile-menu" aria-label="Abrir menú" class="lg:hidden w-11 h-11 rounded-full border border-[#E6DDD0] bg-white flex items-center justify-center text-[#1C1917] cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="am-mobile-menu" aria-label="Navegación móvil" class="hidden lg:hidden bg-white border-t border-[#E6DDD0] px-4 py-4 space-y-2 text-sm font-semibold text-[#1C1917] shadow-lg">
+      <a href="/demos/agencia-viajes/" class="block px-3 py-2.5 rounded-xl hover:bg-[#FAF8F5]">Inicio</a>
+      <a href="/demos/agencia-viajes/san-juan/" class="block px-3 py-2.5 rounded-xl bg-[#FAF8F5] text-[#C4532E]">Viví San Juan (Receptivo)</a>
+      <a href="/demos/agencia-viajes/argentina/" class="block px-3 py-2.5 rounded-xl hover:bg-[#FAF8F5]">Destinos de Argentina</a>
+      <a href="/demos/agencia-viajes/internacional/" class="block px-3 py-2.5 rounded-xl hover:bg-[#FAF8F5]">Internacional</a>
+    </nav>
+  </header>
+
+  <main class="flex-grow">
+    <!-- Encabezado y Breadcrumb -->
+    <section class="pt-8 pb-6 px-4 sm:px-6 bg-[#FAF8F5]">
+      <div class="max-w-7xl mx-auto">
+        <nav aria-label="Ruta de navegación" class="flex flex-wrap items-center gap-2 text-xs text-[#57534E] mb-4 font-medium">
+          <a href="/demos/agencia-viajes/" class="hover:text-[#C4532E]">Inicio</a>
+          <span aria-hidden="true">/</span>
+          <a href="/demos/agencia-viajes/san-juan/" class="hover:text-[#C4532E]">Viví San Juan</a>
+          <span aria-hidden="true">/</span>
+          <span class="text-[#1C1917] font-semibold">Ischigualasto y Talampaya</span>
+        </nav>
+
+        <div class="flex flex-wrap items-center gap-2 mb-3">
+          <span class="px-3 py-1 rounded-full bg-[#1E4635] text-white text-[11px] font-bold">Patrimonio Mundial UNESCO</span>
+          <span class="px-3 py-1 rounded-full bg-[#F3EDE4] border border-[#E6DDD0] text-[#57534E] text-[11px] font-semibold">Full Day · 14 horas</span>
+          <span class="px-3 py-1 rounded-full bg-[#F3EDE4] border border-[#E6DDD0] text-[#57534E] text-[11px] font-semibold">Retiro por tu hotel</span>
+        </div>
+
+        <h1 class="font-serif-editorial text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#1C1917] tracking-tight leading-[1.1] max-w-4xl mb-4">
+          Excursión a Ischigualasto y Talampaya en un Día desde San Juan
+        </h1>
+
+        <p class="text-sm sm:text-base text-[#57534E] leading-relaxed max-w-3xl">
+          Recorré en una sola jornada organizada los dos parques geológicos más impactantes de Sudamérica: el Parque Provincial Ischigualasto (Valle de la Luna) en San Juan y los paredones rojizos del Parque Nacional Talampaya en La Rioja, con traslado desde tu hotel y guía acompañante.
+        </p>
+      </div>
+    </section>
+
+    <!-- Layout Principal: 8 cols Contenido + Galería | 4 cols Barra Lateral Sticky -->
+    <section class="pb-16 sm:pb-24 px-4 sm:px-6 bg-[#FAF8F5]">
+      <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+
+        <!-- COLUMNA IZQUIERDA (8 cols): Galería + Detalle + Itinerario + Incluye + Tips + FAQs -->
+        <div class="lg:col-span-8 space-y-10">
+
+          <!-- Galería Interactiva de Fotos -->
+          <div class="space-y-3">
+            <figure class="relative rounded-3xl overflow-hidden aspect-[16/10] bg-[#1C1917] border border-[#E6DDD0] shadow-sm">
+              <img id="am-gallery-main"
+                   src="/images/turismo/ischigualasto.webp"
+                   alt="Formación geológica El Hongo en Parque Provincial Ischigualasto, San Juan"
+                   fetchpriority="high"
+                   width="1200" height="750"
+                   class="w-full h-full object-cover">
+              <figcaption id="am-gallery-caption" class="absolute bottom-3 left-3 right-3 sm:right-auto px-3.5 py-2 rounded-xl bg-black/70 backdrop-blur-sm text-white text-xs font-medium">
+                Formación geológica El Hongo en Parque Provincial Ischigualasto, San Juan
+              </figcaption>
+            </figure>
+
+            <div class="grid grid-cols-4 gap-2.5 sm:gap-3">
+              <button type="button" data-gallery-thumb data-src="/images/turismo/ischigualasto.webp" data-alt="Formación geológica El Hongo en Parque Provincial Ischigualasto, San Juan" class="rounded-2xl overflow-hidden aspect-[16/10] ring-2 ring-[#C4532E] opacity-100 transition-all cursor-pointer">
+                <img src="/images/turismo/ischigualasto.webp" alt="Miniatura Ischigualasto" loading="lazy" decoding="async" width="300" height="188" class="w-full h-full object-cover">
+              </button>
+              <button type="button" data-gallery-thumb data-src="/images/turismo/talampaya.webp" data-alt="Paredones rojos de 150 metros en el Cañón de Talampaya, La Rioja" class="rounded-2xl overflow-hidden aspect-[16/10] opacity-70 hover:opacity-100 transition-all cursor-pointer">
+                <img src="/images/turismo/talampaya.webp" alt="Miniatura Cañón de Talampaya" loading="lazy" decoding="async" width="300" height="188" class="w-full h-full object-cover">
+              </button>
+              <button type="button" data-gallery-thumb data-src="/images/turismo/hero-cordillera.webp" data-alt="Paisajes de ruta precordillerana camino a Valle Fértil en San Juan" class="rounded-2xl overflow-hidden aspect-[16/10] opacity-70 hover:opacity-100 transition-all cursor-pointer">
+                <img src="/images/turismo/hero-cordillera.webp" alt="Miniatura paisajes de San Juan" loading="lazy" decoding="async" width="300" height="188" class="w-full h-full object-cover">
+              </button>
+              <button type="button" data-gallery-thumb data-src="/images/turismo/diques-sanjuan.webp" data-alt="Espejos de agua y montañas sanjuaninas en el circuito de regreso" class="rounded-2xl overflow-hidden aspect-[16/10] opacity-70 hover:opacity-100 transition-all cursor-pointer">
+                <img src="/images/turismo/diques-sanjuan.webp" alt="Miniatura diques de San Juan" loading="lazy" decoding="async" width="300" height="188" class="w-full h-full object-cover">
+              </button>
+            </div>
+          </div>
+
+          <!-- Datos Rápidos en 4 Tarjetas -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div class="p-4 rounded-2xl bg-white border border-[#E6DDD0]">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-[#78716C] block">Duración</span>
+              <strong class="text-sm font-bold text-[#1C1917] mt-0.5 block">14 horas aprox.</strong>
+            </div>
+            <div class="p-4 rounded-2xl bg-white border border-[#E6DDD0]">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-[#78716C] block">Salida</span>
+              <strong class="text-sm font-bold text-[#1C1917] mt-0.5 block">06:45 hs (Hotel)</strong>
+            </div>
+            <div class="p-4 rounded-2xl bg-white border border-[#E6DDD0]">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-[#78716C] block">Recorrido total</span>
+              <strong class="text-sm font-bold text-[#1C1917] mt-0.5 block">730 km ida y vuelta</strong>
+            </div>
+            <div class="p-4 rounded-2xl bg-white border border-[#E6DDD0]">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-[#78716C] block">Dificultad</span>
+              <strong class="text-sm font-bold text-[#1C1917] mt-0.5 block">Baja (familiar)</strong>
+            </div>
+          </div>
+
+          <!-- Descripción Editorial Rica -->
+          <div class="bg-white rounded-3xl border border-[#E6DDD0] p-6 sm:p-8 space-y-4">
+            <h2 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#1C1917]">
+              Cómo es vivir el Valle de la Luna y Talampaya en un solo día
+            </h2>
+            <p class="text-sm sm:text-base text-[#44403C] leading-relaxed">
+              Ischigualasto guarda la secuencia completa del período Triásico en un paisaje lunar único en el mundo: en 40 kilómetros de circuito interno vas a caminar junto a geoformas talladas por el viento durante 230 millones de años como <strong>El Gusano, el Valle Pintado, la Cancha de Bochas, el Submarino y El Hongo</strong>, además de recorrer el Museo de Ciencias Naturales Dr. William Sill.
+            </p>
+            <p class="text-sm sm:text-base text-[#44403C] leading-relaxed">
+              Después del almuerzo regional, cruzamos el límite provincial hacia La Rioja para ingresar al <strong>Cañón de Talampaya</strong>, donde acantilados de arenisca roja de hasta 150 metros enmarcan petroglifos milenarios y el Jardín Botánico natural. Hacer ambos parques con nuestra operación coordinada evita tiempos muertos en filas y te permite aprovechar la luz de la tarde sobre los paredones rojos.
+            </p>
+          </div>
+
+          <!-- Itinerario Hora por Hora (Acordeón Nativo) -->
+          <div class="bg-white rounded-3xl border border-[#E6DDD0] p-6 sm:p-8">
+            <div class="mb-6">
+              <span class="text-xs font-bold uppercase tracking-[0.18em] text-[#C4532E]">Cronograma estimado</span>
+              <h2 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#1C1917] mt-1">
+                Itinerario hora por hora
+              </h2>
+            </div>
+
+            <div>
+              <details class="am-accordion" open>
+                <summary class="text-sm sm:text-base font-semibold text-[#1C1917]">06:45 hs — Retiro por tu hotel en San Juan y ruta hacia Valle Fértil</summary>
+                <div class="pb-5 pl-7 text-sm text-[#57534E] leading-relaxed">
+                  Pasamos a buscarte por hoteles céntricos de San Juan Capital en unidad habilitada. Tomamos la Ruta Nacional 141 atravesando Caucete, la Cuesta de las Vacas y el paisaje serrano de Valle Fértil, con parada técnica para café y sanitarios antes de llegar al parque.
+                </div>
+              </details>
+              <details class="am-accordion" open>
+                <summary class="text-sm sm:text-base font-semibold text-[#1C1917]">10:30 hs — Circuito completo en Parque Provincial Ischigualasto</summary>
+                <div class="pb-5 pl-7 text-sm text-[#57534E] leading-relaxed">
+                  Ingreso al circuito tradicional guiado de 3 horas con cinco estaciones: El Gusano, Valle Pintado, Cancha de Bochas, El Submarino y El Hongo frente a las Barrancas Coloradas. Al cierre, visita al Centro de Interpretación paleontológico.
+                </div>
+              </details>
+              <details class="am-accordion">
+                <summary class="text-sm sm:text-base font-semibold text-[#1C1917]">13:30 hs — Tiempo libre para almuerzo regional</summary>
+                <div class="pb-5 pl-7 text-sm text-[#57534E] leading-relaxed">
+                  Pausa para almorzar en el parador del parque o en la zona de Villa Unión / Talampaya (empanadas, chivito o menú liviano a elección; también podés traer tu propia vianda).
+                </div>
+              </details>
+              <details class="am-accordion">
+                <summary class="text-sm sm:text-base font-semibold text-[#1C1917]">15:00 hs — Excursión al Cañón de Talampaya (La Rioja)</summary>
+                <div class="pb-5 pl-7 text-sm text-[#57534E] leading-relaxed">
+                  Recorrido interno de 2 horas y media por las cuatro estaciones del cañón: Petroglifos, Jardín Botánico, La Catedral Gótica y El Monje, aprovechando el sol de la tarde que enciende el rojo intenso de la piedra.
+                </div>
+              </details>
+              <details class="am-accordion">
+                <summary class="text-sm sm:text-base font-semibold text-[#1C1917]">18:00 a 21:00 hs — Regreso panorámico a San Juan Capital</summary>
+                <div class="pb-5 pl-7 text-sm text-[#57534E] leading-relaxed">
+                  Emprendemos el retorno directo por la Ruta 150 y Ruta 40 (pasando por Jáchal y el Dique Cuesta del Viento a la distancia) para dejarte nuevamente en la puerta de tu alojamiento alrededor de las 21:00 hs.
+                </div>
+              </details>
+            </div>
+          </div>
+
+          <!-- Qué Incluye vs Qué No Incluye -->
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div class="p-6 sm:p-7 rounded-3xl bg-white border border-[#E6DDD0]">
+              <h2 class="font-serif-editorial text-xl font-semibold text-[#1E4635] mb-4">Qué incluye esta excursión</h2>
+              <ul class="space-y-3 text-xs sm:text-sm text-[#44403C]">
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-[#1E4635] shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>Traslado ida y vuelta desde hoteles céntricos de San Juan Capital.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-[#1E4635] shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>Vehículo turístico habilitado con aire acondicionado, seguro y chofer profesional.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-[#1E4635] shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>Guía coordinador local durante toda la jornada y asistencia en boleterías.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-[#1E4635] shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>Circuito vehicular interno completo dentro de Ischigualasto.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="p-6 sm:p-7 rounded-3xl bg-[#F3EDE4]/70 border border-[#E6DDD0]">
+              <h2 class="font-serif-editorial text-xl font-semibold text-[#1C1917] mb-4">Qué no incluye</h2>
+              <ul class="space-y-3 text-xs sm:text-sm text-[#57534E]">
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-[#C4532E] shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                  <span>Ticket de ingreso al Parque Provincial Ischigualasto (se abona en boletería).</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-[#C4532E] shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                  <span>Entrada a Parque Nacional Talampaya y servicio concesionado de combis internas.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-[#C4532E] shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                  <span>Almuerzo, bebidas y comidas personales en ruta.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-[#C4532E] shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                  <span>Propinas voluntarias para guías de parque.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Recomendaciones prácticas -->
+          <div class="p-6 sm:p-8 rounded-3xl bg-white border border-[#E6DDD0]">
+            <span class="text-xs font-bold uppercase tracking-[0.18em] text-[#1E4635]">Consejos de nuestros guías</span>
+            <h2 class="font-serif-editorial text-2xl font-semibold text-[#1C1917] mt-1 mb-5">Qué llevar para disfrutar el día al máximo</h2>
+            <div class="grid sm:grid-cols-2 gap-4 text-xs sm:text-sm text-[#44403C]">
+              <div class="p-4 rounded-2xl bg-[#FAF8F5] border border-[#E6DDD0]">
+                <strong class="block text-[#1C1917] mb-1">Ropa en capas y calzado cómodo</strong>
+                <span>La mañana en San Juan suele ser fresca y al mediodía hace calor seco. Traé zapatillas cerradas, gorra y anteojos de sol.</span>
+              </div>
+              <div class="p-4 rounded-2xl bg-[#FAF8F5] border border-[#E6DDD0]">
+                <strong class="block text-[#1C1917] mb-1">DNI físico y agua personal</strong>
+                <span>Llevá tu DNI (o carnet de jubilado/estudiante) para acceder a las tarifas bonificadas de ambos parques, más 1,5 litros de agua y protector solar.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Preguntas Frecuentes (Paridad 1:1 con FAQPage) -->
+          <div class="bg-white rounded-3xl border border-[#E6DDD0] p-6 sm:p-8">
+            <h2 class="font-serif-editorial text-2xl font-semibold text-[#1C1917] mb-5">Preguntas frecuentes sobre esta excursión</h2>
+            <div>
+              <details class="am-accordion" open>
+                <summary class="text-sm sm:text-base font-semibold text-[#1C1917]">¿Las entradas a los parques Ischigualasto y Talampaya están incluidas en la tarifa?</summary>
+                <div class="pb-5 pl-7 text-sm text-[#57534E] leading-relaxed">
+                  Los tickets de ingreso a los parques y el servicio interno de combis del Cañón de Talampaya se abonan directo en boletería el día de la excursión, ya que varían según seas residente argentino, jubilado, estudiante o extranjero.
+                </div>
+              </details>
+              <details class="am-accordion">
+                <summary class="text-sm sm:text-base font-semibold text-[#1C1917]">¿Es una excursión apta para niños o adultos mayores?</summary>
+                <div class="pb-5 pl-7 text-sm text-[#57534E] leading-relaxed">
+                  Sí. La mayor parte del recorrido dentro de ambos parques se hace en vehículo con paradas cortas y planas para sacar fotos y escuchar al guía. No requiere exigencia física alta.
+                </div>
+              </details>
+              <details class="am-accordion">
+                <summary class="text-sm sm:text-base font-semibold text-[#1C1917]">¿Qué pasa si el clima impide el ingreso a alguno de los parques?</summary>
+                <div class="pb-5 pl-7 text-sm text-[#57534E] leading-relaxed">
+                  Si las autoridades de parques cierran los circuitos por lluvia intensa o viento Zonda, reprogramamos tu salida sin costo para otro día o reintegramos el 100% de la seña.
+                </div>
+              </details>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- COLUMNA DERECHA (4 cols): BARRA LATERAL STICKY DE RESERVA -> WHATSAPP -->
+        <aside class="lg:col-span-4 lg:sticky lg:top-32 space-y-4">
+          <div id="am-booking-widget"
+               data-trip-name="Excursión Full Day Ischigualasto y Talampaya desde San Juan"
+               data-unit-price="115000"
+               data-currency="ARS"
+               class="bg-white rounded-3xl border-2 border-[#1E4635]/20 p-6 sm:p-7 shadow-lg space-y-5">
+
+            <div class="pb-4 border-b border-[#F3EDE4]">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-[#1E4635] block">Tarifa de referencia por pasajero</span>
+              <div class="flex items-baseline gap-2 mt-1">
+                <strong class="text-3xl font-extrabold text-[#1C1917] tabular-nums">$115.000</strong>
+                <span class="text-xs font-bold text-[#57534E]">ARS</span>
+              </div>
+              <p class="text-xs text-[#57534E] mt-1">Traslado desde tu hotel + guía coordinador</p>
+            </div>
+
+            <div class="space-y-4">
+              <div>
+                <label for="am-departure-select" class="block text-[11px] font-bold uppercase tracking-wider text-[#57534E] mb-1.5">Día / Modalidad deseada</label>
+                <select id="am-departure-select" class="w-full h-11 px-3.5 rounded-xl bg-[#FAF8F5] border border-[#E6DDD0] text-sm font-semibold text-[#1C1917] focus:outline-none focus:border-[#C4532E]">
+                  <option value="Próxima salida grupal regular (Mar/Jue/Sáb/Dom)">Próxima salida grupal (Mar/Jue/Sáb/Dom)</option>
+                  <option value="Este fin de semana">Este fin de semana</option>
+                  <option value="Salida privada solo para mi grupo">Salida privada solo para mi grupo</option>
+                  <option value="Fechas a coordinar en mi visita a San Juan">Fechas a coordinar</option>
+                </select>
+              </div>
+
+              <div>
+                <span class="block text-[11px] font-bold uppercase tracking-wider text-[#57534E] mb-1.5">Cantidad de pasajeros</span>
+                <div class="flex items-center justify-between h-12 px-3 rounded-xl bg-[#FAF8F5] border border-[#E6DDD0]">
+                  <button id="am-pax-minus" type="button" aria-label="Restar un pasajero" class="w-9 h-9 rounded-lg bg-white border border-[#E6DDD0] text-lg font-bold text-[#1C1917] hover:border-[#C4532E] cursor-pointer">-</button>
+                  <span class="text-sm font-bold text-[#1C1917]"><span id="am-pax-count" class="tabular-nums">2</span> personas</span>
+                  <button id="am-pax-plus" type="button" aria-label="Sumar un pasajero" class="w-9 h-9 rounded-lg bg-white border border-[#E6DDD0] text-lg font-bold text-[#1C1917] hover:border-[#C4532E] cursor-pointer">+</button>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-[#F3EDE4]/80 border border-[#E6DDD0] flex items-center justify-between">
+                <span class="text-xs font-semibold text-[#57534E]">Total estimado:</span>
+                <strong id="am-booking-total" class="text-lg font-extrabold text-[#1C1917] tabular-nums">$230.000 ARS</strong>
+              </div>
+            </div>
+
+            <a data-booking-wa href="https://wa.me/5492645185359" target="_blank" rel="noopener noreferrer" class="w-full py-4 px-5 rounded-xl am-btn-primary font-bold text-sm flex items-center justify-center gap-2 text-center shadow-sm">
+              <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+              <span>Reservar lugar por WhatsApp</span>
+            </a>
+
+            <ul class="pt-3 border-t border-[#F3EDE4] space-y-2 text-[11px] text-[#57534E]">
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#1E4635]"></span> Confirmación inmediata de cupos sin tarjeta en la web</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#1E4635]"></span> Seña por transferencia o pago presencial en oficina</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#1E4635]"></span> Agencia habilitada Legajo EVT 18.420</li>
+            </ul>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-[#F3EDE4] border border-[#E6DDD0] text-xs text-[#44403C]">
+            <strong class="block text-[#1C1917] mb-1">¿Querés explorar otra ficha de esta demo?</strong>
+            <div class="flex flex-col gap-1.5 mt-2">
+              <a href="/demos/agencia-viajes/argentina/el-calafate-glaciares/" class="text-[#C4532E] font-semibold hover:underline">Ver paquete Argentina: El Calafate →</a>
+              <a href="/demos/agencia-viajes/internacional/buzios-arraial-do-cabo/" class="text-[#C4532E] font-semibold hover:underline">Ver paquete Brasil: Búzios 7 noches →</a>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- Banner compacto Erik Website -->
+    <section class="py-12 px-4 sm:px-6 bg-slate-950 text-white border-t-4 border-emerald-500">
+      <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Así ven tus clientes cada excursión · Erik Website</span>
+          <p class="text-base sm:text-lg font-bold text-white mt-1">
+            Llegan a tu WhatsApp sabiendo horarios, precio orientativo y cantidad de pasajeros.
+          </p>
+          <p class="text-xs text-slate-300 mt-1">Plataforma completa a medida ($1.500.000 ARS) + mantenimiento mensual con 15 cambios incluidos ($100.000 ARS/mes).</p>
+        </div>
+        <a href="/demos/agencia-viajes/#propuesta-erik-agencias" class="px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm transition-colors shrink-0">
+          Ver propuesta comercial
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#1C1917] text-[#A8A29E] py-10 px-4 sm:px-6 text-xs border-t border-white/10 overflow-hidden">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 pb-6 border-b border-white/10">
+      <div>
+        <strong class="font-serif-editorial text-white text-base block">Andes &amp; Mundo Viajes</strong>
+        <p class="mt-1">Demo interactiva para agencias de turismo · Desarrollada por <a href="/" class="text-emerald-400 hover:underline font-semibold">Erik Website</a>.</p>
+      </div>
+      <div class="flex flex-wrap gap-x-6 gap-y-2 text-xs font-medium">
+        <a href="/demos/agencia-viajes/" class="hover:text-white transition-colors">Inicio</a>
+        <a href="/demos/agencia-viajes/san-juan/" class="hover:text-white transition-colors">Viví San Juan</a>
+        <a href="/demos/agencia-viajes/argentina/" class="hover:text-white transition-colors">Argentina</a>
+        <a href="/demos/agencia-viajes/internacional/" class="hover:text-white transition-colors">Internacional</a>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto pt-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px]">
+      <span>© 2026 Andes &amp; Mundo Viajes (Demo) · Legajo EVT 18.420 (Referencial)</span>
+      <span>San Juan, Argentina · Diseño web a medida por Erik Website</span>
+    </div>
+  </footer>
+
+  <!-- Mobile Action Dock con reserva directa -->
+  <aside aria-label="Reserva rápida móvil" class="fixed bottom-0 left-0 right-0 z-40 bg-[#FAF8F5]/95 backdrop-blur-lg border-t border-[#E6DDD0] px-4 py-2.5 flex md:hidden items-center justify-between gap-3 shadow-2xl">
+    <div class="leading-tight">
+      <span class="block text-[10px] uppercase text-[#57534E] font-semibold">Desde por persona</span>
+      <strong class="block text-base font-extrabold text-[#1C1917] tabular-nums">$115.000 ARS</strong>
+    </div>
+    <a data-booking-wa href="https://wa.me/5492645185359" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full am-btn-primary text-xs font-bold shadow-sm">
+      Reservar por WhatsApp
+    </a>
+  </aside>
+
+  <script type="module" src="../../turismo.js"></script>
+</body>
+</html>

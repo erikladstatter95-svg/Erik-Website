@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <!-- Filtro de Tráfico Interno (Capa 1: ?soy_erik=1 / localhost / localStorage) -->
+  <script id="ew-internal-filter">
+    (function() {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik');
+        if (mode === '1') { localStorage.setItem('ew_ignore_analytics', '1'); }
+        else if (mode === '0') { localStorage.removeItem('ew_ignore_analytics'); }
+        if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' || localStorage.getItem('ew_ignore_analytics') === '1') {
+          window._ewIgnoreAnalytics = true;
+          window['ga-disable-G-KWD0WYVK4J'] = true;
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agencia de Viajes en San Juan | Excursiones y Paquetes 2026</title>
+  <meta name="description" content="Andes & Mundo Viajes en San Juan: excursiones a Ischigualasto, Barreal y Ruta del Vino, y paquetes a Argentina, Brasil, Caribe y Europa por WhatsApp.">
+  <link rel="canonical" href="https://erikwebsite.com/demos/agencia-viajes/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://erikwebsite.com/demos/agencia-viajes/">
+  <meta property="og:title" content="Agencia de Viajes en San Juan | Excursiones y Paquetes 2026">
+  <meta property="og:description" content="Excursiones receptivas en San Juan y paquetes nacionales e internacionales a medida. Demo Boutique de Erik Website.">
+  <meta property="og:image" content="https://erikwebsite.com/images/turismo/hero-cordillera.webp">
+  <meta property="og:locale" content="es_AR">
+
+  <!-- Google Tag GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWD0WYVK4J"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (!window._ewIgnoreAnalytics) { gtag('js', new Date()); gtag('config', 'G-KWD0WYVK4J'); }
+  </script>
+
+  <!-- Meta Pixel -->
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1143177121539028');
+    if (!window._ewIgnoreAnalytics) fbq('track', 'PageView');
+  </script>
+
+  <!-- Tipografía Editorial Cálida: Fraunces (Display Serif) + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/src/styles/main.css">
+  <link rel="stylesheet" href="./turismo.css">
+
+  <!-- Datos Estructurados Schema.org: TravelAgency + OfferCatalog + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TravelAgency",
+        "@id": "https://erikwebsite.com/demos/agencia-viajes/#agency",
+        "name": "Andes & Mundo Viajes",
+        "description": "Agencia de viajes y turismo en San Juan especializada en excursiones receptivas (Ischigualasto, Barreal, Ruta del Vino) y paquetes nacionales e internacionales a medida.",
+        "url": "https://erikwebsite.com/demos/agencia-viajes/",
+        "telephone": "+5492645185359",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Av. Ignacio de la Roza 184 Oeste",
+          "addressLocality": "San Juan Capital",
+          "addressRegion": "San Juan",
+          "addressCountry": "AR"
+        },
+        "areaServed": ["San Juan", "Argentina", "Brasil", "Caribe", "Europa"]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://erikwebsite.com/demos/agencia-viajes/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Cómo se reserva una excursión o paquete en Andes & Mundo Viajes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Elegís el destino que te interesa, revisás el itinerario completo y tocás el botón de WhatsApp. Un asesor en San Juan confirma disponibilidad en el momento y te envía las opciones de pago en pesos, dólares o cuotas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Las excursiones en San Juan incluyen traslado desde el hotel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Todas nuestras salidas receptivas a Ischigualasto, Barreal y la Ruta del Vino incluyen retiro y regreso por alojamientos céntricos de San Juan Capital en unidades habilitadas con guía."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Se pueden armar viajes a medida para familias o grupos privados?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Podés usar el asistente de viaje a medida en esta portada para indicarnos destino, cantidad de viajeros y fecha aproximada, y diseñamos un itinerario personalizado ajustado a tu presupuesto."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuentan con habilitación oficial y oficina física en San Juan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Operamos con Legajo EVT habilitado y atención presencial en el microcentro de San Juan Capital, además de seguimiento continuo por WhatsApp antes y durante todo el viaje."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="bg-[#FAF8F5] text-[#1C1917] flex flex-col min-h-screen has-mobile-dock selection:bg-[#C4532E] selection:text-white">
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1143177121539028&ev=PageView&noscript=1" alt=""></noscript>
+
+  <!-- ======================================================================= -->
+  <!-- 1. BARRA SUPERIOR DE DEMO ERIK WEBSITE (EXPLICACIÓN CLARA PARA AGENCIAS)-->
+  <!-- ======================================================================= -->
+  <aside aria-label="Aviso de demo interactiva" class="bg-[#1C1917] text-[#E6DDD0] text-[11px] sm:text-xs border-b border-white/10 sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-[#C4532E]"></span>
+        <span class="font-semibold text-white">Demo Boutique para Agencias de Viajes</span>
+        <span class="hidden md:inline text-[#A8A29E]">• Colores, marca y categorías 100% adaptables a tu agencia</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="#propuesta-erik-agencias" class="text-emerald-400 hover:text-emerald-300 font-bold underline">
+          Ver inversión y mantenimiento ↓
+        </a>
+        <a href="/" class="px-2.5 py-1 rounded-md bg-white/10 hover:bg-white/20 text-white font-semibold transition-colors">
+          Volver a Erik Website
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ======================================================================= -->
+  <!-- 2. HEADER PRINCIPAL DE LA AGENCIA (LIMPIO, CÁLIDO Y MOBILE FIRST)       -->
+  <!-- ======================================================================= -->
+  <header class="bg-[#FAF8F5]/95 backdrop-blur-md border-b border-[#E6DDD0] sticky top-[36px] sm:top-[38px] z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <a href="/demos/agencia-viajes/" class="flex items-center gap-3 group">
+        <span class="w-9 h-9 rounded-full bg-[#1E4635] text-[#FAF8F5] flex items-center justify-center font-serif-editorial font-bold text-base shrink-0">AM</span>
+        <div class="flex flex-col leading-tight">
+          <span class="font-serif-editorial font-bold text-lg sm:text-xl text-[#1C1917] tracking-tight">Andes &amp; Mundo</span>
+          <span class="text-[10px] uppercase tracking-[0.18em] text-[#57534E] font-semibold">Viajes &amp; Experiencias · San Juan</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-7 text-sm font-medium text-[#44403C]">
+        <a href="/demos/agencia-viajes/" class="text-[#C4532E] font-semibold">Inicio</a>
+        <a href="/demos/agencia-viajes/san-juan/" class="hover:text-[#C4532E] transition-colors">Viví San Juan</a>
+        <a href="/demos/agencia-viajes/argentina/" class="hover:text-[#C4532E] transition-colors">Argentina</a>
+        <a href="/demos/agencia-viajes/internacional/" class="hover:text-[#C4532E] transition-colors">Internacional</a>
+        <a href="#armar-viaje" class="hover:text-[#C4532E] transition-colors">Viajes a Medida</a>
+        <a href="#nosotros" class="hover:text-[#C4532E] transition-colors">La Agencia</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <a href="#armar-viaje" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-full am-btn-primary text-xs font-bold shadow-sm">
+          <span>Consultar por WhatsApp</span>
+        </a>
+        <button id="am-mobile-menu-btn" type="button" aria-expanded="false" aria-controls="am-mobile-menu" aria-label="Abrir menú" class="lg:hidden w-11 h-11 rounded-full border border-[#E6DDD0] bg-white flex items-center justify-center text-[#1C1917] cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú Mobile Desplegable -->
+    <nav id="am-mobile-menu" aria-label="Navegación móvil" class="hidden lg:hidden bg-white border-t border-[#E6DDD0] px-4 py-4 space-y-2 text-sm font-semibold text-[#1C1917] shadow-lg">
+      <a href="/demos/agencia-viajes/" class="block px-3 py-2.5 rounded-xl bg-[#FAF8F5] text-[#C4532E]">Inicio</a>
+      <a href="/demos/agencia-viajes/san-juan/" class="block px-3 py-2.5 rounded-xl hover:bg-[#FAF8F5]">Viví San Juan (Receptivo)</a>
+      <a href="/demos/agencia-viajes/argentina/" class="block px-3 py-2.5 rounded-xl hover:bg-[#FAF8F5]">Destinos de Argentina</a>
+      <a href="/demos/agencia-viajes/internacional/" class="block px-3 py-2.5 rounded-xl hover:bg-[#FAF8F5]">Internacional (Brasil, Caribe y Europa)</a>
+      <a href="#armar-viaje" class="block px-3 py-2.5 rounded-xl hover:bg-[#FAF8F5]">Armá tu Viaje a Medida</a>
+      <a href="#propuesta-erik-agencias" class="block px-3 py-2.5 rounded-xl bg-emerald-50 text-emerald-800">Ver Propuesta para tu Agencia ($1.5M)</a>
+    </nav>
+  </header>
+
+  <main class="flex-grow">
+
+    <!-- ===================================================================== -->
+    <!-- 3. HERO EDITORIAL + FILTRO INTELIGENTE DE EXPERIENCIAS (SIN FECHAS)   -->
+    <!-- ===================================================================== -->
+    <section class="relative overflow-hidden bg-[#1C1917] text-white">
+      <div class="absolute inset-0">
+        <img src="/images/turismo/hero-cordillera.webp"
+             alt="Cordillera de los Andes en San Juan al atardecer — Andes & Mundo Viajes"
+             fetchpriority="high"
+             width="1228" height="768"
+             class="w-full h-full object-cover opacity-80">
+        <div class="absolute inset-0 bg-gradient-to-t from-[#1C1917]/90 via-[#1C1917]/40 to-[#1C1917]/25"></div>
+      </div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 pt-14 pb-16 sm:pt-20 sm:pb-24 lg:pt-24 lg:pb-28">
+        <div class="max-w-3xl">
+          <p class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-xs font-semibold tracking-wide text-[#FAF8F5] mb-5">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#E89B6C]"></span>
+            <span>Agencia Habilitada EVT Leg. 18.420 · Atención presencial en San Juan Capital</span>
+          </p>
+
+          <!-- H1 Semántico Claro (Sturm 4-Point Rule, 56c) -->
+          <h1 class="font-serif-editorial text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight leading-[1.08] text-white mb-5">
+            Agencia de viajes en San Juan: excursiones y paquetes a medida
+          </h1>
+
+          <!-- Primera Frase Directa (Respuesta inmediata sin rodeos) -->
+          <p class="text-base sm:text-lg text-[#F3EDE4]/95 leading-relaxed max-w-2xl mb-8">
+            Diseñamos salidas receptivas por los paisajes de San Juan y viajes organizados por toda Argentina, Brasil, el Caribe y Europa, con asesoramiento real de principio a fin por WhatsApp.
+          </p>
+        </div>
+
+        <!-- BUSCADOR / FILTRO INTELIGENTE DE EXPERIENCIAS (SIN FECHAS, DIRECTO AL DESTINO) -->
+        <form id="am-trip-filter-form" class="mt-6 bg-[#FAF8F5] text-[#1C1917] p-3 sm:p-4 rounded-2xl sm:rounded-3xl shadow-2xl border border-white/20 max-w-5xl">
+          <div class="grid sm:grid-cols-12 gap-3 items-end">
+            <div class="sm:col-span-4">
+              <label for="am-filter-region" class="block text-[11px] font-bold uppercase tracking-wider text-[#57534E] mb-1.5 px-1">¿Qué querés explorar?</label>
+              <select id="am-filter-region" class="w-full h-12 px-3.5 rounded-xl bg-white border border-[#E6DDD0] text-sm font-semibold text-[#1C1917] focus:outline-none focus:border-[#C4532E]">
+                <option value="todos">Todos los destinos (9 experiencias)</option>
+                <option value="san-juan">Viví San Juan (Excursiones)</option>
+                <option value="argentina">Argentina (Norte, Centro y Sur)</option>
+                <option value="internacional">Internacional (Brasil, Caribe y Europa)</option>
+              </select>
+            </div>
+
+            <div class="sm:col-span-3">
+              <label for="am-filter-style" class="block text-[11px] font-bold uppercase tracking-wider text-[#57534E] mb-1.5 px-1">Estilo de viaje</label>
+              <select id="am-filter-style" class="w-full h-12 px-3.5 rounded-xl bg-white border border-[#E6DDD0] text-sm font-semibold text-[#1C1917] focus:outline-none focus:border-[#C4532E]">
+                <option value="todos">Cualquier estilo</option>
+                <option value="excursion">Excursión de día</option>
+                <option value="naturaleza">Naturaleza y Cordillera</option>
+                <option value="playa">Playas y All Inclusive</option>
+                <option value="grupal">Salida Grupal / Circuito</option>
+              </select>
+            </div>
+
+            <div class="sm:col-span-3">
+              <label for="am-filter-query" class="block text-[11px] font-bold uppercase tracking-wider text-[#57534E] mb-1.5 px-1">Buscar lugar puntual</label>
+              <input id="am-filter-query" type="search" placeholder="Ej: Ischigualasto, Búzios, Calafate..." class="w-full h-12 px-3.5 rounded-xl bg-white border border-[#E6DDD0] text-sm text-[#1C1917] placeholder:text-[#A8A29E] focus:outline-none focus:border-[#C4532E]">
+            </div>
+
+            <div class="sm:col-span-2">
+              <button type="submit" class="w-full h-12 rounded-xl am-btn-primary font-bold text-sm cursor-pointer">
+                Filtrar
+              </button>
+            </div>
+          </div>
+        </form>
+
+        <!-- Barra rápida de confianza bajo el filtro -->
+        <div class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-[#E6DDD0]/90 font-medium">
+          <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Respuesta humana real por WhatsApp</span>
+          <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Pagos en pesos, dólares o cuotas</span>
+          <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Atención en oficina física · San Juan</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. LOS 3 MUNDOS DE VIAJE (ESTRUCTURA MADRE -> HIJAS ESTILO FRANCÉS)   -->
+    <!-- ===================================================================== -->
+    <section class="py-14 sm:py-20 px-4 sm:px-6 bg-[#FAF8F5] border-b border-[#E6DDD0]">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.18em] text-[#C4532E]">Nuestras 3 líneas de viaje</span>
+            <h2 class="font-serif-editorial text-3xl sm:text-4xl font-semibold text-[#1C1917] mt-2">
+              Un catálogo claro para cada tipo de viajero
+            </h2>
+          </div>
+          <p class="text-sm text-[#57534E] max-w-md">
+            Cada categoría cuenta con su propia página dedicada y subpáginas de itinerarios completos para que el cliente encuentre lo que busca en dos toques.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <!-- Hub 1: San Juan Receptivo -->
+          <a href="/demos/agencia-viajes/san-juan/" class="group relative rounded-3xl overflow-hidden aspect-[4/3] md:aspect-[4/4.2] bg-[#1C1917] block shadow-sm">
+            <img src="/images/turismo/ischigualasto.webp" alt="Excursiones receptivas en San Juan: Ischigualasto, Barreal y Ruta del Vino" loading="lazy" decoding="async" width="1200" height="750" class="w-full h-full object-cover am-card-img opacity-90">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#1C1917]/90 via-[#1C1917]/25 to-transparent"></div>
+            <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/90 text-[#1C1917] text-[11px] font-bold">
+              Turismo Receptivo · 3 Excursiones
+            </div>
+            <div class="absolute bottom-5 left-5 right-5 text-white">
+              <h3 class="font-serif-editorial text-2xl sm:text-3xl font-semibold mb-1.5">Viví San Juan</h3>
+              <p class="text-xs sm:text-sm text-[#F3EDE4]/90 mb-3">Ischigualasto y Talampaya, Barreal bajo las estrellas y Ruta del Vino con traslado desde tu hotel.</p>
+              <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#F4B393] group-hover:translate-x-1 transition-transform">
+                Explorar excursiones →
+              </span>
+            </div>
+          </a>
+
+          <!-- Hub 2: Destinos de Argentina -->
+          <a href="/demos/agencia-viajes/argentina/" class="group relative rounded-3xl overflow-hidden aspect-[4/3] md:aspect-[4/4.2] bg-[#1C1917] block shadow-sm">
+            <img src="/images/turismo/patagonia-glaciar.webp" alt="Paquetes turísticos por Argentina: Patagonia, Norte Argentino y Sierras de Córdoba" loading="lazy" decoding="async" width="1200" height="750" class="w-full h-full object-cover am-card-img opacity-90">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#1C1917]/90 via-[#1C1917]/25 to-transparent"></div>
+            <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/90 text-[#1C1917] text-[11px] font-bold">
+              Nacional · Norte, Centro y Sur
+            </div>
+            <div class="absolute bottom-5 left-5 right-5 text-white">
+              <h3 class="font-serif-editorial text-2xl sm:text-3xl font-semibold mb-1.5">Destinos de Argentina</h3>
+              <p class="text-xs sm:text-sm text-[#F3EDE4]/90 mb-3">El Calafate y Glaciares, Salta y Quebrada de Humahuaca, y escapadas a las Sierras de Córdoba.</p>
+              <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#F4B393] group-hover:translate-x-1 transition-transform">
+                Ver paquetes nacionales →
+              </span>
+            </div>
+          </a>
+
+          <!-- Hub 3: Internacional -->
+          <a href="/demos/agencia-viajes/internacional/" class="group relative rounded-3xl overflow-hidden aspect-[4/3] md:aspect-[4/4.2] bg-[#1C1917] block shadow-sm">
+            <img src="/images/turismo/brasil-buzios.webp" alt="Viajes internacionales desde San Juan a Brasil, Caribe y Europa" loading="lazy" decoding="async" width="1200" height="750" class="w-full h-full object-cover am-card-img opacity-90">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#1C1917]/90 via-[#1C1917]/25 to-transparent"></div>
+            <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/90 text-[#1C1917] text-[11px] font-bold">
+              Emisivo · Brasil, Caribe y Europa
+            </div>
+            <div class="absolute bottom-5 left-5 right-5 text-white">
+              <h3 class="font-serif-editorial text-2xl sm:text-3xl font-semibold mb-1.5">Viajes Internacionales</h3>
+              <p class="text-xs sm:text-sm text-[#F3EDE4]/90 mb-3">Salidas organizadas a playas de Brasil, resorts All Inclusive en el Caribe y circuitos por Europa.</p>
+              <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#F4B393] group-hover:translate-x-1 transition-transform">
+                Ver destinos internacionales →
+              </span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. VIDRIERA FILTRABLE DE EXPERIENCIAS (9 PAQUETES CONECTADOS AL BUSCADOR) -->
+    <!-- ===================================================================== -->
+    <section id="catalogo-destacado" class="py-16 sm:py-24 px-4 sm:px-6 bg-[#F3EDE4]/65 border-b border-[#E6DDD0]">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.18em] text-[#1E4635]">Salidas y Excursiones Destacadas</span>
+            <h2 class="font-serif-editorial text-3xl sm:text-4xl font-semibold text-[#1C1917] mt-2">
+              Elegí tu próxima salida
+            </h2>
+            <p id="am-results-count" class="text-xs sm:text-sm text-[#57534E] mt-1.5 font-medium">Mostrando 9 experiencias disponibles</p>
+          </div>
+
+          <!-- Filtros rápidos por categoría (táctiles en mobile) -->
+          <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" role="group" aria-label="Filtrar por categoría">
+            <button type="button" data-filter-chip="todos" aria-pressed="true" class="px-4 py-2 rounded-full text-xs font-semibold transition-all cursor-pointer bg-[#1C1917] text-white shadow-sm shrink-0">Todas (9)</button>
+            <button type="button" data-filter-chip="san-juan" aria-pressed="false" class="px-4 py-2 rounded-full text-xs font-semibold transition-all cursor-pointer bg-white text-[#57534E] border border-[#E6DDD0] hover:border-[#1C1917] shrink-0">San Juan (3)</button>
+            <button type="button" data-filter-chip="argentina" aria-pressed="false" class="px-4 py-2 rounded-full text-xs font-semibold transition-all cursor-pointer bg-white text-[#57534E] border border-[#E6DDD0] hover:border-[#1C1917] shrink-0">Argentina (3)</button>
+            <button type="button" data-filter-chip="internacional" aria-pressed="false" class="px-4 py-2 rounded-full text-xs font-semibold transition-all cursor-pointer bg-white text-[#57534E] border border-[#E6DDD0] hover:border-[#1C1917] shrink-0">Internacional (3)</button>
+          </div>
+        </div>
+
+        <!-- Grilla de 9 Experiencias -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- 1. San Juan — Ficha Completa Activa -->
+          <article data-trip-card data-region="san-juan" data-style="excursion naturaleza" data-keywords="ischigualasto valle de la luna talampaya san juan la rioja excursion full day parques" class="group bg-white rounded-3xl border border-[#E6DDD0] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+            <a href="/demos/agencia-viajes/san-juan/ischigualasto-talampaya/" class="block relative aspect-[16/10] overflow-hidden bg-[#1C1917]">
+              <img src="/images/turismo/ischigualasto.webp" alt="Excursión a Ischigualasto y Talampaya desde San Juan" loading="lazy" decoding="async" width="1200" height="750" class="w-full h-full object-cover am-card-img">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-[#1E4635] text-white text-[11px] font-bold">San Juan · Ficha Completa</span>
+              <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-black/70 backdrop-blur-sm text-white text-[11px] font-semibold">Full Day · 14 hs</span>
+            </a>
+            <div class="p-6 flex flex-col flex-grow justify-between">
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-[#C4532E] mb-1">Salidas fijas desde tu hotel</p>
+                <h3 class="font-serif-editorial text-xl font-semibold text-[#1C1917] mb-2">
+                  <a href="/demos/agencia-viajes/san-juan/ischigualasto-talampaya/" class="hover:text-[#C4532E] transition-colors">Ischigualasto y Talampaya en un Día</a>
+                </h3>
+                <p class="text-xs text-[#57534E] leading-relaxed mb-4">Recorré los dos parques Patrimonio UNESCO con traslado en unidad habilitada, guía local y paradas fotográficas.</p>
+              </div>
+              <div class="pt-4 border-t border-[#F3EDE4] flex items-center justify-between gap-2">
+                <div>
+                  <span class="text-[10px] uppercase text-[#78716C] block">Desde</span>
+                  <strong class="text-lg font-extrabold text-[#1C1917] tabular-nums">$115.000 ARS</strong>
+                </div>
+                <a href="/demos/agencia-viajes/san-juan/ischigualasto-talampaya/" class="px-4 py-2.5 rounded-full am-btn-primary text-xs font-bold">Ver Itinerario →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. San Juan — Barreal & Astroturismo -->
+          <article data-trip-card data-region="san-juan" data-style="excursion naturaleza" data-keywords="barreal calingasta pampa del leoncito estrellas astroturismo observatorio san juan cordillera" class="group bg-white rounded-3xl border border-[#E6DDD0] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+            <a href="/demos/agencia-viajes/san-juan/" class="block relative aspect-[16/10] overflow-hidden bg-[#1C1917]">
+              <img src="/images/turismo/barreal-estrellas.webp" alt="Barreal, Pampa del Leoncito y Astroturismo en San Juan" loading="lazy" decoding="async" width="1200" height="750" class="w-full h-full object-cover am-card-img">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-[#1C1917] text-[11px] font-bold">San Juan Receptivo</span>
+              <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-black/70 backdrop-blur-sm text-white text-[11px] font-semibold">Full Day o 2 Días</span>
+            </a>
+            <div class="p-6 flex flex-col flex-grow justify-between">
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-[#C4532E] mb-1">Cordillera y Cielos Limpios</p>
+                <h3 class="font-serif-editorial text-xl font-semibold text-[#1C1917] mb-2">
+                  <a href="/demos/agencia-viajes/san-juan/" class="hover:text-[#C4532E] transition-colors">Barreal, Pampa del Leoncito y Estrellas</a>
+                </h3>
+                <p class="text-xs text-[#57534E] leading-relaxed mb-4">Vistas al macizo del Mercedario, planicie del Leoncito y visita nocturna al observatorio astronómico El Leoncito.</p>
+              </div>
+              <div class="pt-4 border-t border-[#F3EDE4] flex items-center justify-between gap-2">
+                <div>
+                  <span class="text-[10px] uppercase text-[#78716C] block">Desde</span>
+                  <strong class="text-lg font-extrabold text-[#1C1917] tabular-nums">$88.000 ARS</strong>
+                </div>
+                <a href="/demos/agencia-viajes/san-juan/" class="px-4 py-2.5 rounded-full border border-[#1C1917] text-[#1C1917] hover:bg-[#1C1917] hover:text-white text-xs font-bold transition-colors">Ver en San Juan →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. San Juan — Ruta del Vino -->
+          <article data-trip-card data-region="san-juan" data-style="excursion" data-keywords="ruta del vino bodegas syrah degustacion dique punta negra ullum san juan enoturismo" class="group bg-white rounded-3xl border border-[#E6DDD0] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+            <a href="/demos/agencia-viajes/san-juan/" class="block relative aspect-[16/10] overflow-hidden bg-[#1C1917]">
+              <img src="/images/turismo/ruta-del-vino.webp" alt="Ruta del Vino y Bodegas Boutique en San Juan" loading="lazy" decoding="async" width="1200" height="750" class="w-full h-full object-cover am-card-img">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-[#1C1917] text-[11px] font-bold">San Juan Receptivo</span>
+              <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-black/70 backdrop-blur-sm text-white text-[11px] font-semibold">Medio Día · 5 hs</span>
+            </a>
+            <div class="p-6 flex flex-col flex-grow justify-between">
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-[#C4532E] mb-1">Enoturismo y Paisaje</p>
+                <h3 class="font-serif-editorial text-xl font-semibold text-[#1C1917] mb-2">
+                  <a href="/demos/agencia-viajes/san-juan/" class="hover:text-[#C4532E] transition-colors">Ruta del Vino y Dique Punta Negra</a>
+                </h3>
+                <p class="text-xs text-[#57534E] leading-relaxed mb-4">Visita guiada a dos bodegas boutique con degustación de Syrah de altura, aceitera artesanal y mirador del dique.</p>
+              </div>
+              <div class="pt-4 border-t border-[#F3EDE4] flex items-center justify-between gap-2">
+                <div>
+                  <span class="text-[10px] uppercase text-[#78716C] block">Desde</span>
+                  <strong class="text-lg font-extrabold text-[#1C1917] tabular-nums">$64.000 ARS</strong>
+                </div>
+                <a href="/demos/agencia-viajes/san-juan/" class="px-4 py-2.5 rounded-full border border-[#1C1917] text-[#1C1917] hover:bg-[#1C1917] hover:text-white text-xs font-bold transition-colors">Ver en San Juan →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Argentina Sur — Ficha Completa Activa -->
+          <article data-trip-card data-region="argentina" data-style="naturaleza grupal" data-keywords="el calafate glaciar perito moreno patagonia sur argentina paquete aereo hotel" class="group bg-white rounded-3xl border border-[#E6DDD0] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+            <a href="/demos/agencia-viajes/argentina/el-calafate-glaciares/" class="block relative aspect-[16/10] overflow-hidden bg-[#1C1917]">
+              <img src="/images/turismo/patagonia-glaciar.webp" alt="Paquete a El Calafate y Glaciar Perito Moreno desde San Juan" loading="lazy" decoding="async" width="1200" height="750" class="w-full h-full object-cover am-card-img">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-[#1E4635] text-white text-[11px] font-bold">Argentina · Ficha Completa</span>
+              <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-black/70 backdrop-blur-sm text-white text-[11px] font-semibold">4 Noches · Aéreo + Hotel</span>
+            </a>
+            <div class="p-6 flex flex-col flex-grow justify-between">
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-[#C4532E] mb-1">Patagonia Sur · Salida Confirmada</p>
+                <h3 class="font-serif-editorial text-xl font-semibold text-[#1C1917] mb-2">
+                  <a href="/demos/agencia-viajes/argentina/el-calafate-glaciares/" class="hover:text-[#C4532E] transition-colors">El Calafate y Glaciar Perito Moreno</a>
+                </h3>
+                <p class="text-xs text-[#57534E] leading-relaxed mb-4">Vuelos incluidos, 4 noches con desayuno, traslados aeropuerto-hotel y excursión guiada al Parque Nacional Los Glaciares.</p>
+              </div>
+              <div class="pt-4 border-t border-[#F3EDE4] flex items-center justify-between gap-2">
+                <div>
+                  <span class="text-[10px] uppercase text-[#78716C] block">Por pasajero base doble</span>
+                  <strong class="text-lg font-extrabold text-[#1C1917] tabular-nums">$890.000 ARS</strong>
+                </div>
+                <a href="/demos/agencia-viajes/argentina/el-calafate-glaciares/" class="px-4 py-2.5 rounded-full am-btn-primary text-xs font-bold">Ver Paquete →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Argentina Norte -->
+          <article data-trip-card data-region="argentina" data-style="grupal naturaleza" data-keywords="salta jujuy purmamarca humahuaca norte argentino cafayate paquete bus avion" class="group bg-white rounded-3xl border border-[#E6DDD0] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+            <a href="/demos/agencia-viajes/argentina/" class="block relative aspect-[16/10] overflow-hidden bg-[#1C1917]">
+              <img src="/images/turismo/salta-norte.webp" alt="Paquete al Norte Argentino: Salta, Purmamarca y Quebrada de Humahuaca" loading="lazy" decoding="async" width="1200" height="750" class="w-full h-full object-cover am-card-img">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-[#1C1917] text-[11px] font-bold">Argentina · Norte</span>
+              <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-black/70 backdrop-blur-sm text-white text-[11px] font-semibold">5 Noches · Bus o Aéreo</span>
+            </a>
+            <div class="p-6 flex flex-col flex-grow justify-between">
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-[#C4532E] mb-1">Norte Argentino Clásico</p>
+                <h3 class="font-serif-editorial text-xl font-semibold text-[#1C1917] mb-2">
+                  <a href="/demos/agencia-viajes/argentina/" class="hover:text-[#C4532E] transition-colors">Salta, Cafayate y Quebrada de Humahuaca</a>
+                </h3>
+                <p class="text-xs text-[#57534E] leading-relaxed mb-4">Circuito completo por los Valles Calchaquíes, Purmamarca, Tilcara y peña folclórica con coordinación permanente.</p>
+              </div>
+              <div class="pt-4 border-t border-[#F3EDE4] flex items-center justify-between gap-2">
+                <div>
+                  <span class="text-[10px] uppercase text-[#78716C] block">Desde</span>
+                  <strong class="text-lg font-extrabold text-[#1C1917] tabular-nums">$540.000 ARS</strong>
+                </div>
+                <a href="/demos/agencia-viajes/argentina/" class="px-4 py-2.5 rounded-full border border-[#1C1917] text-[#1C1917] hover:bg-[#1C1917] hover:text-white text-xs font-bold transition-colors">Ver en Argentina →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Argentina Centro -->
+          <article data-trip-card data-region="argentina" data-style="naturaleza grupal" data-keywords="cordoba sierras villa general belgrano cumbrecita centro argentina escapada" class="group bg-white rounded-3xl border border-[#E6DDD0] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+            <a href="/demos/agencia-viajes/argentina/" class="block relative aspect-[16/10] overflow-hidden bg-[#1C1917]">
+              <img src="/images/turismo/cordoba-sierras.webp" alt="Escapada a las Sierras de Córdoba y Villa General Belgrano" loading="lazy" decoding="async" width="1200" height="750" class="w-full h-full object-cover am-card-img">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-[#1C1917] text-[11px] font-bold">Argentina · Centro</span>
+              <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-black/70 backdrop-blur-sm text-white text-[11px] font-semibold">3 Noches · Escapada</span>
+            </a>
+            <div class="p-6 flex flex-col flex-grow justify-between">
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-[#C4532E] mb-1">Sierras de Córdoba · Finde Largo</p>
+                <h3 class="font-serif-editorial text-xl font-semibold text-[#1C1917] mb-2">
+                  <a href="/demos/agencia-viajes/argentina/" class="hover:text-[#C4532E] transition-colors">Villa General Belgrano y La Cumbrecita</a>
+                </h3>
+                <p class="text-xs text-[#57534E] leading-relaxed mb-4">Salida en bus cama desde San Juan con hotelería boutique, media pensión y excursiones por el Valle de Calamuchita.</p>
+              </div>
+              <div class="pt-4 border-t border-[#F3EDE4] flex items-center justify-between gap-2">
+                <div>
+                  <span class="text-[10px] uppercase text-[#78716C] block">Desde</span>
+                  <strong class="text-lg font-extrabold text-[#1C1917] tabular-nums">$345.000 ARS</strong>
+                </div>
+                <a href="/demos/agencia-viajes/argentina/" class="px-4 py-2.5 rounded-full border border-[#1C1917] text-[#1C1917] hover:bg-[#1C1917] hover:text-white text-xs font-bold transition-colors">Ver en Argentina →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Internacional Brasil — Ficha Completa Activa -->
+          <article data-trip-card data-region="internacional" data-style="playa grupal" data-keywords="brasil buzios arraial do cabo rio de janeiro playa paquete internacional verano" class="group bg-white rounded-3xl border border-[#E6DDD0] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+            <a href="/demos/agencia-viajes/internacional/buzios-arraial-do-cabo/" class="block relative aspect-[16/10] overflow-hidden bg-[#1C1917]">
+              <img src="/images/turismo/brasil-buzios.webp" alt="Paquete a Búzios y Arraial do Cabo en Brasil desde San Juan" loading="lazy" decoding="async" width="1200" height="750" class="w-full h-full object-cover am-card-img">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-[#1E4635] text-white text-[11px] font-bold">Brasil · Ficha Completa</span>
+              <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-black/70 backdrop-blur-sm text-white text-[11px] font-semibold">7 Noches · Aéreo + Posada</span>
+            </a>
+            <div class="p-6 flex flex-col flex-grow justify-between">
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-[#C4532E] mb-1">Brasil · Verano y Escapadas</p>
+                <h3 class="font-serif-editorial text-xl font-semibold text-[#1C1917] mb-2">
+                  <a href="/demos/agencia-viajes/internacional/buzios-arraial-do-cabo/" class="hover:text-[#C4532E] transition-colors">Búzios y Paseo a Arraial do Cabo</a>
+                </h3>
+                <p class="text-xs text-[#57534E] leading-relaxed mb-4">Aéreos con equipaje despachado, traslados desde Río, 7 noches en posada boutique con desayuno y asistencia al viajero.</p>
+              </div>
+              <div class="pt-4 border-t border-[#F3EDE4] flex items-center justify-between gap-2">
+                <div>
+                  <span class="text-[10px] uppercase text-[#78716C] block">Tarifa de referencia</span>
+                  <strong class="text-lg font-extrabold text-[#1C1917] tabular-nums">USD 1.190</strong>
+                </div>
+                <a href="/demos/agencia-viajes/internacional/buzios-arraial-do-cabo/" class="px-4 py-2.5 rounded-full am-btn-primary text-xs font-bold">Ver Paquete →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. Internacional Caribe -->
+          <article data-trip-card data-region="internacional" data-style="playa" data-keywords="caribe punta cana bayahibe republica dominicana all inclusive resort luna de miel" class="group bg-white rounded-3xl border border-[#E6DDD0] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+            <a href="/demos/agencia-viajes/internacional/" class="block relative aspect-[16/10] overflow-hidden bg-[#1C1917]">
+              <img src="/images/turismo/caribe-bayahibe.webp" alt="Caribe All Inclusive en Bayahíbe y Punta Cana" loading="lazy" decoding="async" width="1200" height="750" class="w-full h-full object-cover am-card-img">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-[#1C1917] text-[11px] font-bold">Internacional · Caribe</span>
+              <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-black/70 backdrop-blur-sm text-white text-[11px] font-semibold">7 Noches · All Inclusive</span>
+            </a>
+            <div class="p-6 flex flex-col flex-grow justify-between">
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-[#C4532E] mb-1">Caribe sin Preocupaciones</p>
+                <h3 class="font-serif-editorial text-xl font-semibold text-[#1C1917] mb-2">
+                  <a href="/demos/agencia-viajes/internacional/" class="hover:text-[#C4532E] transition-colors">Bayahíbe y Punta Cana All Inclusive</a>
+                </h3>
+                <p class="text-xs text-[#57534E] leading-relaxed mb-4">Resort 5 estrellas frente al mar Caribe con comidas y bebidas ilimitadas, traslados privados y cobertura médica.</p>
+              </div>
+              <div class="pt-4 border-t border-[#F3EDE4] flex items-center justify-between gap-2">
+                <div>
+                  <span class="text-[10px] uppercase text-[#78716C] block">Desde</span>
+                  <strong class="text-lg font-extrabold text-[#1C1917] tabular-nums">USD 1.850</strong>
+                </div>
+                <a href="/demos/agencia-viajes/internacional/" class="px-4 py-2.5 rounded-full border border-[#1C1917] text-[#1C1917] hover:bg-[#1C1917] hover:text-white text-xs font-bold transition-colors">Ver Internacional →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 9. Internacional Europa -->
+          <article data-trip-card data-region="internacional" data-style="grupal" data-keywords="europa italia toscana roma madrid españa salida grupal acompañada circuito" class="group bg-white rounded-3xl border border-[#E6DDD0] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+            <a href="/demos/agencia-viajes/internacional/" class="block relative aspect-[16/10] overflow-hidden bg-[#1C1917]">
+              <img src="/images/turismo/europa-toscana.webp" alt="Circuito por Italia, Toscana y España con salida grupal" loading="lazy" decoding="async" width="1200" height="750" class="w-full h-full object-cover am-card-img">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-[#1C1917] text-[11px] font-bold">Internacional · Europa</span>
+              <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-black/70 backdrop-blur-sm text-white text-[11px] font-semibold">15 Días · Grupal</span>
+            </a>
+            <div class="p-6 flex flex-col flex-grow justify-between">
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-[#C4532E] mb-1">Salida Grupal Acompañada</p>
+                <h3 class="font-serif-editorial text-xl font-semibold text-[#1C1917] mb-2">
+                  <a href="/demos/agencia-viajes/internacional/" class="hover:text-[#C4532E] transition-colors">Italia Clásica, Toscana y Madrid</a>
+                </h3>
+                <p class="text-xs text-[#57534E] leading-relaxed mb-4">Aéreos ida y vuelta, hoteles 4 estrellas céntricos, trenes de alta velocidad y guía de habla hispana en cada ciudad.</p>
+              </div>
+              <div class="pt-4 border-t border-[#F3EDE4] flex items-center justify-between gap-2">
+                <div>
+                  <span class="text-[10px] uppercase text-[#78716C] block">Desde</span>
+                  <strong class="text-lg font-extrabold text-[#1C1917] tabular-nums">USD 3.490</strong>
+                </div>
+                <a href="/demos/agencia-viajes/internacional/" class="px-4 py-2.5 rounded-full border border-[#1C1917] text-[#1C1917] hover:bg-[#1C1917] hover:text-white text-xs font-bold transition-colors">Ver Internacional →</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Estado vacío cuando el filtro no encuentra coincidencias -->
+        <div id="am-empty-state" class="hidden mt-8 p-10 rounded-3xl bg-white border border-[#E6DDD0] text-center max-w-xl mx-auto">
+          <h3 class="font-serif-editorial text-xl font-semibold text-[#1C1917] mb-2">No encontramos salidas exactas con ese filtro</h3>
+          <p class="text-sm text-[#57534E] mb-5">Podemos cotizar ese destino a medida en el día hablando directo con un asesor.</p>
+          <div class="flex flex-wrap justify-center gap-3">
+            <button id="am-reset-filters" type="button" class="px-5 py-2.5 rounded-full border border-[#1C1917] text-xs font-bold text-[#1C1917] cursor-pointer">Ver todas las salidas</button>
+            <a href="#armar-viaje" class="px-5 py-2.5 rounded-full am-btn-primary text-xs font-bold">Pedir presupuesto a medida</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 6. CONFIANZA, ESPECIALISTAS Y RESPALDO LEGAL (ENFOQUE VOYAGEURS DU MONDE) -->
+    <!-- ===================================================================== -->
+    <section id="nosotros" class="py-16 sm:py-24 px-4 sm:px-6 bg-[#FAF8F5] border-b border-[#E6DDD0]">
+      <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-6 space-y-6">
+          <span class="text-xs font-bold uppercase tracking-[0.18em] text-[#C4532E]">Atención humana, no algoritmos fríos</span>
+          <h2 class="font-serif-editorial text-3xl sm:text-4xl font-semibold text-[#1C1917] leading-tight">
+            Un equipo real en San Juan te acompaña antes, durante y al volver de tu viaje
+          </h2>
+          <p class="text-sm sm:text-base text-[#57534E] leading-relaxed">
+            Comprar un viaje por una plataforma anónima suele salir caro ante un vuelo reprogramado o un hotel distinto al de las fotos. En <strong>Andes &amp; Mundo</strong> hablás siempre con el mismo asesor que conoce el destino, chequea las conexiones y te respalda por WhatsApp las 24 horas si surge cualquier imprevisto.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-4 pt-2">
+            <div class="p-5 rounded-2xl bg-white border border-[#E6DDD0]">
+              <p class="font-serif-editorial text-2xl font-bold text-[#1E4635]">Legajo EVT 18.420</p>
+              <p class="text-xs text-[#57534E] mt-1">Agencia de viajes y turismo habilitada con respaldo legal y facturación oficial.</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-white border border-[#E6DDD0]">
+              <p class="font-serif-editorial text-2xl font-bold text-[#1E4635]">4.9 / 5 en Google</p>
+              <p class="text-xs text-[#57534E] mt-1">Más de 320 reseñas verificadas de familias, parejas y viajeros corporativos.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 grid sm:grid-cols-2 gap-4">
+          <div class="p-6 rounded-3xl bg-[#F3EDE4] border border-[#E6DDD0] space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-white text-[11px] font-bold text-[#1E4635]">Especialista Receptivo</span>
+            <h3 class="font-serif-editorial text-xl font-semibold text-[#1C1917]">Martín Quiroga</h3>
+            <p class="text-xs text-[#57534E] leading-relaxed">Guía coordinador en Ischigualasto, Barreal y bodegas sanjuaninas. Organiza traslados privados y salidas grupales semanales.</p>
+          </div>
+          <div class="p-6 rounded-3xl bg-[#F3EDE4] border border-[#E6DDD0] space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-white text-[11px] font-bold text-[#C4532E]">Especialista Caribe &amp; Europa</span>
+            <h3 class="font-serif-editorial text-xl font-semibold text-[#1C1917]">Lucía Fernández</h3>
+            <p class="text-xs text-[#57534E] leading-relaxed">Asesora en hotelería All Inclusive, vuelos con conexión cómoda desde San Juan o Mendoza y salidas grupales acompañadas.</p>
+          </div>
+          <div class="sm:col-span-2 p-6 rounded-3xl bg-white border border-[#E6DDD0] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-[#57534E]">Oficina Comercial en San Juan</p>
+              <p class="font-serif-editorial text-lg font-semibold text-[#1C1917] mt-0.5">Av. Ignacio de la Roza 184 Oeste · Microcentro</p>
+              <p class="text-xs text-[#57534E]">Lunes a Viernes de 9 a 13 y de 17 a 20:30 hs · Sábados de 9:30 a 13 hs.</p>
+            </div>
+            <a href="#armar-viaje" class="shrink-0 px-5 py-3 rounded-full am-btn-forest text-xs font-bold text-center">Pedir cita o consulta</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 7. ASISTENTE INTERACTIVO "ARMÁ TU VIAJE" -> DIRECTO A WHATSAPP        -->
+    <!-- ===================================================================== -->
+    <section id="armar-viaje" class="py-16 sm:py-24 px-4 sm:px-6 bg-[#1E4635] text-white">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-[#E8C69B]">Cotización directa sin formularios eternos</span>
+          <h2 class="font-serif-editorial text-3xl sm:text-4xl font-semibold text-white mt-2 mb-3">
+            Armá tu consulta en 30 segundos y te respondemos por WhatsApp
+          </h2>
+          <p class="text-sm text-[#E6DDD0]/90">
+            Elegí tres opciones simples para que nuestro mensaje salga ordenado y un asesor pueda enviarte alternativas concretas de vuelos, hoteles o excursiones.
+          </p>
+        </div>
+
+        <form id="am-custom-trip-form" class="bg-[#FAF8F5] text-[#1C1917] rounded-3xl p-6 sm:p-10 shadow-2xl grid lg:grid-cols-12 gap-8">
+          <div class="lg:col-span-7 space-y-6">
+            <div>
+              <span class="block text-xs font-bold uppercase tracking-wider text-[#57534E] mb-2.5">1. ¿Qué destino te interesa?</span>
+              <div class="grid sm:grid-cols-2 gap-2.5">
+                <button type="button" data-step-dest data-val="Excursiones en San Juan (Receptivo)" data-base-class="p-3 rounded-xl border text-xs font-semibold text-left transition-all cursor-pointer" class="p-3 rounded-xl border text-xs font-semibold text-left transition-all cursor-pointer bg-[#1C1917] text-white border-[#1C1917] shadow-sm">Excursiones en San Juan</button>
+                <button type="button" data-step-dest data-val="Destinos de Argentina (Patagonia / Norte / Córdoba)" data-base-class="p-3 rounded-xl border text-xs font-semibold text-left transition-all cursor-pointer" class="p-3 rounded-xl border text-xs font-semibold text-left transition-all cursor-pointer bg-white text-[#1C1917] border-[#E6DDD0] hover:border-[#C4532E]">Destinos de Argentina</button>
+                <button type="button" data-step-dest data-val="Brasil o Caribe All Inclusive" data-base-class="p-3 rounded-xl border text-xs font-semibold text-left transition-all cursor-pointer" class="p-3 rounded-xl border text-xs font-semibold text-left transition-all cursor-pointer bg-white text-[#1C1917] border-[#E6DDD0] hover:border-[#C4532E]">Brasil / Caribe All Inclusive</button>
+                <button type="button" data-step-dest data-val="Europa o Viaje a Medida" data-base-class="p-3 rounded-xl border text-xs font-semibold text-left transition-all cursor-pointer" class="p-3 rounded-xl border text-xs font-semibold text-left transition-all cursor-pointer bg-white text-[#1C1917] border-[#E6DDD0] hover:border-[#C4532E]">Europa / Salida Grupal</button>
+              </div>
+            </div>
+
+            <div>
+              <span class="block text-xs font-bold uppercase tracking-wider text-[#57534E] mb-2.5">2. ¿Quiénes viajan?</span>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                <button type="button" data-step-group data-val="En pareja (2 personas)" data-base-class="p-2.5 rounded-xl border text-xs font-semibold text-center transition-all cursor-pointer" class="p-2.5 rounded-xl border text-xs font-semibold text-center transition-all cursor-pointer bg-[#1C1917] text-white border-[#1C1917] shadow-sm">Pareja</button>
+                <button type="button" data-step-group data-val="En familia (con menores)" data-base-class="p-2.5 rounded-xl border text-xs font-semibold text-center transition-all cursor-pointer" class="p-2.5 rounded-xl border text-xs font-semibold text-center transition-all cursor-pointer bg-white text-[#1C1917] border-[#E6DDD0] hover:border-[#C4532E]">Familia</button>
+                <button type="button" data-step-group data-val="Grupo de amigos" data-base-class="p-2.5 rounded-xl border text-xs font-semibold text-center transition-all cursor-pointer" class="p-2.5 rounded-xl border text-xs font-semibold text-center transition-all cursor-pointer bg-white text-[#1C1917] border-[#E6DDD0] hover:border-[#C4532E]">Amigos</button>
+                <button type="button" data-step-group data-val="Viajero solo / Sumarse a grupal" data-base-class="p-2.5 rounded-xl border text-xs font-semibold text-center transition-all cursor-pointer" class="p-2.5 rounded-xl border text-xs font-semibold text-center transition-all cursor-pointer bg-white text-[#1C1917] border-[#E6DDD0] hover:border-[#C4532E]">Solo/a</button>
+              </div>
+            </div>
+
+            <div>
+              <span class="block text-xs font-bold uppercase tracking-wider text-[#57534E] mb-2.5">3. ¿En qué momento planeás salir?</span>
+              <div class="grid sm:grid-cols-3 gap-2">
+                <button type="button" data-step-season data-val="Próximo fin de semana largo / Escapada" data-base-class="p-2.5 rounded-xl border text-xs font-semibold text-center transition-all cursor-pointer" class="p-2.5 rounded-xl border text-xs font-semibold text-center transition-all cursor-pointer bg-[#1C1917] text-white border-[#1C1917] shadow-sm">Escapada pronto</button>
+                <button type="button" data-step-season data-val="Temporada Verano / Vacaciones" data-base-class="p-2.5 rounded-xl border text-xs font-semibold text-center transition-all cursor-pointer" class="p-2.5 rounded-xl border text-xs font-semibold text-center transition-all cursor-pointer bg-white text-[#1C1917] border-[#E6DDD0] hover:border-[#C4532E]">Vacaciones</button>
+                <button type="button" data-step-season data-val="Fechas flexibles (busco mejor tarifa)" data-base-class="p-2.5 rounded-xl border text-xs font-semibold text-center transition-all cursor-pointer" class="p-2.5 rounded-xl border text-xs font-semibold text-center transition-all cursor-pointer bg-white text-[#1C1917] border-[#E6DDD0] hover:border-[#C4532E]">Flexible</button>
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-3 pt-1">
+              <div>
+                <label for="am-custom-name" class="block text-[11px] font-bold uppercase tracking-wider text-[#57534E] mb-1">Tu nombre (opcional)</label>
+                <input id="am-custom-name" type="text" placeholder="Ej: Carolina" class="w-full h-11 px-3.5 rounded-xl bg-white border border-[#E6DDD0] text-sm focus:outline-none focus:border-[#C4532E]">
+              </div>
+              <div>
+                <label for="am-custom-notes" class="block text-[11px] font-bold uppercase tracking-wider text-[#57534E] mb-1">¿Algún detalle extra?</label>
+                <input id="am-custom-notes" type="text" placeholder="Ej: Salida desde San Juan, 5 noches..." class="w-full h-11 px-3.5 rounded-xl bg-white border border-[#E6DDD0] text-sm focus:outline-none focus:border-[#C4532E]">
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-white rounded-2xl border border-[#E6DDD0] p-6 flex flex-col justify-between gap-5">
+            <div>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-[#1E4635] mb-2">Vista previa de tu mensaje</p>
+              <pre id="am-custom-wa-preview" class="whitespace-pre-wrap font-sans text-xs text-[#44403C] bg-[#FAF8F5] p-4 rounded-xl border border-[#E6DDD0] leading-relaxed"></pre>
+            </div>
+            <button type="submit" class="w-full py-4 px-6 rounded-xl am-btn-primary font-bold text-sm flex items-center justify-center gap-2 cursor-pointer">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+              <span>Enviar consulta por WhatsApp</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 8. PREGUNTAS FRECUENTES (PARIDAD 1:1 CON SCHEMA FAQPAGE)              -->
+    <!-- ===================================================================== -->
+    <section class="py-16 sm:py-20 px-4 sm:px-6 bg-[#FAF8F5] border-b border-[#E6DDD0]" aria-labelledby="am-faq-heading">
+      <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-10">
+          <span class="text-xs font-bold uppercase tracking-[0.18em] text-[#C4532E]">Dudas habituales</span>
+          <h2 id="am-faq-heading" class="font-serif-editorial text-3xl sm:text-4xl font-semibold text-[#1C1917] mt-2">Preguntas frecuentes</h2>
+        </div>
+
+        <div>
+          <details class="am-accordion" open>
+            <summary class="text-sm sm:text-base font-semibold text-[#1C1917]">¿Cómo se reserva una excursión o paquete en Andes &amp; Mundo Viajes?</summary>
+            <div class="pb-5 pl-7 text-sm text-[#57534E] leading-relaxed">
+              Elegís el destino que te interesa, revisás el itinerario completo y tocás el botón de WhatsApp. Un asesor en San Juan confirma disponibilidad en el momento y te envía las opciones de pago en pesos, dólares o cuotas.
+            </div>
+          </details>
+          <details class="am-accordion">
+            <summary class="text-sm sm:text-base font-semibold text-[#1C1917]">¿Las excursiones en San Juan incluyen traslado desde el hotel?</summary>
+            <div class="pb-5 pl-7 text-sm text-[#57534E] leading-relaxed">
+              Sí. Todas nuestras salidas receptivas a Ischigualasto, Barreal y la Ruta del Vino incluyen retiro y regreso por alojamientos céntricos de San Juan Capital en unidades habilitadas con guía.
+            </div>
+          </details>
+          <details class="am-accordion">
+            <summary class="text-sm sm:text-base font-semibold text-[#1C1917]">¿Se pueden armar viajes a medida para familias o grupos privados?</summary>
+            <div class="pb-5 pl-7 text-sm text-[#57534E] leading-relaxed">
+              Sí. Podés usar el asistente de viaje a medida en esta portada para indicarnos destino, cantidad de viajeros y fecha aproximada, y diseñamos un itinerario personalizado ajustado a tu presupuesto.
+            </div>
+          </details>
+          <details class="am-accordion">
+            <summary class="text-sm sm:text-base font-semibold text-[#1C1917]">¿Cuentan con habilitación oficial y oficina física en San Juan?</summary>
+            <div class="pb-5 pl-7 text-sm text-[#57534E] leading-relaxed">
+              Operamos con Legajo EVT habilitado y atención presencial en el microcentro de San Juan Capital, además de seguimiento continuo por WhatsApp antes y durante todo el viaje.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 9. BLOQUE COMERCIAL DE ERIK WEBSITE PARA AGENCIAS DE VIAJES           -->
+    <!-- ($1.500.000 ARS DESARROLLO COMPLETO + $100.000 ARS/MES 15 CAMBIOS)    -->
+    <!-- ===================================================================== -->
+    <section id="propuesta-erik-agencias" class="py-16 sm:py-24 px-4 sm:px-6 bg-slate-950 text-white border-t-4 border-emerald-500">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-bold mb-4">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span>Propuesta Comercial para Agencias de Viajes · Erik Website</span>
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white mb-4">
+            ¿Querés una plataforma web como esta para tu Agencia de Viajes?
+          </h2>
+          <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+            Esta demo muestra la estructura real que hoy te diferencia en San Juan: una vidriera editorial rápida en celulares, con categorías claras (Receptivo, Nacional e Internacional), fichas completas de cada salida y derivación directa a tu WhatsApp. <strong>Adaptamos 100% los colores, logotipo, categorías y excursiones a la identidad de tu agencia.</strong>
+          </p>
+        </div>
+
+        <div class="bg-white text-slate-900 rounded-3xl p-6 sm:p-10 shadow-2xl border-2 border-emerald-500 grid lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-5 lg:border-r border-slate-200 lg:pr-8 space-y-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-md">Plataforma Completa a Medida</span>
+              <p class="text-xs text-slate-500 mt-3 font-medium">Diseño, arquitectura multipágina y puesta en marcha:</p>
+              <div class="flex items-baseline gap-1.5 mt-1">
+                <span class="text-4xl font-extrabold text-slate-900 tabular-nums">$1.500.000</span>
+                <span class="text-xs font-bold text-slate-500">ARS</span>
+              </div>
+              <p class="text-xs text-emerald-700 font-semibold mt-1">50% al iniciar y 50% contra entrega final aprobada</p>
+            </div>
+
+            <div class="pt-5 border-t border-slate-200">
+              <p class="text-xs text-slate-500 font-medium">Mantenimiento Activo + Operación de Catálogo:</p>
+              <div class="flex items-baseline gap-1.5 mt-1">
+                <span class="text-3xl font-extrabold text-emerald-600 tabular-nums">$100.000</span>
+                <span class="text-xs font-bold text-slate-500">ARS / mes</span>
+              </div>
+              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                Incluye hosting de alta velocidad, certificado de seguridad y <strong>hasta 15 actualizaciones mensuales</strong> (cargar nuevas excursiones o salidas grupales, actualizar tarifas, fechas y promociones por WhatsApp sin perder tiempo).
+              </p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 space-y-4">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500">Qué resuelve esta inversión para tu agencia:</h3>
+            <ul class="space-y-3 text-xs sm:text-sm text-slate-700">
+              <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span><span><strong>Imagen a la altura de tus viajes:</strong> salís de las plantillas viejas o pesadas y presentás tus destinos con calidad internacional, pensada primero para el celular.</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span><span><strong>Catálogo flexible por categorías:</strong> si tu agencia solo hace emisivo o solo receptivo, ajustamos las secciones y subpáginas a tu operación real.</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span><span><strong>Preparada para aparecer en Google:</strong> cada destino y excursión tiene su propia página limpia para captar turistas que buscan salidas en San Juan y viajeros locales.</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span><span><strong>Consultas filtradas directo a tu WhatsApp:</strong> el cliente llega habiendo leído el itinerario, el precio orientativo y lo que incluye, listo para cerrar.</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span><span><strong>Cero dolor de cabeza para actualizar promos:</strong> con el plan mensual nos mandás el flyer o el texto de la nueva salida y nosotros la dejamos publicada y prolija.</span></li>
+            </ul>
+
+            <div class="pt-4 flex flex-col sm:flex-row gap-3">
+              <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20Vi%20la%20demo%20para%20Agencias%20de%20Viajes%20y%20quiero%20consultar%20para%20renovar%20la%20web%20de%20mi%20agencia." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-sm transition-colors">
+                <span>Consultar por WhatsApp</span>
+              </a>
+              <a href="/demos/agencia-viajes/san-juan/ischigualasto-talampaya/" class="inline-flex items-center justify-center px-5 py-3.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-xs sm:text-sm transition-colors">
+                Ver ficha completa de excursión →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER DE 2 NIVELES MOBILE FIRST -->
+  <footer class="bg-[#1C1917] text-[#A8A29E] py-10 px-4 sm:px-6 text-xs border-t border-white/10 overflow-hidden">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 pb-6 border-b border-white/10">
+      <div>
+        <strong class="font-serif-editorial text-white text-base block">Andes &amp; Mundo Viajes</strong>
+        <p class="mt-1">Demo interactiva de plataforma para agencias de turismo · Desarrollada por <a href="/" class="text-emerald-400 hover:underline font-semibold">Erik Website</a>.</p>
+      </div>
+      <div class="flex flex-wrap gap-x-6 gap-y-2 text-xs font-medium">
+        <a href="/demos/agencia-viajes/san-juan/" class="hover:text-white transition-colors">Viví San Juan</a>
+        <a href="/demos/agencia-viajes/argentina/" class="hover:text-white transition-colors">Argentina</a>
+        <a href="/demos/agencia-viajes/internacional/" class="hover:text-white transition-colors">Internacional</a>
+        <a href="/#demos" class="hover:text-white transition-colors">Más Demos</a>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto pt-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px]">
+      <span>© 2026 Andes &amp; Mundo Viajes (Demo) · Legajo EVT 18.420 (Referencial)</span>
+      <span>San Juan, Argentina · Diseño web a medida por Erik Website</span>
+    </div>
+  </footer>
+
+  <!-- MOBILE ACTION DOCK (STICKY EN CELULARES) -->
+  <aside aria-label="Accesos rápidos móvil" class="fixed bottom-0 left-0 right-0 z-40 bg-[#FAF8F5]/95 backdrop-blur-lg border-t border-[#E6DDD0] px-4 py-2.5 flex md:hidden items-center justify-between gap-3 shadow-2xl">
+    <div class="leading-tight">
+      <span class="block text-xs font-bold text-[#1C1917]">Andes &amp; Mundo</span>
+      <span class="block text-[10px] text-[#57534E]">Asesoramiento en San Juan</span>
+    </div>
+    <div class="flex items-center gap-2">
+      <a href="#catalogo-destacado" class="px-3.5 py-2 rounded-full bg-white border border-[#E6DDD0] text-[#1C1917] text-xs font-bold">Destinos</a>
+      <a href="#armar-viaje" class="px-4 py-2 rounded-full am-btn-primary text-xs font-bold">Consultar</a>
+    </div>
+  </aside>
+
+  <script type="module" src="./turismo.js"></script>
+</body>
+</html>

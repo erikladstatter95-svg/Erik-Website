@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <!-- Filtro de Tráfico Interno (Capa 1: ?soy_erik=1 / localhost / localStorage) -->
+  <script id="ew-internal-filter">
+    (function() {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik');
+        if (mode === '1') { localStorage.setItem('ew_ignore_analytics', '1'); }
+        else if (mode === '0') { localStorage.removeItem('ew_ignore_analytics'); }
+        if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' || localStorage.getItem('ew_ignore_analytics') === '1') {
+          window._ewIgnoreAnalytics = true;
+          window['ga-disable-G-KWD0WYVK4J'] = true;
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paquetes Turísticos por Argentina: Norte, Centro y Sur</title>
+  <meta name="description" content="Viajá por Argentina desde San Juan con paquetes a El Calafate, Salta y Sierras de Córdoba. Aéreo o bus, hotelería seleccionada y asesoramiento por WhatsApp.">
+  <link rel="canonical" href="https://erikwebsite.com/demos/agencia-viajes/argentina/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://erikwebsite.com/demos/agencia-viajes/argentina/">
+  <meta property="og:title" content="Paquetes Turísticos por Argentina: Norte, Centro y Sur">
+  <meta property="og:description" content="Salidas nacionales desde San Juan a Patagonia, Norte Argentino y Sierras de Córdoba con tarifas claras y atención directa.">
+  <meta property="og:image" content="https://erikwebsite.com/images/turismo/patagonia-glaciar.webp">
+  <meta property="og:locale" content="es_AR">
+
+  <!-- Google Tag GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWD0WYVK4J"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (!window._ewIgnoreAnalytics) { gtag('js', new Date()); gtag('config', 'G-KWD0WYVK4J'); }
+  </script>
+
+  <!-- Meta Pixel -->
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1143177121539028');
+    if (!window._ewIgnoreAnalytics) fbq('track', 'PageView');
+  </script>
+
+  <!-- Tipografía Editorial Cálida -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/src/styles/main.css">
+  <link rel="stylesheet" href="../turismo.css">
+
+  <!-- Datos Estructurados Schema.org: CollectionPage + BreadcrumbList + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://erikwebsite.com/demos/agencia-viajes/argentina/#collection",
+        "name": "Paquetes por Argentina: Patagonia, Norte y Sierras de Córdoba",
+        "description": "Paquetes turísticos nacionales desde San Juan hacia el Sur, Norte y Centro de Argentina con vuelos o bus cama, hotelería y excursiones.",
+        "url": "https://erikwebsite.com/demos/agencia-viajes/argentina/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://erikwebsite.com/demos/agencia-viajes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Destinos de Argentina",
+            "item": "https://erikwebsite.com/demos/agencia-viajes/argentina/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Los paquetes nacionales salen desde San Juan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Armamos las salidas aéreas desde el aeropuerto Domingo Faustino Sarmiento de San Juan (o combinadas desde Mendoza si mejora el horario) y las salidas en bus cama directo desde la terminal local."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Se pueden abonar los paquetes por Argentina en pesos o cuotas?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Trabajamos con transferencias en pesos, congelamiento de tarifa con seña y planes en cuotas con tarjetas bancarias según promociones vigentes al momento de la reserva."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Puedo sumar noches adicionales o cambiar la categoría del hotel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Claro. Cada tarifa publicada sirve como base de referencia; nuestro asesor ajusta cantidad de noches, régimen de comidas y excursiones opcionales a tu medida antes de emitir."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="bg-[#FAF8F5] text-[#1C1917] flex flex-col min-h-screen has-mobile-dock selection:bg-[#C4532E] selection:text-white">
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1143177121539028&ev=PageView&noscript=1" alt=""></noscript>
+
+  <!-- Barra superior de Demo Erik Website -->
+  <aside aria-label="Aviso de demo interactiva" class="bg-[#1C1917] text-[#E6DDD0] text-[11px] sm:text-xs border-b border-white/10 sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-[#C4532E]"></span>
+        <span class="font-semibold text-white">Demo Boutique para Agencias de Viajes</span>
+        <span class="hidden md:inline text-[#A8A29E]">• Página categoría: Destinos de Argentina (Norte, Centro y Sur)</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="/demos/agencia-viajes/#propuesta-erik-agencias" class="text-emerald-400 hover:text-emerald-300 font-bold underline">
+          Ver inversión y mantenimiento
+        </a>
+        <a href="/" class="px-2.5 py-1 rounded-md bg-white/10 hover:bg-white/20 text-white font-semibold transition-colors">
+          Volver a Erik Website
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Header Principal -->
+  <header class="bg-[#FAF8F5]/95 backdrop-blur-md border-b border-[#E6DDD0] sticky top-[36px] sm:top-[38px] z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <a href="/demos/agencia-viajes/" class="flex items-center gap-3 group">
+        <span class="w-9 h-9 rounded-full bg-[#1E4635] text-[#FAF8F5] flex items-center justify-center font-serif-editorial font-bold text-base shrink-0">AM</span>
+        <div class="flex flex-col leading-tight">
+          <span class="font-serif-editorial font-bold text-lg sm:text-xl text-[#1C1917] tracking-tight">Andes &amp; Mundo</span>
+          <span class="text-[10px] uppercase tracking-[0.18em] text-[#57534E] font-semibold">Viajes &amp; Experiencias · San Juan</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-7 text-sm font-medium text-[#44403C]">
+        <a href="/demos/agencia-viajes/" class="hover:text-[#C4532E] transition-colors">Inicio</a>
+        <a href="/demos/agencia-viajes/san-juan/" class="hover:text-[#C4532E] transition-colors">Viví San Juan</a>
+        <a href="/demos/agencia-viajes/argentina/" class="text-[#C4532E] font-semibold">Argentina</a>
+        <a href="/demos/agencia-viajes/internacional/" class="hover:text-[#C4532E] transition-colors">Internacional</a>
+        <a href="/demos/agencia-viajes/#armar-viaje" class="hover:text-[#C4532E] transition-colors">Viajes a Medida</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <a href="https://wa.me/5492645185359?text=Hola%20Andes%20%26%20Mundo%20Viajes!%20Quiero%20consultar%20por%20paquetes%20en%20Argentina." target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-full am-btn-primary text-xs font-bold shadow-sm">
+          <span>Consultar por WhatsApp</span>
+        </a>
+        <button id="am-mobile-menu-btn" type="button" aria-expanded="false" aria-controls="am-mobile-menu" aria-label="Abrir menú" class="lg:hidden w-11 h-11 rounded-full border border-[#E6DDD0] bg-white flex items-center justify-center text-[#1C1917] cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="am-mobile-menu" aria-label="Navegación móvil" class="hidden lg:hidden bg-white border-t border-[#E6DDD0] px-4 py-4 space-y-2 text-sm font-semibold text-[#1C1917] shadow-lg">
+      <a href="/demos/agencia-viajes/" class="block px-3 py-2.5 rounded-xl hover:bg-[#FAF8F5]">Inicio</a>
+      <a href="/demos/agencia-viajes/san-juan/" class="block px-3 py-2.5 rounded-xl hover:bg-[#FAF8F5]">Viví San Juan (Receptivo)</a>
+      <a href="/demos/agencia-viajes/argentina/" class="block px-3 py-2.5 rounded-xl bg-[#FAF8F5] text-[#C4532E]">Destinos de Argentina</a>
+      <a href="/demos/agencia-viajes/internacional/" class="block px-3 py-2.5 rounded-xl hover:bg-[#FAF8F5]">Internacional (Brasil, Caribe y Europa)</a>
+      <a href="/demos/agencia-viajes/#armar-viaje" class="block px-3 py-2.5 rounded-xl hover:bg-[#FAF8F5]">Armá tu Viaje a Medida</a>
+    </nav>
+  </header>
+
+  <main class="flex-grow">
+    <!-- Hero Editorial Argentina -->
+    <section class="relative overflow-hidden bg-[#1C1917] text-white">
+      <div class="absolute inset-0">
+        <img src="/images/turismo/patagonia-glaciar.webp"
+             alt="Glaciar Perito Moreno en El Calafate, Patagonia Argentina"
+             fetchpriority="high"
+             width="1200" height="750"
+             class="w-full h-full object-cover opacity-80">
+        <div class="absolute inset-0 bg-gradient-to-t from-[#1C1917]/92 via-[#1C1917]/40 to-[#1C1917]/25"></div>
+      </div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 pt-10 pb-16 sm:pt-14 sm:pb-24">
+        <nav aria-label="Ruta de navegación" class="flex items-center gap-2 text-xs text-[#E6DDD0]/85 mb-6 font-medium">
+          <a href="/demos/agencia-viajes/" class="hover:text-white underline-offset-4 hover:underline">Inicio</a>
+          <span aria-hidden="true">/</span>
+          <span class="text-white font-semibold">Argentina</span>
+        </nav>
+
+        <div class="max-w-3xl">
+          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-xs font-semibold text-[#FAF8F5] mb-4">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#E89B6C]"></span>
+            <span>Salidas Nacionales · Pagos en pesos y cuotas</span>
+          </span>
+          <h1 class="font-serif-editorial text-3xl sm:text-5xl font-semibold tracking-tight leading-[1.1] text-white mb-4">
+            Paquetes por Argentina: Patagonia, Norte y Sierras de Córdoba
+          </h1>
+          <p class="text-sm sm:text-lg text-[#F3EDE4]/95 leading-relaxed max-w-2xl">
+            Organizamos tus vacaciones por las tres grandes regiones del país fuera de Cuyo: el hielo milenario del Sur, los colores de la Quebrada en el Norte y escapadas a las Sierras del Centro, con todo resuelto desde San Juan.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo Regional: Sur, Norte y Centro -->
+    <section class="py-14 sm:py-20 px-4 sm:px-6 bg-[#FAF8F5] border-b border-[#E6DDD0]">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.18em] text-[#C4532E]">3 regiones icónicas de Argentina</span>
+            <h2 class="font-serif-editorial text-3xl sm:text-4xl font-semibold text-[#1C1917] mt-2">
+              Sur, Norte y Centro con tarifas de referencia
+            </h2>
+          </div>
+          <p class="text-sm text-[#57534E] max-w-md">
+            Entrá al paquete de El Calafate para recorrer una ficha completa con itinerario día por día, galería y cotizador interactivo por pasajeros.
+          </p>
+        </div>
+
+        <div class="space-y-8">
+          <!-- 1. SUR: El Calafate (Ficha Completa Activa) -->
+          <article class="bg-white rounded-3xl border-2 border-[#1E4635]/25 overflow-hidden shadow-sm hover:shadow-md transition-shadow grid lg:grid-cols-12">
+            <a href="/demos/agencia-viajes/argentina/el-calafate-glaciares/" class="lg:col-span-5 relative aspect-[16/10] lg:aspect-auto overflow-hidden bg-[#1C1917] group block">
+              <img src="/images/turismo/patagonia-glaciar.webp" alt="Paquete turístico a El Calafate y Glaciar Perito Moreno" loading="lazy" decoding="async" width="1200" height="750" class="w-full h-full object-cover am-card-img">
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#1E4635] text-white text-xs font-bold shadow-sm">Sur · Ficha Completa Interactiva</span>
+              <span class="absolute bottom-4 right-4 px-3 py-1 rounded-lg bg-black/75 text-white text-xs font-semibold">4 Noches · Aéreo + Hotel</span>
+            </a>
+            <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-6">
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-[#C4532E] mb-2">Región Sur · Patagonia Argentina</p>
+                <h3 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#1C1917] mb-3">
+                  <a href="/demos/agencia-viajes/argentina/el-calafate-glaciares/" class="hover:text-[#C4532E] transition-colors">
+                    El Calafate y Glaciar Perito Moreno
+                  </a>
+                </h3>
+                <p class="text-sm text-[#57534E] leading-relaxed mb-5">
+                  Cuatro noches en la capital nacional de los glaciares con pasajes aéreos con equipaje, traslados aeropuerto-hotel, desayuno patagónico y excursión completa a las pasarelas del Parque Nacional Los Glaciares.
+                </p>
+                <div class="grid sm:grid-cols-2 gap-2.5 text-xs text-[#44403C]">
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#1E4635] shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>Aéreos ida y vuelta con carry-on incluido</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#1E4635] shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>4 noches en hotel céntrico con desayuno</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#1E4635] shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>Excursión guiada al Glaciar Perito Moreno</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#1E4635] shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>Opción de navegación Todos los Glaciares</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-5 border-t border-[#F3EDE4] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <span class="text-[11px] uppercase tracking-wider text-[#78716C] block">Por pasajero en base doble</span>
+                  <strong class="text-2xl font-extrabold text-[#1C1917] tabular-nums">$890.000 ARS</strong>
+                </div>
+                <a href="/demos/agencia-viajes/argentina/el-calafate-glaciares/" class="px-6 py-3 rounded-full am-btn-primary text-xs sm:text-sm font-bold text-center">
+                  Ver paquete completo e itinerario →
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. NORTE: Salta, Cafayate y Quebrada de Humahuaca -->
+          <article class="bg-white rounded-3xl border border-[#E6DDD0] overflow-hidden shadow-sm hover:shadow-md transition-shadow grid lg:grid-cols-12">
+            <div class="lg:col-span-5 relative aspect-[16/10] lg:aspect-auto overflow-hidden bg-[#1C1917] group">
+              <img src="/images/turismo/salta-norte.webp" alt="Cerro de los Siete Colores y Norte Argentino en Salta y Jujuy" loading="lazy" decoding="async" width="1200" height="750" class="w-full h-full object-cover am-card-img">
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/95 text-[#1C1917] text-xs font-bold">Región Norte · NOA</span>
+              <span class="absolute bottom-4 right-4 px-3 py-1 rounded-lg bg-black/75 text-white text-xs font-semibold">5 Noches · Bus o Aéreo</span>
+            </div>
+            <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-6">
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-[#C4532E] mb-2">Región Norte · Salta y Jujuy</p>
+                <h3 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#1C1917] mb-3">
+                  Salta, Cafayate y Quebrada de Humahuaca
+                </h3>
+                <p class="text-sm text-[#57534E] leading-relaxed mb-5">
+                  Un recorrido clásico por lo mejor del norte argentino: Quebrada de las Conchas y bodegas de Cafayate, Purmamarca y el Cerro de los Siete Colores, Tilcara y peña folclórica salteña con coordinador local.
+                </p>
+                <div class="grid sm:grid-cols-2 gap-2.5 text-xs text-[#44403C]">
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#1E4635] shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>5 noches de hotelería con desayuno buffet</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#1E4635] shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>Excursiones a Cafayate y Quebrada incluidas</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#1E4635] shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>Salida en bus cama directo o modalidad aérea</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#1E4635] shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>Opción de sumar Salinas Grandes y Cachi</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-5 border-t border-[#F3EDE4] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <span class="text-[11px] uppercase tracking-wider text-[#78716C] block">Tarifa de referencia desde</span>
+                  <strong class="text-2xl font-extrabold text-[#1C1917] tabular-nums">$540.000 ARS</strong>
+                </div>
+                <a href="https://wa.me/5492645185359?text=Hola%20Andes%20%26%20Mundo%20Viajes!%20Quiero%20consultar%20fechas%20y%20tarifas%20del%20paquete%20a%20Salta%2C%20Cafayate%20y%20Quebrada%20de%20Humahuaca." target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-full am-btn-forest text-xs sm:text-sm font-bold text-center">
+                  Consultar fechas por WhatsApp
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. CENTRO: Sierras de Córdoba -->
+          <article class="bg-white rounded-3xl border border-[#E6DDD0] overflow-hidden shadow-sm hover:shadow-md transition-shadow grid lg:grid-cols-12">
+            <div class="lg:col-span-5 relative aspect-[16/10] lg:aspect-auto overflow-hidden bg-[#1C1917] group">
+              <img src="/images/turismo/cordoba-sierras.webp" alt="Sierras de Córdoba, Villa General Belgrano y Valle de Calamuchita" loading="lazy" decoding="async" width="1200" height="750" class="w-full h-full object-cover am-card-img">
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/95 text-[#1C1917] text-xs font-bold">Región Centro · Sierras</span>
+              <span class="absolute bottom-4 right-4 px-3 py-1 rounded-lg bg-black/75 text-white text-xs font-semibold">3 Noches · Escapada</span>
+            </div>
+            <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-6">
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-[#C4532E] mb-2">Región Centro · Valle de Calamuchita, Córdoba</p>
+                <h3 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#1C1917] mb-3">
+                  Villa General Belgrano y La Cumbrecita
+                </h3>
+                <p class="text-sm text-[#57534E] leading-relaxed mb-5">
+                  La escapada ideal de fin de semana largo saliendo desde San Juan en bus cama. Tres noches de descanso serrano con media pensión, paseo peatonal por La Cumbrecita y tarde libre en el centro centroeuropeo de Villa General Belgrano.
+                </p>
+                <div class="grid sm:grid-cols-2 gap-2.5 text-xs text-[#44403C]">
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#1E4635] shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>Bus cama ida y vuelta directo desde San Juan</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#1E4635] shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>3 noches en posada serrana con media pensión</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#1E4635] shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>Paseo guiado a La Cumbrecita y Dique Los Molinos</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#1E4635] shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>Coordinador acompañante todo el viaje</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-5 border-t border-[#F3EDE4] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <span class="text-[11px] uppercase tracking-wider text-[#78716C] block">Tarifa por persona desde</span>
+                  <strong class="text-2xl font-extrabold text-[#1C1917] tabular-nums">$345.000 ARS</strong>
+                </div>
+                <a href="https://wa.me/5492645185359?text=Hola%20Andes%20%26%20Mundo%20Viajes!%20Quiero%20consultar%20pr%C3%B3ximas%20salidas%20para%20Villa%20General%20Belgrano%20y%20La%20Cumbrecita." target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-full am-btn-forest text-xs sm:text-sm font-bold text-center">
+                  Consultar fechas por WhatsApp
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beneficios de reservar con agencia local -->
+    <section class="py-14 sm:py-20 px-4 sm:px-6 bg-[#F3EDE4]/70 border-b border-[#E6DDD0]">
+      <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-3xl bg-white border border-[#E6DDD0]">
+          <p class="font-serif-editorial text-xl font-semibold text-[#1C1917] mb-2">Conexiones pensadas desde San Juan</p>
+          <p class="text-xs sm:text-sm text-[#57534E] leading-relaxed">
+            Buscamos combinaciones reales sin escalas eternas, comparando vuelos desde el aeropuerto local y salidas por Mendoza para cuidar tus horas de viaje.
+          </p>
+        </div>
+        <div class="p-6 rounded-3xl bg-white border border-[#E6DDD0]">
+          <p class="font-serif-editorial text-xl font-semibold text-[#1C1917] mb-2">Pagos en pesos y seña flexible</p>
+          <p class="text-xs sm:text-sm text-[#57534E] leading-relaxed">
+            Asegurás tu lugar con una seña y terminás de cancelar antes de viajar, con recibo oficial y sin cargos ocultos en la tarjeta.
+          </p>
+        </div>
+        <div class="p-6 rounded-3xl bg-white border border-[#E6DDD0]">
+          <p class="font-serif-editorial text-xl font-semibold text-[#1C1917] mb-2">Acompañamiento si reprograman un vuelo</p>
+          <p class="text-xs sm:text-sm text-[#57534E] leading-relaxed">
+            Si la aerolínea cambia un horario, nuestro equipo reacomoda tus traslados y check-in del hotel sin que tengas que llamar a un call center.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preguntas Frecuentes (Paridad 1:1 con FAQPage) -->
+    <section class="py-14 sm:py-20 px-4 sm:px-6 bg-[#FAF8F5] border-b border-[#E6DDD0]" aria-labelledby="ar-faq-title">
+      <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-10">
+          <span class="text-xs font-bold uppercase tracking-[0.18em] text-[#C4532E]">Dudas frecuentes</span>
+          <h2 id="ar-faq-title" class="font-serif-editorial text-3xl font-semibold text-[#1C1917] mt-2">Sobre nuestros viajes por Argentina</h2>
+        </div>
+
+        <div>
+          <details class="am-accordion" open>
+            <summary class="text-sm sm:text-base font-semibold text-[#1C1917]">¿Los paquetes nacionales salen desde San Juan?</summary>
+            <div class="pb-5 pl-7 text-sm text-[#57534E] leading-relaxed">
+              Sí. Armamos las salidas aéreas desde el aeropuerto Domingo Faustino Sarmiento de San Juan (o combinadas desde Mendoza si mejora el horario) y las salidas en bus cama directo desde la terminal local.
+            </div>
+          </details>
+          <details class="am-accordion">
+            <summary class="text-sm sm:text-base font-semibold text-[#1C1917]">¿Se pueden abonar los paquetes por Argentina en pesos o cuotas?</summary>
+            <div class="pb-5 pl-7 text-sm text-[#57534E] leading-relaxed">
+              Sí. Trabajamos con transferencias en pesos, congelamiento de tarifa con seña y planes en cuotas con tarjetas bancarias según promociones vigentes al momento de la reserva.
+            </div>
+          </details>
+          <details class="am-accordion">
+            <summary class="text-sm sm:text-base font-semibold text-[#1C1917]">¿Puedo sumar noches adicionales o cambiar la categoría del hotel?</summary>
+            <div class="pb-5 pl-7 text-sm text-[#57534E] leading-relaxed">
+              Claro. Cada tarifa publicada sirve como base de referencia; nuestro asesor ajusta cantidad de noches, régimen de comidas y excursiones opcionales a tu medida antes de emitir.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Banner compacto Erik Website -->
+    <section class="py-12 px-4 sm:px-6 bg-slate-950 text-white border-t-4 border-emerald-500">
+      <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Ejemplo de catálogo nacional · Erik Website</span>
+          <p class="text-base sm:text-lg font-bold text-white mt-1">
+            Cargamos tus salidas grupales y actualizamos precios cada semana por vos.
+          </p>
+          <p class="text-xs text-slate-300 mt-1">Plataforma completa a medida ($1.500.000 ARS) + mantenimiento mensual con 15 cambios incluidos ($100.000 ARS/mes).</p>
+        </div>
+        <a href="/demos/agencia-viajes/#propuesta-erik-agencias" class="px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm transition-colors shrink-0">
+          Ver propuesta completa
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#1C1917] text-[#A8A29E] py-10 px-4 sm:px-6 text-xs border-t border-white/10 overflow-hidden">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 pb-6 border-b border-white/10">
+      <div>
+        <strong class="font-serif-editorial text-white text-base block">Andes &amp; Mundo Viajes</strong>
+        <p class="mt-1">Demo interactiva para agencias de turismo · Desarrollada por <a href="/" class="text-emerald-400 hover:underline font-semibold">Erik Website</a>.</p>
+      </div>
+      <div class="flex flex-wrap gap-x-6 gap-y-2 text-xs font-medium">
+        <a href="/demos/agencia-viajes/" class="hover:text-white transition-colors">Inicio</a>
+        <a href="/demos/agencia-viajes/san-juan/" class="hover:text-white transition-colors">Viví San Juan</a>
+        <a href="/demos/agencia-viajes/internacional/" class="hover:text-white transition-colors">Internacional</a>
+        <a href="/demos/agencia-viajes/argentina/el-calafate-glaciares/" class="hover:text-white transition-colors">El Calafate</a>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto pt-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px]">
+      <span>© 2026 Andes &amp; Mundo Viajes (Demo) · Legajo EVT 18.420 (Referencial)</span>
+      <span>San Juan, Argentina · Diseño web a medida por Erik Website</span>
+    </div>
+  </footer>
+
+  <!-- Mobile Action Dock -->
+  <aside aria-label="Accesos rápidos móvil" class="fixed bottom-0 left-0 right-0 z-40 bg-[#FAF8F5]/95 backdrop-blur-lg border-t border-[#E6DDD0] px-4 py-2.5 flex md:hidden items-center justify-between gap-3 shadow-2xl">
+    <div class="leading-tight">
+      <span class="block text-xs font-bold text-[#1C1917]">Viajes por Argentina</span>
+      <span class="block text-[10px] text-[#57534E]">Norte, Centro y Patagonia</span>
+    </div>
+    <div class="flex items-center gap-2">
+      <a href="/demos/agencia-viajes/argentina/el-calafate-glaciares/" class="px-3.5 py-2 rounded-full bg-white border border-[#E6DDD0] text-[#1C1917] text-xs font-bold">El Calafate</a>
+      <a href="https://wa.me/5492645185359?text=Hola%20Andes%20%26%20Mundo%20Viajes!%20Quiero%20consultar%20por%20paquetes%20en%20Argentina." target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full am-btn-primary text-xs font-bold">WhatsApp</a>
+    </div>
+  </aside>
+
+  <script type="module" src="../turismo.js"></script>
+</body>
+</html>

@@ -185,6 +185,13 @@ export default defineConfig({
 
 
         // Demos Semánticas Principales
+        demo_agencia_viajes: resolve(__dirname, 'demos/agencia-viajes/index.html'),
+        demo_agencia_viajes_sj: resolve(__dirname, 'demos/agencia-viajes/san-juan/index.html'),
+        demo_agencia_viajes_sj_ischigualasto: resolve(__dirname, 'demos/agencia-viajes/san-juan/ischigualasto-talampaya/index.html'),
+        demo_agencia_viajes_ar: resolve(__dirname, 'demos/agencia-viajes/argentina/index.html'),
+        demo_agencia_viajes_ar_calafate: resolve(__dirname, 'demos/agencia-viajes/argentina/el-calafate-glaciares/index.html'),
+        demo_agencia_viajes_intl: resolve(__dirname, 'demos/agencia-viajes/internacional/index.html'),
+        demo_agencia_viajes_intl_buzios: resolve(__dirname, 'demos/agencia-viajes/internacional/buzios-arraial-do-cabo/index.html'),
         estetica: resolve(__dirname, 'demos/estetica/index.html'),
         odontologia: resolve(__dirname, 'demos/odontologia/index.html'),
         psicologia: resolve(__dirname, 'demos/psicologia/index.html'),

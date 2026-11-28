@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <!-- Filtro de Tráfico Interno (Capa 1: ?soy_erik=1 / localhost / localStorage) -->
+  <script id="ew-internal-filter">
+    (function() {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik');
+        if (mode === '1') { localStorage.setItem('ew_ignore_analytics', '1'); }
+        else if (mode === '0') { localStorage.removeItem('ew_ignore_analytics'); }
+        if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' || localStorage.getItem('ew_ignore_analytics') === '1') {
+          window._ewIgnoreAnalytics = true;
+          window['ga-disable-G-KWD0WYVK4J'] = true;
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Excursiones en San Juan: Ischigualasto, Barreal y Vino</title>
+  <meta name="description" content="Descubrí San Juan con excursiones desde tu hotel a Ischigualasto, Talampaya, Barreal y la Ruta del Vino. Tarifas claras y reserva directa por WhatsApp.">
+  <link rel="canonical" href="https://erikwebsite.com/demos/agencia-viajes/san-juan/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://erikwebsite.com/demos/agencia-viajes/san-juan/">
+  <meta property="og:title" content="Excursiones en San Juan: Ischigualasto, Barreal y Vino">
+  <meta property="og:description" content="Salidas receptivas en San Juan con traslado desde el hotel: Ischigualasto, Talampaya, Barreal, astroturismo y bodegas.">
+  <meta property="og:image" content="https://erikwebsite.com/images/turismo/ischigualasto.webp">
+  <meta property="og:locale" content="es_AR">
+
+  <!-- Google Tag GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWD0WYVK4J"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (!window._ewIgnoreAnalytics) { gtag('js', new Date()); gtag('config', 'G-KWD0WYVK4J'); }
+  </script>
+
+  <!-- Meta Pixel -->
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1143177121539028');
+    if (!window._ewIgnoreAnalytics) fbq('track', 'PageView');
+  </script>
+
+  <!-- Tipografía Editorial Cálida -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/src/styles/main.css">
+  <link rel="stylesheet" href="../turismo.css">
+
+  <!-- Datos Estructurados Schema.org: CollectionPage + BreadcrumbList + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://erikwebsite.com/demos/agencia-viajes/san-juan/#collection",
+        "name": "Excursiones en San Juan: Ischigualasto, Barreal y Ruta del Vino",
+        "description": "Catálogo de excursiones receptivas en San Juan con traslado desde el hotel en Capital, guías locales y reserva directa por WhatsApp.",
+        "url": "https://erikwebsite.com/demos/agencia-viajes/san-juan/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://erikwebsite.com/demos/agencia-viajes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Viví San Juan",
+            "item": "https://erikwebsite.com/demos/agencia-viajes/san-juan/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Desde dónde salen las excursiones en San Juan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pasamos a buscarte directamente por hoteles y departamentos céntricos de San Juan Capital. Si te alojás en zonas periféricas, coordinamos un punto de encuentro cómodo sin costo adicional."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuál es la mejor época para visitar Ischigualasto y Barreal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Las salidas operan todo el año. De marzo a noviembre las temperaturas son ideales para caminar los circuitos diurnos, mientras que en verano salimos más temprano para recorrer el parque con clima agradable."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Puedo reservar una excursión privada solo para mi familia o grupo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Además de las salidas grupales regulares, armamos traslados privados en camioneta o minibus para familias y grupos que quieren elegir sus horarios y ritmo de paradas."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="bg-[#FAF8F5] text-[#1C1917] flex flex-col min-h-screen has-mobile-dock selection:bg-[#C4532E] selection:text-white">
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1143177121539028&ev=PageView&noscript=1" alt=""></noscript>
+
+  <!-- Barra superior de Demo Erik Website -->
+  <aside aria-label="Aviso de demo interactiva" class="bg-[#1C1917] text-[#E6DDD0] text-[11px] sm:text-xs border-b border-white/10 sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-[#C4532E]"></span>
+        <span class="font-semibold text-white">Demo Boutique para Agencias de Viajes</span>
+        <span class="hidden md:inline text-[#A8A29E]">• Página categoría: Turismo Receptivo en San Juan</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="/demos/agencia-viajes/#propuesta-erik-agencias" class="text-emerald-400 hover:text-emerald-300 font-bold underline">
+          Ver inversión y mantenimiento
+        </a>
+        <a href="/" class="px-2.5 py-1 rounded-md bg-white/10 hover:bg-white/20 text-white font-semibold transition-colors">
+          Volver a Erik Website
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Header Principal -->
+  <header class="bg-[#FAF8F5]/95 backdrop-blur-md border-b border-[#E6DDD0] sticky top-[36px] sm:top-[38px] z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <a href="/demos/agencia-viajes/" class="flex items-center gap-3 group">
+        <span class="w-9 h-9 rounded-full bg-[#1E4635] text-[#FAF8F5] flex items-center justify-center font-serif-editorial font-bold text-base shrink-0">AM</span>
+        <div class="flex flex-col leading-tight">
+          <span class="font-serif-editorial font-bold text-lg sm:text-xl text-[#1C1917] tracking-tight">Andes &amp; Mundo</span>
+          <span class="text-[10px] uppercase tracking-[0.18em] text-[#57534E] font-semibold">Viajes &amp; Experiencias · San Juan</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-7 text-sm font-medium text-[#44403C]">
+        <a href="/demos/agencia-viajes/" class="hover:text-[#C4532E] transition-colors">Inicio</a>
+        <a href="/demos/agencia-viajes/san-juan/" class="text-[#C4532E] font-semibold">Viví San Juan</a>
+        <a href="/demos/agencia-viajes/argentina/" class="hover:text-[#C4532E] transition-colors">Argentina</a>
+        <a href="/demos/agencia-viajes/internacional/" class="hover:text-[#C4532E] transition-colors">Internacional</a>
+        <a href="/demos/agencia-viajes/#armar-viaje" class="hover:text-[#C4532E] transition-colors">Viajes a Medida</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <a href="https://wa.me/5492645185359?text=Hola%20Andes%20%26%20Mundo%20Viajes!%20Quiero%20consultar%20por%20excursiones%20en%20San%20Juan." target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-full am-btn-primary text-xs font-bold shadow-sm">
+          <span>Consultar por WhatsApp</span>
+        </a>
+        <button id="am-mobile-menu-btn" type="button" aria-expanded="false" aria-controls="am-mobile-menu" aria-label="Abrir menú" class="lg:hidden w-11 h-11 rounded-full border border-[#E6DDD0] bg-white flex items-center justify-center text-[#1C1917] cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="am-mobile-menu" aria-label="Navegación móvil" class="hidden lg:hidden bg-white border-t border-[#E6DDD0] px-4 py-4 space-y-2 text-sm font-semibold text-[#1C1917] shadow-lg">
+      <a href="/demos/agencia-viajes/" class="block px-3 py-2.5 rounded-xl hover:bg-[#FAF8F5]">Inicio</a>
+      <a href="/demos/agencia-viajes/san-juan/" class="block px-3 py-2.5 rounded-xl bg-[#FAF8F5] text-[#C4532E]">Viví San Juan (Receptivo)</a>
+      <a href="/demos/agencia-viajes/argentina/" class="block px-3 py-2.5 rounded-xl hover:bg-[#FAF8F5]">Destinos de Argentina</a>
+      <a href="/demos/agencia-viajes/internacional/" class="block px-3 py-2.5 rounded-xl hover:bg-[#FAF8F5]">Internacional (Brasil, Caribe y Europa)</a>
+      <a href="/demos/agencia-viajes/#armar-viaje" class="block px-3 py-2.5 rounded-xl hover:bg-[#FAF8F5]">Armá tu Viaje a Medida</a>
+    </nav>
+  </header>
+
+  <main class="flex-grow">
+    <!-- Hero Editorial de Categoría -->
+    <section class="relative overflow-hidden bg-[#1C1917] text-white">
+      <div class="absolute inset-0">
+        <img src="/images/turismo/ischigualasto.webp"
+             alt="Parque Provincial Ischigualasto en San Juan con formaciones geológicas al atardecer"
+             fetchpriority="high"
+             width="1200" height="750"
+             class="w-full h-full object-cover opacity-75">
+        <div class="absolute inset-0 bg-gradient-to-t from-[#1C1917]/92 via-[#1C1917]/45 to-[#1C1917]/25"></div>
+      </div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 pt-10 pb-16 sm:pt-14 sm:pb-24">
+        <nav aria-label="Ruta de navegación" class="flex items-center gap-2 text-xs text-[#E6DDD0]/85 mb-6 font-medium">
+          <a href="/demos/agencia-viajes/" class="hover:text-white underline-offset-4 hover:underline">Inicio</a>
+          <span aria-hidden="true">/</span>
+          <span class="text-white font-semibold">Viví San Juan</span>
+        </nav>
+
+        <div class="max-w-3xl">
+          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-xs font-semibold text-[#FAF8F5] mb-4">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#E89B6C]"></span>
+            <span>Turismo Receptivo · Retiro desde tu hotel en Capital</span>
+          </span>
+          <h1 class="font-serif-editorial text-3xl sm:text-5xl font-semibold tracking-tight leading-[1.1] text-white mb-4">
+            Excursiones en San Juan: Ischigualasto, Barreal y Ruta del Vino
+          </h1>
+          <p class="text-sm sm:text-lg text-[#F3EDE4]/95 leading-relaxed max-w-2xl">
+            Recorré los paisajes más emblemáticos de San Juan en salidas regulares o privadas con guías locales, traslados habilitados desde tu alojamiento y tarifas transparentes por WhatsApp.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo de las 3 Excursiones Receptivas -->
+    <section id="excursiones-san-juan" class="py-14 sm:py-20 px-4 sm:px-6 bg-[#FAF8F5] border-b border-[#E6DDD0]">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.18em] text-[#C4532E]">3 salidas destacadas</span>
+            <h2 class="font-serif-editorial text-3xl sm:text-4xl font-semibold text-[#1C1917] mt-2">
+              Elegí tu recorrido por San Juan
+            </h2>
+          </div>
+          <p class="text-sm text-[#57534E] max-w-md">
+            Podés ingresar a la ficha completa de Ischigualasto y Talampaya para ver cómo se presenta cada excursión con itinerario hora por hora, galería y reserva directa.
+          </p>
+        </div>
+
+        <div class="space-y-8">
+          <!-- Excursión 1: Ficha Completa Activa -->
+          <article class="bg-white rounded-3xl border-2 border-[#1E4635]/25 overflow-hidden shadow-sm hover:shadow-md transition-shadow grid lg:grid-cols-12">
+            <a href="/demos/agencia-viajes/san-juan/ischigualasto-talampaya/" class="lg:col-span-5 relative aspect-[16/10] lg:aspect-auto overflow-hidden bg-[#1C1917] group block">
+              <img src="/images/turismo/ischigualasto.webp" alt="Excursión Full Day a Ischigualasto y Talampaya desde San Juan" loading="lazy" decoding="async" width="1200" height="750" class="w-full h-full object-cover am-card-img">
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#1E4635] text-white text-xs font-bold shadow-sm">Ficha Completa Interactiva</span>
+              <span class="absolute bottom-4 right-4 px-3 py-1 rounded-lg bg-black/75 text-white text-xs font-semibold">Full Day · 14 horas</span>
+            </a>
+            <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-6">
+              <div>
+                <div class="flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-[#C4532E] mb-2">
+                  <span>Salidas martes, jueves, sábados y domingos</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Patrimonio UNESCO</span>
+                </div>
+                <h3 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#1C1917] mb-3">
+                  <a href="/demos/agencia-viajes/san-juan/ischigualasto-talampaya/" class="hover:text-[#C4532E] transition-colors">
+                    Ischigualasto (Valle de la Luna) y Talampaya en un Día
+                  </a>
+                </h3>
+                <p class="text-sm text-[#57534E] leading-relaxed mb-5">
+                  La excursión imperdible de San Juan. Combinamos el circuito geológico completo de Ischigualasto con los paredones rojos del Cañón de Talampaya en una jornada organizada al detalle para aprovechar cada parada fotográfica sin apuros.
+                </p>
+                <div class="grid sm:grid-cols-2 gap-2.5 text-xs text-[#44403C]">
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#1E4635] shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>Retiro y regreso por hotel en San Juan</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#1E4635] shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>Guía coordinador durante todo el día</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#1E4635] shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>Paradas en El Hongo, Cancha de Bochas y Museo</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#1E4635] shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>Unidades habilitadas con aire acondicionado</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-5 border-t border-[#F3EDE4] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <span class="text-[11px] uppercase tracking-wider text-[#78716C] block">Tarifa por persona (traslado + guía)</span>
+                  <strong class="text-2xl font-extrabold text-[#1C1917] tabular-nums">$115.000 ARS</strong>
+                </div>
+                <div class="flex flex-wrap gap-2.5">
+                  <a href="/demos/agencia-viajes/san-juan/ischigualasto-talampaya/" class="px-6 py-3 rounded-full am-btn-primary text-xs sm:text-sm font-bold text-center">
+                    Ver ficha completa e itinerario →
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Excursión 2: Barreal, Pampa del Leoncito y Astroturismo -->
+          <article class="bg-white rounded-3xl border border-[#E6DDD0] overflow-hidden shadow-sm hover:shadow-md transition-shadow grid lg:grid-cols-12">
+            <div class="lg:col-span-5 relative aspect-[16/10] lg:aspect-auto overflow-hidden bg-[#1C1917] group">
+              <img src="/images/turismo/barreal-estrellas.webp" alt="Cielo nocturno en Pampa del Leoncito y Barreal, San Juan" loading="lazy" decoding="async" width="1200" height="750" class="w-full h-full object-cover am-card-img">
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/95 text-[#1C1917] text-xs font-bold">Cordillera &amp; Estrellas</span>
+              <span class="absolute bottom-4 right-4 px-3 py-1 rounded-lg bg-black/75 text-white text-xs font-semibold">Full Day o 2 Días</span>
+            </div>
+            <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-6">
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-[#C4532E] mb-2">Valle de Calingasta · Cielos más limpios del hemisferio sur</p>
+                <h3 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#1C1917] mb-3">
+                  Barreal, Pampa del Leoncito y Astroturismo
+                </h3>
+                <p class="text-sm text-[#57534E] leading-relaxed mb-5">
+                  Cruzamos la precordillera bordeando el río San Juan hasta el valle de Barreal. Recorremos la planicie blanca de Pampa del Leoncito con vista panorámica al Cerro Mercedario y cerramos la jornada con observación astronómica guiada.
+                </p>
+                <div class="grid sm:grid-cols-2 gap-2.5 text-xs text-[#44403C]">
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#1E4635] shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>Alameda de Barreal y mirador Los Enamorados</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#1E4635] shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>Parque Nacional El Leoncito y Carrovelismo</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#1E4635] shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>Turno nocturno en observatorio CASLEO / CESCO</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#1E4635] shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>Opción con 1 noche en posada boutique</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-5 border-t border-[#F3EDE4] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <span class="text-[11px] uppercase tracking-wider text-[#78716C] block">Salida de día completo desde</span>
+                  <strong class="text-2xl font-extrabold text-[#1C1917] tabular-nums">$88.000 ARS</strong>
+                </div>
+                <a href="https://wa.me/5492645185359?text=Hola%20Andes%20%26%20Mundo%20Viajes!%20Quiero%20consultar%20disponibilidad%20para%20la%20excursi%C3%B3n%20a%20Barreal%2C%20Pampa%20del%20Leoncito%20y%20Astroturismo." target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-full am-btn-forest text-xs sm:text-sm font-bold text-center">
+                  Consultar disponibilidad por WhatsApp
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Excursión 3: Ruta del Vino y Dique Punta Negra -->
+          <article class="bg-white rounded-3xl border border-[#E6DDD0] overflow-hidden shadow-sm hover:shadow-md transition-shadow grid lg:grid-cols-12">
+            <div class="lg:col-span-5 relative aspect-[16/10] lg:aspect-auto overflow-hidden bg-[#1C1917] group">
+              <img src="/images/turismo/ruta-del-vino.webp" alt="Viñedos y degustación en la Ruta del Vino de San Juan" loading="lazy" decoding="async" width="1200" height="750" class="w-full h-full object-cover am-card-img">
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/95 text-[#1C1917] text-xs font-bold">Enoturismo &amp; Diques</span>
+              <span class="absolute bottom-4 right-4 px-3 py-1 rounded-lg bg-black/75 text-white text-xs font-semibold">Medio Día · 5 horas</span>
+            </div>
+            <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-6">
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-[#C4532E] mb-2">Valles de Tulum, Zonda y Ullum · Salidas diarias</p>
+                <h3 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#1C1917] mb-3">
+                  Ruta del Vino, Aceitera Artesanal y Dique Punta Negra
+                </h3>
+                <p class="text-sm text-[#57534E] leading-relaxed mb-5">
+                  Un circuito relajado de medio día para disfrutar el corazón productivo de San Juan sin manejar. Visitamos dos bodegas seleccionadas con degustación de Syrah de altura, una fábrica de aceite de oliva y la ruta panorámica del Dique Punta Negra.
+                </p>
+                <div class="grid sm:grid-cols-2 gap-2.5 text-xs text-[#44403C]">
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#1E4635] shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>Degustación guiada en 2 bodegas boutique</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#1E4635] shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>Cata de aceites de oliva extra virgen locales</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#1E4635] shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>Parada fotográfica en Dique Punta Negra</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#1E4635] shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>Ideal para combinar con tu día de llegada</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-5 border-t border-[#F3EDE4] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <span class="text-[11px] uppercase tracking-wider text-[#78716C] block">Tarifa por persona desde</span>
+                  <strong class="text-2xl font-extrabold text-[#1C1917] tabular-nums">$64.000 ARS</strong>
+                </div>
+                <a href="https://wa.me/5492645185359?text=Hola%20Andes%20%26%20Mundo%20Viajes!%20Quiero%20consultar%20horarios%20y%20tarifas%20de%20la%20Ruta%20del%20Vino%20y%20Dique%20Punta%20Negra." target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-full am-btn-forest text-xs sm:text-sm font-bold text-center">
+                  Consultar disponibilidad por WhatsApp
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Información práctica para visitantes -->
+    <section class="py-14 sm:py-20 px-4 sm:px-6 bg-[#F3EDE4]/70 border-b border-[#E6DDD0]">
+      <div class="max-w-7xl mx-auto">
+        <div class="max-w-2xl mb-10">
+          <span class="text-xs font-bold uppercase tracking-[0.18em] text-[#1E4635]">Operación local garantizada</span>
+          <h2 class="font-serif-editorial text-3xl font-semibold text-[#1C1917] mt-2">
+            Cómo trabajamos nuestras salidas en San Juan
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="p-6 rounded-3xl bg-white border border-[#E6DDD0]">
+            <p class="font-serif-editorial text-xl font-semibold text-[#1C1917] mb-2">Retiro puntual por tu hotel</p>
+            <p class="text-xs sm:text-sm text-[#57534E] leading-relaxed">
+              Te avisamos por WhatsApp el horario exacto la tarde anterior para que bajes tranquilo sin esperas innecesarias en la recepción.
+            </p>
+          </div>
+          <div class="p-6 rounded-3xl bg-white border border-[#E6DDD0]">
+            <p class="font-serif-editorial text-xl font-semibold text-[#1C1917] mb-2">Vehículos habilitados y confort</p>
+            <p class="text-xs sm:text-sm text-[#57534E] leading-relaxed">
+              Flota moderna habilitada para turismo con seguro de pasajeros, aire acondicionado y choferes con años de experiencia en rutas de montaña.
+            </p>
+          </div>
+          <div class="p-6 rounded-3xl bg-white border border-[#E6DDD0]">
+            <p class="font-serif-editorial text-xl font-semibold text-[#1C1917] mb-2">Combiná 2 o 3 excursiones</p>
+            <p class="text-xs sm:text-sm text-[#57534E] leading-relaxed">
+              Si venís 3 o 4 días a San Juan, armamos tu cronograma completo combinando Ischigualasto, Barreal y Bodegas con tarifa promocional.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preguntas Frecuentes (Paridad 1:1 con FAQPage) -->
+    <section class="py-14 sm:py-20 px-4 sm:px-6 bg-[#FAF8F5] border-b border-[#E6DDD0]" aria-labelledby="sj-faq-title">
+      <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-10">
+          <span class="text-xs font-bold uppercase tracking-[0.18em] text-[#C4532E]">Dudas frecuentes</span>
+          <h2 id="sj-faq-title" class="font-serif-editorial text-3xl font-semibold text-[#1C1917] mt-2">Sobre nuestras excursiones en San Juan</h2>
+        </div>
+
+        <div>
+          <details class="am-accordion" open>
+            <summary class="text-sm sm:text-base font-semibold text-[#1C1917]">¿Desde dónde salen las excursiones en San Juan?</summary>
+            <div class="pb-5 pl-7 text-sm text-[#57534E] leading-relaxed">
+              Pasamos a buscarte directamente por hoteles y departamentos céntricos de San Juan Capital. Si te alojás en zonas periféricas, coordinamos un punto de encuentro cómodo sin costo adicional.
+            </div>
+          </details>
+          <details class="am-accordion">
+            <summary class="text-sm sm:text-base font-semibold text-[#1C1917]">¿Cuál es la mejor época para visitar Ischigualasto y Barreal?</summary>
+            <div class="pb-5 pl-7 text-sm text-[#57534E] leading-relaxed">
+              Las salidas operan todo el año. De marzo a noviembre las temperaturas son ideales para caminar los circuitos diurnos, mientras que en verano salimos más temprano para recorrer el parque con clima agradable.
+            </div>
+          </details>
+          <details class="am-accordion">
+            <summary class="text-sm sm:text-base font-semibold text-[#1C1917]">¿Puedo reservar una excursión privada solo para mi familia o grupo?</summary>
+            <div class="pb-5 pl-7 text-sm text-[#57534E] leading-relaxed">
+              Sí. Además de las salidas grupales regulares, armamos traslados privados en camioneta o minibus para familias y grupos que quieren elegir sus horarios y ritmo de paradas.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Banner compacto Erik Website para dueños de agencias -->
+    <section class="py-12 px-4 sm:px-6 bg-slate-950 text-white border-t-4 border-emerald-500">
+      <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Ejemplo de categoría para tu agencia · Erik Website</span>
+          <p class="text-base sm:text-lg font-bold text-white mt-1">
+            Si tu agencia no trabaja receptivo, reemplazamos esta sección por tu foco principal.
+          </p>
+          <p class="text-xs text-slate-300 mt-1">Plataforma completa a medida ($1.500.000 ARS) + mantenimiento mensual con 15 cambios incluidos ($100.000 ARS/mes).</p>
+        </div>
+        <div class="flex flex-wrap gap-3 shrink-0">
+          <a href="/demos/agencia-viajes/#propuesta-erik-agencias" class="px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm transition-colors">
+            Ver propuesta completa
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#1C1917] text-[#A8A29E] py-10 px-4 sm:px-6 text-xs border-t border-white/10 overflow-hidden">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 pb-6 border-b border-white/10">
+      <div>
+        <strong class="font-serif-editorial text-white text-base block">Andes &amp; Mundo Viajes</strong>
+        <p class="mt-1">Demo interactiva para agencias de turismo · Desarrollada por <a href="/" class="text-emerald-400 hover:underline font-semibold">Erik Website</a>.</p>
+      </div>
+      <div class="flex flex-wrap gap-x-6 gap-y-2 text-xs font-medium">
+        <a href="/demos/agencia-viajes/" class="hover:text-white transition-colors">Inicio</a>
+        <a href="/demos/agencia-viajes/argentina/" class="hover:text-white transition-colors">Argentina</a>
+        <a href="/demos/agencia-viajes/internacional/" class="hover:text-white transition-colors">Internacional</a>
+        <a href="/demos/agencia-viajes/san-juan/ischigualasto-talampaya/" class="hover:text-white transition-colors">Ischigualasto y Talampaya</a>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto pt-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px]">
+      <span>© 2026 Andes &amp; Mundo Viajes (Demo) · Legajo EVT 18.420 (Referencial)</span>
+      <span>San Juan, Argentina · Diseño web a medida por Erik Website</span>
+    </div>
+  </footer>
+
+  <!-- Mobile Action Dock -->
+  <aside aria-label="Accesos rápidos móvil" class="fixed bottom-0 left-0 right-0 z-40 bg-[#FAF8F5]/95 backdrop-blur-lg border-t border-[#E6DDD0] px-4 py-2.5 flex md:hidden items-center justify-between gap-3 shadow-2xl">
+    <div class="leading-tight">
+      <span class="block text-xs font-bold text-[#1C1917]">Viví San Juan</span>
+      <span class="block text-[10px] text-[#57534E]">Excursiones desde $64.000</span>
+    </div>
+    <div class="flex items-center gap-2">
+      <a href="/demos/agencia-viajes/san-juan/ischigualasto-talampaya/" class="px-3.5 py-2 rounded-full bg-white border border-[#E6DDD0] text-[#1C1917] text-xs font-bold">Ischigualasto</a>
+      <a href="https://wa.me/5492645185359?text=Hola%20Andes%20%26%20Mundo%20Viajes!%20Quiero%20consultar%20por%20excursiones%20en%20San%20Juan." target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full am-btn-primary text-xs font-bold">WhatsApp</a>
+    </div>
+  </aside>
+
+  <script type="module" src="../turismo.js"></script>
+</body>
+</html>

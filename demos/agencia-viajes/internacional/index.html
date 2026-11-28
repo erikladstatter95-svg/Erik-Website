@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <!-- Filtro de Tráfico Interno (Capa 1: ?soy_erik=1 / localhost / localStorage) -->
+  <script id="ew-internal-filter">
+    (function() {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik');
+        if (mode === '1') { localStorage.setItem('ew_ignore_analytics', '1'); }
+        else if (mode === '0') { localStorage.removeItem('ew_ignore_analytics'); }
+        if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' || localStorage.getItem('ew_ignore_analytics') === '1') {
+          window._ewIgnoreAnalytics = true;
+          window['ga-disable-G-KWD0WYVK4J'] = true;
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viajes Internacionales desde San Juan: Brasil y Caribe</title>
+  <meta name="description" content="Paquetes internacionales a Brasil, Caribe All Inclusive y circuitos por Europa desde San Juan. Vuelos, asistencia médica y atención real por WhatsApp.">
+  <link rel="canonical" href="https://erikwebsite.com/demos/agencia-viajes/internacional/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://erikwebsite.com/demos/agencia-viajes/internacional/">
+  <meta property="og:title" content="Viajes Internacionales desde San Juan: Brasil y Caribe">
+  <meta property="og:description" content="Salidas a Brasil, resorts All Inclusive en el Caribe y circuitos acompañados por Europa con respaldo de agencia en San Juan.">
+  <meta property="og:image" content="https://erikwebsite.com/images/turismo/brasil-buzios.webp">
+  <meta property="og:locale" content="es_AR">
+
+  <!-- Google Tag GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWD0WYVK4J"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (!window._ewIgnoreAnalytics) { gtag('js', new Date()); gtag('config', 'G-KWD0WYVK4J'); }
+  </script>
+
+  <!-- Meta Pixel -->
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1143177121539028');
+    if (!window._ewIgnoreAnalytics) fbq('track', 'PageView');
+  </script>
+
+  <!-- Tipografía Editorial Cálida -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/src/styles/main.css">
+  <link rel="stylesheet" href="../turismo.css">
+
+  <!-- Datos Estructurados Schema.org: CollectionPage + BreadcrumbList + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://erikwebsite.com/demos/agencia-viajes/internacional/#collection",
+        "name": "Viajes internacionales desde San Juan: Brasil, Caribe y Europa",
+        "description": "Catálogo de paquetes turísticos internacionales organizados por subcategoría: Brasil, Caribe All Inclusive y Europa con asesoramiento en San Juan.",
+        "url": "https://erikwebsite.com/demos/agencia-viajes/internacional/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://erikwebsite.com/demos/agencia-viajes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Viajes Internacionales",
+            "item": "https://erikwebsite.com/demos/agencia-viajes/internacional/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Los paquetes internacionales se pagan en dólares o en pesos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Podés abonar en dólares billete o transferencia para evitar percepciones, o bien en pesos al tipo de cambio oficial más impuestos vigentes al día del pago. Te mostramos ambas opciones claras antes de confirmar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Los viajes al exterior incluyen asistencia médica al viajero?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Todos nuestros paquetes a Brasil, el Caribe y Europa incluyen cobertura médica internacional acorde a los requisitos migratorios de cada destino."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo se coordina el vuelo saliendo desde San Juan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evaluamos tanto salidas conectando desde San Juan vía Buenos Aires como vuelos directos o con una escala desde Mendoza o Santiago de Chile para conseguir la mejor tarifa y menor tiempo de espera."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="bg-[#FAF8F5] text-[#1C1917] flex flex-col min-h-screen has-mobile-dock selection:bg-[#C4532E] selection:text-white">
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1143177121539028&ev=PageView&noscript=1" alt=""></noscript>
+
+  <!-- Barra superior de Demo Erik Website -->
+  <aside aria-label="Aviso de demo interactiva" class="bg-[#1C1917] text-[#E6DDD0] text-[11px] sm:text-xs border-b border-white/10 sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-[#C4532E]"></span>
+        <span class="font-semibold text-white">Demo Boutique para Agencias de Viajes</span>
+        <span class="hidden md:inline text-[#A8A29E]">• Página categoría con subcategorías: Brasil, Caribe y Europa</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="/demos/agencia-viajes/#propuesta-erik-agencias" class="text-emerald-400 hover:text-emerald-300 font-bold underline">
+          Ver inversión y mantenimiento
+        </a>
+        <a href="/" class="px-2.5 py-1 rounded-md bg-white/10 hover:bg-white/20 text-white font-semibold transition-colors">
+          Volver a Erik Website
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Header Principal -->
+  <header class="bg-[#FAF8F5]/95 backdrop-blur-md border-b border-[#E6DDD0] sticky top-[36px] sm:top-[38px] z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <a href="/demos/agencia-viajes/" class="flex items-center gap-3 group">
+        <span class="w-9 h-9 rounded-full bg-[#1E4635] text-[#FAF8F5] flex items-center justify-center font-serif-editorial font-bold text-base shrink-0">AM</span>
+        <div class="flex flex-col leading-tight">
+          <span class="font-serif-editorial font-bold text-lg sm:text-xl text-[#1C1917] tracking-tight">Andes &amp; Mundo</span>
+          <span class="text-[10px] uppercase tracking-[0.18em] text-[#57534E] font-semibold">Viajes &amp; Experiencias · San Juan</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-7 text-sm font-medium text-[#44403C]">
+        <a href="/demos/agencia-viajes/" class="hover:text-[#C4532E] transition-colors">Inicio</a>
+        <a href="/demos/agencia-viajes/san-juan/" class="hover:text-[#C4532E] transition-colors">Viví San Juan</a>
+        <a href="/demos/agencia-viajes/argentina/" class="hover:text-[#C4532E] transition-colors">Argentina</a>
+        <a href="/demos/agencia-viajes/internacional/" class="text-[#C4532E] font-semibold">Internacional</a>
+        <a href="/demos/agencia-viajes/#armar-viaje" class="hover:text-[#C4532E] transition-colors">Viajes a Medida</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <a href="https://wa.me/5492645185359?text=Hola%20Andes%20%26%20Mundo%20Viajes!%20Quiero%20consultar%20por%20viajes%20internacionales." target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-full am-btn-primary text-xs font-bold shadow-sm">
+          <span>Consultar por WhatsApp</span>
+        </a>
+        <button id="am-mobile-menu-btn" type="button" aria-expanded="false" aria-controls="am-mobile-menu" aria-label="Abrir menú" class="lg:hidden w-11 h-11 rounded-full border border-[#E6DDD0] bg-white flex items-center justify-center text-[#1C1917] cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="am-mobile-menu" aria-label="Navegación móvil" class="hidden lg:hidden bg-white border-t border-[#E6DDD0] px-4 py-4 space-y-2 text-sm font-semibold text-[#1C1917] shadow-lg">
+      <a href="/demos/agencia-viajes/" class="block px-3 py-2.5 rounded-xl hover:bg-[#FAF8F5]">Inicio</a>
+      <a href="/demos/agencia-viajes/san-juan/" class="block px-3 py-2.5 rounded-xl hover:bg-[#FAF8F5]">Viví San Juan (Receptivo)</a>
+      <a href="/demos/agencia-viajes/argentina/" class="block px-3 py-2.5 rounded-xl hover:bg-[#FAF8F5]">Destinos de Argentina</a>
+      <a href="/demos/agencia-viajes/internacional/" class="block px-3 py-2.5 rounded-xl bg-[#FAF8F5] text-[#C4532E]">Internacional (Brasil, Caribe y Europa)</a>
+      <a href="/demos/agencia-viajes/#armar-viaje" class="block px-3 py-2.5 rounded-xl hover:bg-[#FAF8F5]">Armá tu Viaje a Medida</a>
+    </nav>
+  </header>
+
+  <main class="flex-grow">
+    <!-- Hero Editorial Internacional -->
+    <section class="relative overflow-hidden bg-[#1C1917] text-white">
+      <div class="absolute inset-0">
+        <img src="/images/turismo/brasil-buzios.webp"
+             alt="Playas de aguas claras en Búzios y Arraial do Cabo, Brasil"
+             fetchpriority="high"
+             width="1200" height="750"
+             class="w-full h-full object-cover opacity-80">
+        <div class="absolute inset-0 bg-gradient-to-t from-[#1C1917]/92 via-[#1C1917]/40 to-[#1C1917]/25"></div>
+      </div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 pt-10 pb-16 sm:pt-14 sm:pb-24">
+        <nav aria-label="Ruta de navegación" class="flex items-center gap-2 text-xs text-[#E6DDD0]/85 mb-6 font-medium">
+          <a href="/demos/agencia-viajes/" class="hover:text-white underline-offset-4 hover:underline">Inicio</a>
+          <span aria-hidden="true">/</span>
+          <span class="text-white font-semibold">Internacional</span>
+        </nav>
+
+        <div class="max-w-3xl">
+          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-xs font-semibold text-[#FAF8F5] mb-4">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#E89B6C]"></span>
+            <span>Turismo Emisivo · Subcategorías por región</span>
+          </span>
+          <h1 class="font-serif-editorial text-3xl sm:text-5xl font-semibold tracking-tight leading-[1.1] text-white mb-4">
+            Viajes internacionales desde San Juan: Brasil, Caribe y Europa
+          </h1>
+          <p class="text-sm sm:text-lg text-[#F3EDE4]/95 leading-relaxed max-w-2xl">
+            Explorá nuestras salidas al exterior organizadas por destino. Incluimos vuelos con conexiones cómodas, hotelería verificada, asistencia al viajero y acompañamiento directo antes y durante tu estadía.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selector de Subcategorías (Brasil / Caribe / Europa) -->
+    <section class="py-12 sm:py-16 px-4 sm:px-6 bg-[#FAF8F5] border-b border-[#E6DDD0]">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-5 pb-8 border-b border-[#E6DDD0]">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.18em] text-[#C4532E]">Elegí tu región internacional</span>
+            <h2 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#1C1917] mt-1">
+              Subcategorías de paquetes al exterior
+            </h2>
+          </div>
+
+          <div class="flex flex-wrap gap-2" role="group" aria-label="Filtrar subcategorías internacionales">
+            <button type="button" data-intl-tab="todos" aria-pressed="true" class="px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-[#1C1917] text-white cursor-pointer transition-all">Todos (6)</button>
+            <button type="button" data-intl-tab="brasil" aria-pressed="false" class="px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white text-[#57534E] border border-[#E6DDD0] hover:border-[#1C1917] hover:text-[#1C1917] cursor-pointer transition-all">Brasil (2)</button>
+            <button type="button" data-intl-tab="caribe" aria-pressed="false" class="px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white text-[#57534E] border border-[#E6DDD0] hover:border-[#1C1917] hover:text-[#1C1917] cursor-pointer transition-all">Caribe (2)</button>
+            <button type="button" data-intl-tab="europa" aria-pressed="false" class="px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white text-[#57534E] border border-[#E6DDD0] hover:border-[#1C1917] hover:text-[#1C1917] cursor-pointer transition-all">Europa (2)</button>
+          </div>
+        </div>
+
+        <div class="mt-10 space-y-14">
+
+          <!-- SUBCATEGORÍA 1: BRASIL -->
+          <div data-intl-group="brasil" id="sub-brasil">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-[#1E4635]">Subcategoría 01</span>
+                <h3 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#1C1917]">Brasil: Playas, Posadas y Río de Janeiro</h3>
+              </div>
+              <p class="text-xs text-[#57534E]">Salidas semanales con vuelos desde Cuyo o Buenos Aires</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+              <!-- Brasil 1: Ficha Completa Activa -->
+              <article class="group bg-white rounded-3xl border-2 border-[#1E4635]/25 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+                <a href="/demos/agencia-viajes/internacional/buzios-arraial-do-cabo/" class="block relative aspect-[16/10] overflow-hidden bg-[#1C1917]">
+                  <img src="/images/turismo/brasil-buzios.webp" alt="Paquete a Búzios y Arraial do Cabo en Brasil" loading="lazy" decoding="async" width="1200" height="750" class="w-full h-full object-cover am-card-img">
+                  <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-[#1E4635] text-white text-[11px] font-bold">Brasil · Ficha Completa</span>
+                  <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-black/70 text-white text-[11px] font-semibold">7 Noches · Aéreo + Posada</span>
+                </a>
+                <div class="p-6 flex flex-col flex-grow justify-between gap-4">
+                  <div>
+                    <h4 class="font-serif-editorial text-2xl font-semibold text-[#1C1917] mb-2">
+                      <a href="/demos/agencia-viajes/internacional/buzios-arraial-do-cabo/" class="hover:text-[#C4532E] transition-colors">Búzios y Paseo en Barco a Arraial do Cabo</a>
+                    </h4>
+                    <p class="text-xs sm:text-sm text-[#57534E] leading-relaxed">
+                      Aéreos con equipaje despachado, traslados desde Río de Janeiro, 7 noches en posada boutique cerca de Rua das Pedras, paseo en barco a las playas turquesas de Arraial y asistencia médica.
+                    </p>
+                  </div>
+                  <div class="pt-4 border-t border-[#F3EDE4] flex items-center justify-between gap-3">
+                    <div>
+                      <span class="text-[10px] uppercase text-[#78716C] block">Tarifa de referencia</span>
+                      <strong class="text-xl font-extrabold text-[#1C1917] tabular-nums">USD 1.190</strong>
+                    </div>
+                    <a href="/demos/agencia-viajes/internacional/buzios-arraial-do-cabo/" class="px-5 py-2.5 rounded-full am-btn-primary text-xs font-bold">Ver Ficha Completa →</a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Brasil 2 -->
+              <article class="group bg-white rounded-3xl border border-[#E6DDD0] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+                <div class="relative aspect-[16/10] overflow-hidden bg-[#1C1917]">
+                  <img src="/images/turismo/brasil-buzios.webp" alt="Paquete a Río de Janeiro y Copacabana" loading="lazy" decoding="async" width="1200" height="750" class="w-full h-full object-cover am-card-img">
+                  <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-[#1C1917] text-[11px] font-bold">Brasil · Ciudad y Playa</span>
+                  <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-black/70 text-white text-[11px] font-semibold">6 Noches · Hotel 4 Est.</span>
+                </div>
+                <div class="p-6 flex flex-col flex-grow justify-between gap-4">
+                  <div>
+                    <h4 class="font-serif-editorial text-2xl font-semibold text-[#1C1917] mb-2">Río de Janeiro y Copacabana Clásico</h4>
+                    <p class="text-xs sm:text-sm text-[#57534E] leading-relaxed">
+                      Seis noches a una cuadra de la playa de Copacabana o Ipanema con desayuno tropical, traslados en destino, city tour a Cristo Redentor y Pan de Azúcar y cobertura al viajero.
+                    </p>
+                  </div>
+                  <div class="pt-4 border-t border-[#F3EDE4] flex items-center justify-between gap-3">
+                    <div>
+                      <span class="text-[10px] uppercase text-[#78716C] block">Tarifa de referencia</span>
+                      <strong class="text-xl font-extrabold text-[#1C1917] tabular-nums">USD 980</strong>
+                    </div>
+                    <a href="https://wa.me/5492645185359?text=Hola%20Andes%20%26%20Mundo%20Viajes!%20Quiero%20consultar%20por%20el%20paquete%20a%20R%C3%ADo%20de%20Janeiro%20y%20Copacabana." target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full am-btn-forest text-xs font-bold">Consultar por WhatsApp</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- SUBCATEGORÍA 2: CARIBE -->
+          <div data-intl-group="caribe" id="sub-caribe">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-[#C4532E]">Subcategoría 02</span>
+                <h3 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#1C1917]">Caribe All Inclusive: República Dominicana y México</h3>
+              </div>
+              <p class="text-xs text-[#57534E]">Resorts seleccionados para familias, parejas y lunas de miel</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+              <article class="group bg-white rounded-3xl border border-[#E6DDD0] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+                <div class="relative aspect-[16/10] overflow-hidden bg-[#1C1917]">
+                  <img src="/images/turismo/caribe-bayahibe.webp" alt="Resort All Inclusive en Bayahíbe y Punta Cana" loading="lazy" decoding="async" width="1200" height="750" class="w-full h-full object-cover am-card-img">
+                  <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-[#1C1917] text-[11px] font-bold">Caribe · Sin Sargazo</span>
+                  <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-black/70 text-white text-[11px] font-semibold">7 Noches · All Inclusive</span>
+                </div>
+                <div class="p-6 flex flex-col flex-grow justify-between gap-4">
+                  <div>
+                    <h4 class="font-serif-editorial text-2xl font-semibold text-[#1C1917] mb-2">Bayahíbe y Punta Cana All Inclusive</h4>
+                    <p class="text-xs sm:text-sm text-[#57534E] leading-relaxed">
+                      Aéreos con equipaje en bodega, traslados privados al resort 5 estrellas sobre playa calma de mar Caribe, gastronomía y bebidas ilimitadas 24 hs y asistencia médica internacional.
+                    </p>
+                  </div>
+                  <div class="pt-4 border-t border-[#F3EDE4] flex items-center justify-between gap-3">
+                    <div>
+                      <span class="text-[10px] uppercase text-[#78716C] block">Tarifa de referencia</span>
+                      <strong class="text-xl font-extrabold text-[#1C1917] tabular-nums">USD 1.850</strong>
+                    </div>
+                    <a href="https://wa.me/5492645185359?text=Hola%20Andes%20%26%20Mundo%20Viajes!%20Quiero%20cotizar%20el%20paquete%20Bayah%C3%ADbe%20y%20Punta%20Cana%20All%20Inclusive." target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full am-btn-forest text-xs font-bold">Consultar por WhatsApp</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="group bg-white rounded-3xl border border-[#E6DDD0] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+                <div class="relative aspect-[16/10] overflow-hidden bg-[#1C1917]">
+                  <img src="/images/turismo/caribe-bayahibe.webp" alt="Playa del Carmen y Riviera Maya All Inclusive" loading="lazy" decoding="async" width="1200" height="750" class="w-full h-full object-cover am-card-img">
+                  <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-[#1C1917] text-[11px] font-bold">Caribe · México</span>
+                  <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-black/70 text-white text-[11px] font-semibold">7 Noches · All Inclusive</span>
+                </div>
+                <div class="p-6 flex flex-col flex-grow justify-between gap-4">
+                  <div>
+                    <h4 class="font-serif-editorial text-2xl font-semibold text-[#1C1917] mb-2">Playa del Carmen y Riviera Maya</h4>
+                    <p class="text-xs sm:text-sm text-[#57534E] leading-relaxed">
+                      Combiná descanso frente al mar con cenotes, parques temáticos y la Quinta Avenida. Incluye vuelos, traslados desde Cancún, 7 noches All Inclusive y asesoramiento sobre excursiones.
+                    </p>
+                  </div>
+                  <div class="pt-4 border-t border-[#F3EDE4] flex items-center justify-between gap-3">
+                    <div>
+                      <span class="text-[10px] uppercase text-[#78716C] block">Tarifa de referencia</span>
+                      <strong class="text-xl font-extrabold text-[#1C1917] tabular-nums">USD 1.990</strong>
+                    </div>
+                    <a href="https://wa.me/5492645185359?text=Hola%20Andes%20%26%20Mundo%20Viajes!%20Quiero%20cotizar%20Playa%20del%20Carmen%20y%20Riviera%20Maya." target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full am-btn-forest text-xs font-bold">Consultar por WhatsApp</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- SUBCATEGORÍA 3: EUROPA -->
+          <div data-intl-group="europa" id="sub-europa">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-[#1E4635]">Subcategoría 03</span>
+                <h3 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#1C1917]">Europa: Salidas Grupales Acompañadas y a Medida</h3>
+              </div>
+              <p class="text-xs text-[#57534E]">Itinerarios culturales sin apuros, hoteles céntricos y guías en español</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+              <article class="group bg-white rounded-3xl border border-[#E6DDD0] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+                <div class="relative aspect-[16/10] overflow-hidden bg-[#1C1917]">
+                  <img src="/images/turismo/europa-toscana.webp" alt="Paisaje de la Toscana e Italia Clásica en circuito por Europa" loading="lazy" decoding="async" width="1200" height="750" class="w-full h-full object-cover am-card-img">
+                  <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-[#1C1917] text-[11px] font-bold">Europa · Grupal</span>
+                  <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-black/70 text-white text-[11px] font-semibold">15 Días · Acompañado</span>
+                </div>
+                <div class="p-6 flex flex-col flex-grow justify-between gap-4">
+                  <div>
+                    <h4 class="font-serif-editorial text-2xl font-semibold text-[#1C1917] mb-2">Italia Clásica, Toscana y Madrid</h4>
+                    <p class="text-xs sm:text-sm text-[#57534E] leading-relaxed">
+                      Salida grupal acompañada desde Argentina recorriendo Madrid, Roma, Florencia, pueblos de la Toscana y Venecia. Hotelería 4 estrellas céntrica, trenes de alta velocidad y cobertura Schengen.
+                    </p>
+                  </div>
+                  <div class="pt-4 border-t border-[#F3EDE4] flex items-center justify-between gap-3">
+                    <div>
+                      <span class="text-[10px] uppercase text-[#78716C] block">Tarifa de referencia</span>
+                      <strong class="text-xl font-extrabold text-[#1C1917] tabular-nums">USD 3.490</strong>
+                    </div>
+                    <a href="https://wa.me/5492645185359?text=Hola%20Andes%20%26%20Mundo%20Viajes!%20Quiero%20recibir%20el%20itinerario%20de%20la%20salida%20grupal%20a%20Italia%2C%20Toscana%20y%20Madrid." target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full am-btn-forest text-xs font-bold">Consultar por WhatsApp</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="group bg-white rounded-3xl border border-[#E6DDD0] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+                <div class="relative aspect-[16/10] overflow-hidden bg-[#1C1917]">
+                  <img src="/images/turismo/europa-toscana.webp" alt="España y Portugal a medida en tren" loading="lazy" decoding="async" width="1200" height="750" class="w-full h-full object-cover am-card-img">
+                  <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-[#1C1917] text-[11px] font-bold">Europa · A Medida</span>
+                  <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-black/70 text-white text-[11px] font-semibold">12 Días · Trenes + Hoteles</span>
+                </div>
+                <div class="p-6 flex flex-col flex-grow justify-between gap-4">
+                  <div>
+                    <h4 class="font-serif-editorial text-2xl font-semibold text-[#1C1917] mb-2">España y Portugal a tu Ritmo</h4>
+                    <p class="text-xs sm:text-sm text-[#57534E] leading-relaxed">
+                      Madrid, Sevilla, Lisboa y Oporto conectados en tren y traslados privados, pensado para parejas y familias que prefieren viajar sin colectivos masivos y con todos los tickets resueltos de antemano.
+                    </p>
+                  </div>
+                  <div class="pt-4 border-t border-[#F3EDE4] flex items-center justify-between gap-3">
+                    <div>
+                      <span class="text-[10px] uppercase text-[#78716C] block">Tarifa de referencia</span>
+                      <strong class="text-xl font-extrabold text-[#1C1917] tabular-nums">USD 2.950</strong>
+                    </div>
+                    <a href="https://wa.me/5492645185359?text=Hola%20Andes%20%26%20Mundo%20Viajes!%20Quiero%20consultar%20por%20el%20viaje%20a%20medida%20por%20Espa%C3%B1a%20y%20Portugal." target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full am-btn-forest text-xs font-bold">Consultar por WhatsApp</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Preguntas Frecuentes (Paridad 1:1 con FAQPage) -->
+    <section class="py-14 sm:py-20 px-4 sm:px-6 bg-[#F3EDE4]/50 border-b border-[#E6DDD0]" aria-labelledby="intl-faq-title">
+      <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-10">
+          <span class="text-xs font-bold uppercase tracking-[0.18em] text-[#C4532E]">Dudas frecuentes</span>
+          <h2 id="intl-faq-title" class="font-serif-editorial text-3xl font-semibold text-[#1C1917] mt-2">Sobre nuestros paquetes internacionales</h2>
+        </div>
+
+        <div>
+          <details class="am-accordion" open>
+            <summary class="text-sm sm:text-base font-semibold text-[#1C1917]">¿Los paquetes internacionales se pagan en dólares o en pesos?</summary>
+            <div class="pb-5 pl-7 text-sm text-[#57534E] leading-relaxed">
+              Podés abonar en dólares billete o transferencia para evitar percepciones, o bien en pesos al tipo de cambio oficial más impuestos vigentes al día del pago. Te mostramos ambas opciones claras antes de confirmar.
+            </div>
+          </details>
+          <details class="am-accordion">
+            <summary class="text-sm sm:text-base font-semibold text-[#1C1917]">¿Los viajes al exterior incluyen asistencia médica al viajero?</summary>
+            <div class="pb-5 pl-7 text-sm text-[#57534E] leading-relaxed">
+              Sí. Todos nuestros paquetes a Brasil, el Caribe y Europa incluyen cobertura médica internacional acorde a los requisitos migratorios de cada destino.
+            </div>
+          </details>
+          <details class="am-accordion">
+            <summary class="text-sm sm:text-base font-semibold text-[#1C1917]">¿Cómo se coordina el vuelo saliendo desde San Juan?</summary>
+            <div class="pb-5 pl-7 text-sm text-[#57534E] leading-relaxed">
+              Evaluamos tanto salidas conectando desde San Juan vía Buenos Aires como vuelos directos o con una escala desde Mendoza o Santiago de Chile para conseguir la mejor tarifa y menor tiempo de espera.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Banner compacto Erik Website -->
+    <section class="py-12 px-4 sm:px-6 bg-slate-950 text-white border-t-4 border-emerald-500">
+      <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Ejemplo de catálogo emisivo con subcategorías · Erik Website</span>
+          <p class="text-base sm:text-lg font-bold text-white mt-1">
+            Ordenamos Brasil, Caribe, Europa, Cruceros o Disney sin sobrecargar a tus clientes.
+          </p>
+          <p class="text-xs text-slate-300 mt-1">Plataforma completa a medida ($1.500.000 ARS) + mantenimiento mensual con 15 cambios incluidos ($100.000 ARS/mes).</p>
+        </div>
+        <a href="/demos/agencia-viajes/#propuesta-erik-agencias" class="px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm transition-colors shrink-0">
+          Ver propuesta completa
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#1C1917] text-[#A8A29E] py-10 px-4 sm:px-6 text-xs border-t border-white/10 overflow-hidden">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 pb-6 border-b border-white/10">
+      <div>
+        <strong class="font-serif-editorial text-white text-base block">Andes &amp; Mundo Viajes</strong>
+        <p class="mt-1">Demo interactiva para agencias de turismo · Desarrollada por <a href="/" class="text-emerald-400 hover:underline font-semibold">Erik Website</a>.</p>
+      </div>
+      <div class="flex flex-wrap gap-x-6 gap-y-2 text-xs font-medium">
+        <a href="/demos/agencia-viajes/" class="hover:text-white transition-colors">Inicio</a>
+        <a href="/demos/agencia-viajes/san-juan/" class="hover:text-white transition-colors">Viví San Juan</a>
+        <a href="/demos/agencia-viajes/argentina/" class="hover:text-white transition-colors">Argentina</a>
+        <a href="/demos/agencia-viajes/internacional/buzios-arraial-do-cabo/" class="hover:text-white transition-colors">Búzios y Arraial</a>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto pt-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px]">
+      <span>© 2026 Andes &amp; Mundo Viajes (Demo) · Legajo EVT 18.420 (Referencial)</span>
+      <span>San Juan, Argentina · Diseño web a medida por Erik Website</span>
+    </div>
+  </footer>
+
+  <!-- Mobile Action Dock -->
+  <aside aria-label="Accesos rápidos móvil" class="fixed bottom-0 left-0 right-0 z-40 bg-[#FAF8F5]/95 backdrop-blur-lg border-t border-[#E6DDD0] px-4 py-2.5 flex md:hidden items-center justify-between gap-3 shadow-2xl">
+    <div class="leading-tight">
+      <span class="block text-xs font-bold text-[#1C1917]">Viajes Internacionales</span>
+      <span class="block text-[10px] text-[#57534E]">Brasil · Caribe · Europa</span>
+    </div>
+    <div class="flex items-center gap-2">
+      <a href="/demos/agencia-viajes/internacional/buzios-arraial-do-cabo/" class="px-3.5 py-2 rounded-full bg-white border border-[#E6DDD0] text-[#1C1917] text-xs font-bold">Búzios</a>
+      <a href="https://wa.me/5492645185359?text=Hola%20Andes%20%26%20Mundo%20Viajes!%20Quiero%20consultar%20por%20viajes%20internacionales." target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full am-btn-primary text-xs font-bold">WhatsApp</a>
+    </div>
+  </aside>
+
+  <script type="module" src="../turismo.js"></script>
+</body>
+</html>

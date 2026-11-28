@@ -1,0 +1,138 @@
+/* ==========================================================================
+   ANDES & MUNDO VIAJES — Editorial Warm Adventure Boutique Design System
+   Paleta inspirada en Black Tomato + Explora + Voyageurs du Monde
+   ========================================================================== */
+
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+}
+
+:root {
+  --am-bg: #FAF8F5;           /* Alabastro cálido (canvas principal) */
+  --am-surface: #FFFFFF;      /* Tarjetas limpias */
+  --am-warm: #F3EDE4;         /* Arena suave para secciones alternadas */
+  --am-sand: #E6DDD0;         /* Bordes y separadores */
+  --am-ink: #1C1917;          /* Carbón editorial para textos */
+  --am-muted: #57534E;        /* Texto secundario cálido */
+  --am-terracotta: #C4532E;   /* Acento principal: Terracota Andino */
+  --am-terracotta-hover: #A63F1E;
+  --am-forest: #1E4635;       /* Acento secundario: Verde Cordillera */
+  --am-forest-dark: #153326;
+  --am-gold: #B88A44;         /* Detalles premium */
+}
+
+html {
+  background-color: var(--am-bg);
+  color: var(--am-ink);
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif-editorial {
+  font-family: 'Fraunces', 'Playfair Display', Georgia, serif;
+}
+
+/* Imágenes editoriales con zoom suave (hardware-accelerated) */
+.am-card-img {
+  transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+.group:hover .am-card-img {
+  transform: scale(1.045);
+}
+
+/* Acordeones nativos <details> con transición moderna (Modern Web Guidance) */
+details.am-accordion {
+  border-bottom: 1px solid var(--am-sand);
+}
+details.am-accordion:first-of-type {
+  border-top: 1px solid var(--am-sand);
+}
+details.am-accordion summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  padding: 1.25rem 0.25rem;
+  user-select: none;
+}
+details.am-accordion summary::-webkit-details-marker {
+  display: none;
+}
+details.am-accordion summary::before {
+  content: "";
+  inline-size: 1.125rem;
+  block-size: 1.125rem;
+  flex-shrink: 0;
+  background-color: var(--am-terracotta);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E") no-repeat center / contain;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E") no-repeat center / contain;
+  rotate: -90deg;
+}
+details.am-accordion[open] > summary::before {
+  rotate: 0deg;
+}
+@media (prefers-reduced-motion: no-preference) {
+  details.am-accordion summary::before {
+    transition: rotate 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  details.am-accordion::details-content {
+    transition: block-size 0.32s ease-in-out, content-visibility 0.32s allow-discrete, opacity 0.25s ease;
+  }
+}
+details.am-accordion::details-content {
+  interpolate-size: allow-keywords;
+  overflow: clip;
+  contain: layout;
+}
+details.am-accordion:not([open])::details-content {
+  block-size: 0;
+  opacity: 0;
+}
+details.am-accordion[open]::details-content {
+  opacity: 1;
+}
+
+/* Galería táctil mobile sin scrollbar visible */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Estados táctiles y accesibilidad (Make Interfaces Feel Better) */
+.am-btn-primary {
+  background-color: var(--am-terracotta);
+  color: #ffffff;
+  transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+.am-btn-primary:hover {
+  background-color: var(--am-terracotta-hover);
+  box-shadow: 0 10px 24px -8px rgba(196, 83, 46, 0.45);
+}
+.am-btn-primary:active {
+  transform: scale(0.98);
+}
+
+.am-btn-forest {
+  background-color: var(--am-forest);
+  color: #ffffff;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+.am-btn-forest:hover {
+  background-color: var(--am-forest-dark);
+}
+.am-btn-forest:active {
+  transform: scale(0.98);
+}
+
+/* Despeje inferior automático en celulares cuando hay Mobile Action Dock */
+@media (max-width: 767px) {
+  body.has-mobile-dock {
+    padding-bottom: calc(5rem + env(safe-area-inset-bottom));
+  }
+}
