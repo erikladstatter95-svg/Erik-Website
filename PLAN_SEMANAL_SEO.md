@@ -179,6 +179,28 @@ El slug de la URL **debe coincidir de forma natural y exacta con la Palabra Clav
   - `'google analytics 4 eventos de conversion'` -> **56% solapamiento** + `0` sugerencias AR + choque directo de intención con `/blog/como-instalar-google-analytics-4-ga4-medir-clics-whatsapp/`. **Acción:** Descartada; reemplazada el Sábado 28/11 por **`Bing Webmaster Tools e IndexNow: Cómo Aparecer en Bing y ChatGPT`** (`10` sugerencias AR, `0%` canibalización).
   - `'paginas web para opticas'` -> solo `1` sugerencia en Google AR y `67%` solapamiento léxico. **Acción:** Reemplazada el Lunes 23/11 por **`WordPress Hackeado: Cómo Limpiarlo o Migrar a Código Seguro`** (`5` sugerencias AR, `50%` solapamiento, dolor comercial urgente).
 
+### Semana 4 — Domingo 29 de Noviembre de 2026 (Comando Dominical con `seo-master` + `seo-research-intel` + Nueva Demo `/demos/agencia-viajes/`)
+- **Inventario Activo:** **218 URLs canónicas** en `sitemap.xml` / `public/sitemap.xml` (`+13` vs. S3, incluyendo **7 rutas multipágina** de la nueva demo estrella `/demos/agencia-viajes/`) y **192 guías activas** en `/blog/index.html` (`100% PASS` de sincronización).
+- **Google Search Console (`sc-domain:erikwebsite.com`):**
+  - **Clics 28d:** **`16`** (`+128,6%` vs. `7` en S3) · **Clics últimos 7d:** **`10`** vs. `1` en 7d previos (**`+900%` semanal**).
+  - **Impresiones 28d:** **`9.779`** (`164` páginas con impresiones; `+38,6%` vs. `7.055` en S3).
+  - **Striking Distance (Pos 4.0 a 20.0):** **`64` consultas** (`+23,1%` vs. `52` en S3).
+  - **Impacto directo de Boosts Semana 3:** `/blog/generador-link-qr-whatsapp-gratis/` (`2` clics, `232` impr, Pos `13.3`, `#1` en SerpBear), `/blog/ferozo-webmail-roundcube-vs-gmail-outlook-corporativo/` (`1` clic, `359` impr, Pos `8.9`), `/blog/hotmart-argentina-comisiones-impuestos-alternativa-funnel/` (`1` clic, `96` impr, Pos `8.4`), `/blog/registrar-marca-inpi-vs-dominio-com-ar-nic-argentina/` (`1` clic, `37` impr, Pos `6.0`), `/` (`2` clics, Pos `3.7`) y `/demos/estudio-fitness/` (`1` clic, `47` impr, Pos `8.5`).
+  - **Pulso Money Pages (evaluación completa a 2 semanas el 06/12):** `/auditoria-seo/` saltó de `19` -> **`45` impr (`+136,8%`)** en 28d tras el interlinking del 23/11.
+- **Bing Webmaster Tools + IndexNow (`361e05fea98a46139b7ba6e961b91cbf` activo con `200 OK`):**
+  - **Páginas en Índice (`InIndex`):** **`28`** (`+47,4%` vs. `19` en S3) · **Rastreadas (7d):** `50` · **Errores:** bajaron de `4` -> **`1` (`-75%`)** · **Impresiones Bing:** de `3` -> **`9` (`+200%`)**.
+- **SerpBear Local (`748` keywords en Top 100):** 6 posiciones **`#1`** (`diseño web hosting y seo zona sur`, `generar código qr whatsapp gratis sin caducidad`, `agencia de google ads para abogados`, `chatgpt publicidad impacto seo aeo`, `instagram publicidad precio`, `schema structured data`) y `#2` en `cuanto cuesta tener un sitio web` / `cuánto cuesta una web` (`/blog/presupuesto-diseno-web-argentina/`).
+- **Google Analytics 4 (`properties/554839707` — Últimos 7d limpios sin tráfico propio):**
+  - **Organic Search (#1):** `12` usuarios, `18` sesiones, `11` engaged (`61,1%`). **AI Assistant:** `1` usuario, `1` sesión, `100%` engaged.
+  - **Eventos de negocio reales (7d):** **`11` `view_demo`** (`4` u.), **`10` `article_read_75`** (`8` u.), **`6` `faq_expand`**, **`2` `generate_lead`** (`2` u.), **`2` `whatsapp_click`** (`2` u.), **`1` `use_interactive_calculator`**.
+- **Diagnóstico Estratégico `seo-master` (`seo-research-intel` + `seo-drift` + `seo-sxo` + Auditoría Comercial):**
+  1. **Canibalización Crítica #1 en GSC (Dominios `.ar` / `.com`):** `/blog/como-registrar-dominio-com-ar-nic-argentina/` (`1.936` impr, Pos `64.2`) y `/blog/dominio-com-vs-com-ar-cual-conviene-argentina/` (`700` impr, Pos `53.3`) empatan en `16` queries clave (`comprar dominio .ar`, `dominios argentina`, `dominio .com`, etc.). Además, `'precio pagina web'` divide impresiones entre `presupuesto-diseno-web-argentina` (Pos `19.0`) y dos URLs legacy en Pos `95+`.
+  2. **Gatekeeper de ChatGPT / Google AR en la Home (`index.html`):** El `<title>` actual (`Diseño Web Profesional de Alto Impacto | Erik Website`) omite `"Páginas Web"`, `"Argentina"` y `"San Juan"`. Ajustarlo a 60c exactos mejora el filtro Gatekeeper del *Query Fan-Out* (Ahrefs 1.4M prompts) sin tocar el `<h1>` persuasivo humano.
+  3. **Giro 100% BoFu (Filtro `seo-research-intel` / Zero-Click >68% SparkToro):** Dejar de invertir tiempo en contenido puramente ToFu Zero-Click (`webmail`, `correos`) y enfocar toda la Semana 4 en **joyas BoFu en Striking Distance** (`como-crear-catalogo-online-pedidos-whatsapp` 738 impr Pos `9.7` con 0 clics -> SXO; `seo-on-page-checklist-optimizacion` 273 impr Pos `6.9` -> SXO; `presupuesto-diseno-web-argentina` 250 impr `#2` SerpBear; `precios-shopify` 111 impr; `diseno-web-zona-sur` 108 impr Pos `11.6`; `crear-pagina-web-gratis` Pos `18.1`; `agencia seo para b2b` Pos `7.0`).
+  4. **TTFB y Caché de Borde (`public/_headers` faltante):** Medición en vivo `481–662 ms` (y `1.490 ms` en escaneo comercial previo) porque no existe `public/_headers` en Cloudflare Pages para `Cache-Control` largo de assets e HTML.
+  5. **Nueva Demo Multipágina `/demos/agencia-viajes/` (7 URLs) sin enlaces desde el Blog:** Ninguno de los 3 artículos de turismo/hoteles (`paginas-web-agencias-de-viajes-excursiones-turismo-argentina`, `paginas-web-cabanas-hoteles-turismo`, `sistema-reservas-whatsapp-hoteles-cabanas-sin-comisiones`) la enlaza todavía, y los dos primeros tienen fallos de higiene (`<title>` > 60c, emojis `✓`, 2–3 FAQs).
+  6. **Frente Off-Page / Consenso Externo (Kevin Indig):** Mantener como prioridad paralela la ficha de Google Business Profile de Erik Website en San Juan, enlaces `"Desarrollado por Erik Website"` en clientes y menciones activas en YouTube/Instagram/LinkedIn.
+
 ---
 
 ## 4. Histórico de Semanas Ejecutadas
@@ -1040,11 +1062,103 @@ El slug de la URL **debe coincidir de forma natural y exacta con la Palabra Clav
 
 ---
 
-## 6. Próximo Comando Dominical Programado (Domingo 29 de Noviembre de 2026)
-- **Ejecución de Auditoría Integral (Semana 4):** Correr `python scratch/sunday_seo_command.py` para contrastar la evolución desde los `7.055` impr (28d) / `3.587` impr (7d) / `52` Striking Distance / `19` páginas en Bing / `3` usuarios `AI Assistant` registrados el **22/11/2026**.
-- **Evaluación Post-Bloque 0, Interlinking Contextual (`site:` + GSC) y Maduración 14 Días (Publicado 12–14/11 -> Madura 26–28/11):**
-  1. Confirmar `0` botones WhatsApp muertos, `0` errores `Code4xx` en Bing (tras `public/_redirects` HTTP 301), `0` doble conteo en Meta Pixel y caída de peso en imágenes cuantizadas.
-  2. **Selección Semanal de 2–3 Páginas Objetivo para Interlinking Contextual (`site:` + GSC):** Cada domingo elegir 2 o 3 páginas prioritarias (servicios o artículos con mayor potencial comercial, siempre que tenga sentido semántico natural) para inyectar enlaces contextuales dentro de párrafos con anchor texts variados, evaluando el impacto cada 2 auditorías dominicales. *Ejecutado 23/11:* refuerzo de `/san-juan/` (6 guías nuevas enlazadas en párrafo) y `/auditoria-seo/` (5 guías nuevas enlazadas en párrafo); evaluar evolución el **06/12/2026**.
-  3. Auditar **`/blog/seo-on-page-checklist-optimizacion/`** (`225` impr, Pos `6.7`, cumple 14 días el **26/11**) y **`/blog/presupuesto-diseno-web-argentina/`** (`122` impr, Pos `29.9`, cumple 14 días el **27/11**) como candidatos #1 de Boost en Semana 4.
-  3. Planificar la **optimización estructural de `blog/index.html`** (hoy en `571 KB` / 186 tarjetas en DOM) con paginación o carga por lotes para proteger los Core Web Vitals.
-  4. Revisar avance del frente **Off-Page** (ficha Google Business Profile de Erik Website en San Juan + enlaces `"Desarrollado por Erik Website"` en webs de clientes + perfiles de autoridad) para destrabar `/san-juan/`, `/auditoria-seo/` y el salto de Pos 6–15 al Top 1–3.
+## 6. Plan de Ataque para Esta Semana (Semana 4: Lunes 30 de Noviembre al Sábado 5 de Diciembre de 2026) — Giro 100% BoFu + Nueva Demo `/demos/agencia-viajes/` + `seo-research-intel`
+
+> **Directriz Estratégica Semana 4 (`seo-master` + `seo-research-intel`):** Cero artículos ToFu Zero-Click. Todas las cirugías y artículos nuevos apuntan a **búsquedas BoFu con intención de compra real**, desactivación de las 2 canibalizaciones principales de GSC, aprovechamiento comercial de la nueva demo multipágina **`/demos/agencia-viajes/`**, y optimización SXO/BLUF para convertir impresiones de Página 1 (`738` impr en Catálogo WhatsApp, `273` impr en SEO On-Page, `250` impr en Presupuesto Web) en clics y consultas por WhatsApp.
+
+### [ ] Bloque 0 — Cirugía Quirúrgica de Alto ROI (Ejecutar antes o junto al Lunes 30/11)
+1. **Gatekeeper de IA y Google AR en Home (`index.html`):** Actualizar `<title>`, `og:title` y `twitter:title` a **`Diseño de Páginas Web en Argentina y San Juan | Erik Website`** (60c exactos), manteniendo intacto el `<h1>` persuasivo del Sistema de 5 Días.
+2. **Desactivar Canibalización #1 de GSC (Dominios `.ar` / `.com`, `+2.636` impr en empate 50/50):**
+   - `/blog/como-registrar-dominio-com-ar-nic-argentina/` (`1.936` impr): reforzar como guía maestra exclusiva de **trámite y registro en NIC Argentina (TAD + Clave Fiscal)** para `comprar/registrar dominio .ar / .com.ar`.
+   - `/blog/dominio-com-vs-com-ar-cual-conviene-argentina/` (`700` impr): reenfocar estrictamente a **diferencias, precios, SEO y cuándo elegir `.com` vs. `.com.ar`**, eliminando solapamiento de registro en encabezados e insertando enlace contextual exacto hacia `/blog/como-registrar-dominio-com-ar-nic-argentina/` en el primer tercio.
+3. **Reducir TTFB en Cloudflare Pages (`public/_headers`):** Crear `public/_headers` con caché inmutable para `/assets/*` e `/images/*` (`public, max-age=31536000, immutable`) y caché de borde para HTML (`public, max-age=0, s-maxage=3600, stale-while-revalidate=86400`), y medir TTFB post-deploy.
+4. **Interlinking Contextual Semanal (`site:` + GSC — 2 Páginas Objetivo Semana 4):**
+   - **Objetivo A (`/demos/agencia-viajes/`):** Conectar desde `paginas-web-agencias-de-viajes-excursiones-turismo-argentina`, `paginas-web-cabanas-hoteles-turismo`, `sistema-reservas-whatsapp-hoteles-cabanas-sin-comisiones`, `diseno-web-bariloche`, `diseno-web-mendoza` y `diseno-web-santa-cruz` con anchors naturales variados.
+   - **Objetivo B (`/blog/presupuesto-diseno-web-argentina/` — `#2` SerpBear, `250` impr):** Consolidar enlaces desde `como-pedir-presupuesto-pagina-web-argentina` y `cuanto-cuesta-una-pagina-web-argentina` para resolver la canibalización de `'precio pagina web'`.
+
+---
+
+### [ ] Lunes 30/11 — Eje Diseño Web, Turismo y Presupuestos BoFu (Demo `/demos/agencia-viajes/` + Boost Presupuesto 250 Impr + Nuevo Artículo Farmacias)
+1. **Boost 1 + Demo Turismo (`/blog/paginas-web-agencias-de-viajes-excursiones-turismo-argentina/`):**
+   - **Defectos:** `<title>` **77c** (>60c), solo `3` FAQs, sin enlace a `/demos/agencia-viajes/`.
+   - **Cirugía:** `<title>`, `og:title`, `twitter:title` (**56c**): `Páginas Web para Agencias de Viajes y Turismo Argentina`; absorber `'SEO para agencias de viajes'` (`75%` overlap en `check_cannibalization.py`) como sección `<h2>`; insertar bloque destacado en vivo hacia **`/demos/agencia-viajes/`** (mostrando sus rutas `/san-juan/`, `/argentina/` e `/internacional/`); ampliar a **6/6 FAQs** + `dateModified: 2026-11-30T09:30:00-03:00`.
+2. **Boost 2 BoFu (`/blog/presupuesto-diseno-web-argentina/` — `250` impr, `#2` SerpBear, Pos `19.0` en `'precio pagina web'`):**
+   - **Cirugía:** Limpiar tuteo `'tienes'` -> voseo rioplatense, reforzar bloque BLUF (primeras 50 palabras) para `'precio página web'` y `'cuánto cuesta una web'`, consolidar enlaces entrantes desde `como-pedir-presupuesto-pagina-web-argentina` y `cuanto-cuesta-una-pagina-web-argentina`, y actualizar `dateModified`.
+3. **Artículo Nuevo Diseño Web Comercial (`/blog/paginas-web-farmacias-perfumerias/` — `0%` canibalización de rubro, sug. AR `'paginas web para farmacias'`):**
+   - **`<title>` (56c):** `Páginas Web para Farmacias y Perfumerías con WhatsApp AR`
+   - **`<h1>` (63c):** `Páginas Web para Farmacias y Perfumerías: Pedidos por WhatsApp`
+   - **Categoría `blog/index.html`:** `negocios` · **Imagen PIL (`< 450 KB`):** `guia_paginas_web_farmacias_perfumerias.png` (`"FARMACIAS & WHATSAPP"`).
+   - **Enfoque BoFu:** Catálogo rápido de perfumería/dermocosmética, consulta de recetas y obras sociales por WhatsApp, ficha de Google Maps (turnos/guardias 24 hs), comparativa vs. marketplace y **6/6 FAQs**.
+
+---
+
+### [ ] Martes 01/12 — Eje Especialista SEO & Turismo (SXO SEO On-Page 273 Impr + Saneamiento Auditoría SEO Precio + Nuevo Artículo SEO Hoteles & Turismo)
+1. **Boost 1 SXO (`/blog/seo-on-page-checklist-optimizacion/` — `273` impr, Pos `6.9` en Página 1, `0` clics, 14+ días):**
+   - **Cirugía SXO:** Optimizar `<title>` y `meta description` orientados a CTR real (checklist accionable 2026 sin humo), sumar bloque BLUF en las primeras 50 palabras y reforzar enlaces contextuales hacia `/auditoria-seo/` y `/blog/cuanto-cuesta-auditoria-seo-posicionamiento-web-google-argentina/`.
+2. **Boost 2 Saneamiento Crítico (`/blog/cuanto-cuesta-auditoria-seo-posicionamiento-web-google-argentina/` — 4 FAIL en higiene):**
+   - **Defectos:** `<title>` **103c**, `<h1>` **95c**, `meta desc` **193c**, **FAQ `2/3` roto**, `'no solo'`.
+   - **Cirugía:** `<title>` (**55c**): `Cuánto Cuesta una Auditoría SEO en Argentina (2026)`; `<h1>` (**62c**): `Cuánto Cuesta una Auditoría SEO en Argentina: Precios y Alcance`; `meta desc` (**149c**); reparar y ampliar a **6/6 FAQs**; limpiar `'no solo'`; aplicar Regla #31 (honestidad SEO) y enlazar fuerte a `/auditoria-seo/`.
+3. **Artículo Nuevo SEO Sectorial (`/blog/seo-hoteles-turismo-argentina/` — 2 sug. AR `'seo local para hoteles'` / `'agencia seo para hoteles'`):**
+   - **`<title>` (57c):** `SEO para Hoteles y Turismo en Argentina: Reservas Directas`
+   - **`<h1>` (64c):** `SEO para Hoteles, Cabañas y Agencias de Turismo en Argentina`
+   - **Categoría `blog/index.html`:** `seo` · **Imagen PIL (`< 450 KB`):** `guia_seo_hoteles_turismo_argentina.png` (`"SEO TURISMO & HOTELES"`).
+   - **Sinergia directa:** Enlazar bidireccionalmente con **`/demos/agencia-viajes/`**, `/blog/paginas-web-agencias-de-viajes-excursiones-turismo-argentina/`, `/blog/paginas-web-cabanas-hoteles-turismo/` y `/auditoria-seo/`.
+
+---
+
+### [ ] Miércoles 02/12 — Eje Diseño Web, Turismo y Localidades (Boost Cabañas/Hoteles + Boost Zona Sur 108 Impr + Nuevo Artículo Olavarría)
+1. **Boost 1 Saneamiento + Demo (`/blog/paginas-web-cabanas-hoteles-turismo/` — 3 FAIL en higiene):**
+   - **Defectos:** `<title>` **64c**, `meta desc` **164c**, emojis `✓`, solo `2` FAQs, sin enlace a `/demos/agencia-viajes/`.
+   - **Cirugía:** `<title>` (**56c**): `Páginas Web para Cabañas y Hoteles en Argentina (2026)`; `meta desc` (**149c**); quitar emojis `✓`; enlazar en vivo a **`/demos/agencia-viajes/`** y `/blog/seo-hoteles-turismo-argentina/`; ampliar a **6/6 FAQs**.
+2. **Boost 2 BoFu Local (`/blog/diseno-web-zona-sur/` — `108` impr, Pos `11.6`, `#1` SerpBear):**
+   - **Cirugía:** Reforzar bloque BLUF para `'diseño web profesional en zona sur'` (`Pos 8.2`) y `'diseño web landing page google ads zona sur'` (`Pos 13.1`), cruzar con `/blog/diseno-web-avellaneda/`, verificar **6/6 FAQs** y `dateModified`.
+3. **Artículo Nuevo Ciudad Específica Regla #16 (`/blog/diseno-web-olavarria/` — sug. AR `'diseño web olavarria'`, 0% solapamiento geográfico):**
+   - **`<title>` (55c):** `Diseño Web en Olavarría: Páginas, Precios y Google Maps`
+   - **`<h1>` (61c):** `Diseño Web en Olavarría: Páginas para PyMEs, Comercios y Agro`
+   - **Categoría `blog/index.html`:** `maps` · **Imagen PIL (`< 450 KB`):** `guia_diseno_web_olavarria.png` (`"DISEÑO WEB OLAVARRÍA"`).
+
+---
+
+### [ ] Jueves 03/12 — Eje Especialista SEO E-commerce & B2B (Boost Shopify 111 Impr + Boost SEO B2B Pos 7.0 + Nuevo Artículo SEO WooCommerce)
+1. **Boost 1 Joya BoFu (`/blog/precios-shopify-argentina-conviene/` — `111` impr, Pos `11.7–14.5` en `'shopify argentina'`):**
+   - **Cirugía:** Reforzar bloque BLUF de las primeras 50 palabras, actualizar cuadro comparativo en ARS y cruzar con `/blog/seo-shopify-argentina/` y `/blog/seo-woocommerce-argentina/`.
+2. **Boost 2 Joya B2B (`/blog/seo-b2b-empresas-industriales-argentina/` — Pos `7.0` en `'agencia seo para b2b'`):**
+   - **Cirugía:** Inyectar `'agencia SEO para B2B'` y `'posicionamiento SEO industrial'` en `<h2>` y FAQs (paridad **6/6**), con CTA directo a `/auditoria-seo/` y casos técnicos reales.
+3. **Artículo Nuevo SEO E-commerce (`/blog/seo-woocommerce-argentina/` — sug. AR `'seo para woocommerce'`, completa trinidad Tiendanube + Shopify + WooCommerce):**
+   - **`<title>` (56c):** `SEO para WooCommerce en Argentina: Guía de Velocidad 2026`
+   - **`<h1>` (63c):** `SEO para WooCommerce en Argentina: Optimizar Tiendas en WordPress`
+   - **Categoría `blog/index.html`:** `seo` · **Imagen PIL (`< 450 KB`):** `guia_seo_woocommerce_argentina.png` (`"SEO WOOCOMMERCE"`).
+
+---
+
+### [ ] Viernes 04/12 — Eje Diseño Web, Catálogos WhatsApp y Conversión BoFu (SXO Catálogo 738 Impr + Boost Web Gratis Pos 18.1 + Nuevo Artículo Tiempos de Entrega)
+1. **Boost 1 SXO #1 (`/blog/como-crear-catalogo-online-pedidos-whatsapp/` — `738` impr, Pos `9.7` en Página 1, `0` clics):**
+   - **Cirugía SXO:** Reescribir `<title>` y `meta description` para destrabar el CTR en `'catalogo virtual whatsapp'` (Pos `14.7`) y `'catalogo digital para whatsapp'` (Pos `17.8`), sumar bloque BLUF arriba del pliegue y enlace directo a `/demos/vajilla/` y `/demos/funnel/`.
+2. **Boost 2 Joya BoFu (`/blog/crear-pagina-web-gratis-para-vender-argentina/` — Pos `18.1` en `'crear página web argentina'`):**
+   - **Cirugía:** Verificar `<title>` <= 60c, `<h1>` <= 78c, reforzar BLUF para `'crear página web argentina'`, tabla comparativa gratis vs. landing profesional `$150.000 ARS` y paridad **6/6 FAQs**.
+3. **Artículo Nuevo Objeción Comercial #1 (`/blog/cuanto-tarda-hacer-pagina-web/` — 2 sug. AR `'cuanto tarda hacer una pagina web'`):**
+   - **`<title>` (56c):** `Cuánto Tarda Hacer una Página Web en Argentina (5 Días)`
+   - **`<h1>` (63c):** `Cuánto Tarda Hacer una Página Web: 3 a 5 Días vs. Agencias`
+   - **Categoría `blog/index.html`:** `precios` · **Imagen PIL (`< 450 KB`):** `guia_cuanto_tarda_hacer_pagina_web.png` (`"PLAZOS & PROCESO"`).
+   - **Enfoque BoFu:** Desglosa día por día nuestro sistema de 3 a 5 días hábiles vs. 4–8 semanas en agencias tradicionales de WordPress, enlazando a `/#demos`, `/blog/presupuesto-diseno-web-argentina/` y `/demos/agencia-viajes/` (ejemplo de proyecto multipágina más grande).
+
+---
+
+### [ ] Sábado 05/12 — Eje Especialista SEO Local, Gastronomía y Turismo (Boost Bariloche Pos 11.3 + Boost Restaurantes + Nuevo Artículo SEO Restaurantes)
+1. **Boost 1 Local Turismo (`/blog/diseno-web-bariloche/` — Pos `11.3` en `'desarrollo de sitios web profesionales bariloche'`):**
+   - **Cirugía:** Reforzar BLUF, enlazar en vivo hacia **`/demos/agencia-viajes/`** (destacando `/demos/agencia-viajes/argentina/el-calafate-glaciares/` como referencia patagónica) y `/blog/seo-hoteles-turismo-argentina/`, y confirmar paridad **6/6 FAQs**.
+2. **Boost 2 Gastronomía (`/blog/paginas-web-restaurantes-carta-qr-pedidos-whatsapp/`):**
+   - **Cirugía:** Auditar higiene (`verify_article_hygiene.py`), enlazar bidireccionalmente con `/demos/restaurante/` y con el nuevo artículo del día, y unificar **6/6 FAQs**.
+3. **Artículo Nuevo SEO Sectorial (`/blog/seo-restaurantes-gastronomia-argentina/` — 3 sug. AR `'seo para restaurantes'`, `'seo local para restaurantes'`, `0%` canibalización):**
+   - **`<title>` (57c):** `SEO para Restaurantes en Argentina: Google Maps y Reservas`
+   - **`<h1>` (62c):** `SEO Local para Restaurantes y Bares en Argentina: Más Reservas`
+   - **Categoría `blog/index.html`:** `seo` · **Imagen PIL (`< 450 KB`):** `guia_seo_restaurantes_gastronomia.png` (`"SEO GASTRONOMÍA"`).
+   - **Sinergia directa:** Enlazar con `/demos/restaurante/`, `/blog/paginas-web-restaurantes-carta-qr-pedidos-whatsapp/`, `/blog/como-poner-agregar-negocio-local-google-maps-gratis/` y `/auditoria-seo/`.
+
+---
+
+## 7. Próximo Comando Dominical Programado (Domingo 6 de Diciembre de 2026)
+- **Evaluación a 2 Semanas del Interlinking de Money Pages (23/11 -> 06/12):** Medir evolución exacta de `/san-juan/` y `/auditoria-seo/` (hoy ya subió de `19` a `45` impr).
+- **Evaluación Post-Bloque 0 Semana 4:** Confirmar ruptura de la canibalización de dominios `.ar`/`.com`, mejora del TTFB tras `public/_headers`, impacto del `<title>` Gatekeeper de la Home (`index.html`) y primeros datos de tracción en `/demos/agencia-viajes/`.
+- **Optimización estructural de `blog/index.html` (`588 KB`):** Planificar paginación o carga progresiva en Semana 5 si sigue creciendo por encima de `600 KB`.
+- **Frente Off-Page:** Chequear alta de Google Business Profile de Erik Website en San Juan y menciones externas/enlaces en clientes (`InLinks` en Bing).
