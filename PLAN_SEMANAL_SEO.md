@@ -1078,17 +1078,17 @@ El slug de la URL **debe coincidir de forma natural y exacta con la Palabra Clav
 
 ---
 
-### [ ] Lunes 30/11 — Eje Diseño Web, Turismo y Presupuestos BoFu (Demo `/demos/agencia-viajes/` + Boost Presupuesto 250 Impr + Nuevo Artículo Farmacias)
+### [x] Lunes 30/11 — Eje Diseño Web, Turismo y Presupuestos BoFu (Ejecutado)
 1. **Boost 1 + Demo Turismo (`/blog/paginas-web-agencias-de-viajes-excursiones-turismo-argentina/`):**
-   - **Defectos:** `<title>` **77c** (>60c), solo `3` FAQs, sin enlace a `/demos/agencia-viajes/`.
-   - **Cirugía:** `<title>`, `og:title`, `twitter:title` (**56c**): `Páginas Web para Agencias de Viajes y Turismo Argentina`; absorber `'SEO para agencias de viajes'` (`75%` overlap en `check_cannibalization.py`) como sección `<h2>`; insertar bloque destacado en vivo hacia **`/demos/agencia-viajes/`** (mostrando sus rutas `/san-juan/`, `/argentina/` e `/internacional/`); ampliar a **6/6 FAQs** + `dateModified: 2026-11-30T09:30:00-03:00`.
+   - `<title>`, `og:title` y `twitter:title` acortados de 77c a **55c**: `Páginas Web para Agencias de Viajes y Turismo Argentina`.
+   - Absorbida sección `<h2>` de `'SEO para agencias de viajes'` (estructura Madre -> Hijas + Google Maps + `/auditoria-seo/`), insertado bloque interactivo en vivo hacia **`/demos/agencia-viajes/`** (Portada, `/san-juan/`, `/argentina/`, `/internacional/`), reparado el 4to bloque FAQ y ampliado a **6/6 FAQs** + `dateModified: 2026-11-30T09:30:00-03:00`.
 2. **Boost 2 BoFu (`/blog/presupuesto-diseno-web-argentina/` — `250` impr, `#2` SerpBear, Pos `19.0` en `'precio pagina web'`):**
-   - **Cirugía:** Limpiar tuteo `'tienes'` -> voseo rioplatense, reforzar bloque BLUF (primeras 50 palabras) para `'precio página web'` y `'cuánto cuesta una web'`, consolidar enlaces entrantes desde `como-pedir-presupuesto-pagina-web-argentina` y `cuanto-cuesta-una-pagina-web-argentina`, y actualizar `dateModified`.
-3. **Artículo Nuevo Diseño Web Comercial (`/blog/paginas-web-farmacias-perfumerias/` — `0%` canibalización de rubro, sug. AR `'paginas web para farmacias'`):**
+   - Limpiado tuteo (`tienes`, `Exige`, `define`, `te sugerimos`, `lee`, `solicita`) a voseo rioplatense, corregido `author.name` a `Erik Ladstatter`, reforzado bloque BLUF con valores reales (`$150.000 ARS`) para `'precio página web'`, ampliado de 4 a **6/6 FAQs** + `dateModified: 2026-11-30T09:30:00-03:00`.
+3. **Artículo Nuevo Diseño Web Comercial (`/blog/paginas-web-farmacias-perfumerias/` — `0%` canibalización de rubro):**
    - **`<title>` (56c):** `Páginas Web para Farmacias y Perfumerías con WhatsApp AR`
    - **`<h1>` (63c):** `Páginas Web para Farmacias y Perfumerías: Pedidos por WhatsApp`
-   - **Categoría `blog/index.html`:** `negocios` · **Imagen PIL (`< 450 KB`):** `guia_paginas_web_farmacias_perfumerias.png` (`"FARMACIAS & WHATSAPP"`).
-   - **Enfoque BoFu:** Catálogo rápido de perfumería/dermocosmética, consulta de recetas y obras sociales por WhatsApp, ficha de Google Maps (turnos/guardias 24 hs), comparativa vs. marketplace y **6/6 FAQs**.
+   - **Categoría `blog/index.html`:** `negocios` (`15` en Comercios y **193 guías** totales) · **Imagen PIL (`394.2 KB`):** `guia_paginas_web_farmacias_perfumerias.png` (`"FARMACIAS & WHATSAPP"`).
+   - **Enfoque BoFu:** Catálogo rápido de dermocosmética/perfumería, consulta de recetas y obras sociales por WhatsApp, ficha Google Maps (guardias 24 hs), comparativa vs. marketplaces, enlaces a `/demos/vajilla/`, `/demos/funnel/`, `/auditoria-seo/` y **6/6 FAQs** + enlace entrante desde `como-crear-catalogo-online-pedidos-whatsapp`.
 
 ---
 
