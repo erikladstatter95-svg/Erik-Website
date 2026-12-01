@@ -275,6 +275,7 @@ export default defineConfig({
         propuestas_segu24_rural: resolve(__dirname, 'propuestas/segu24/seguridad-rural-campos/index.html'),
         propuestas_alvarez_maldonado: resolve(__dirname, 'propuestas/alvarez-maldonado-abogados/index.html'),
         propuestas_alvarez_maldonado_salud: resolve(__dirname, 'propuestas/alvarez-maldonado-abogados/amparos-de-salud-discapacidad/index.html'),
+        propuestas_caminos_andinos: resolve(__dirname, 'propuestas/caminos-andinos/index.html'),
       },
     },
   },

@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <!-- Filtro de Tráfico Interno -->
+  <script id="ew-internal-filter">
+    (function() {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik');
+        if (mode === '1') { localStorage.setItem('ew_ignore_analytics', '1'); }
+        else if (mode === '0') { localStorage.removeItem('ew_ignore_analytics'); }
+        if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' || localStorage.getItem('ew_ignore_analytics') === '1') {
+          window._ewIgnoreAnalytics = true;
+          window['ga-disable-G-KWD0WYVK4J'] = true;
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Caminos Andinos S.R.L. | Transporte de Personal en San Juan</title>
+  <meta name="description" content="Caminos Andinos S.R.L. en Barreal, Calingasta y San Juan Capital. Transporte de personal minero, traslados ejecutivos 4x4, Sprinter 19 pasajeros y logística.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/src/styles/main.css">
+
+  <style>
+    :root {
+      --ca-navy: #0B2239;
+      --ca-blue: #1D4ED8;
+      --ca-sky: #0284C7;
+      --ca-ink: #0F172A;
+      --ca-surface: #F8FAFC;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #ffffff;
+      color: var(--ca-ink);
+    }
+
+    .font-display {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    /* Accesibilidad y validación tras interacción (Modern Web Guidance) */
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+
+    .ca-input {
+      font: inherit;
+      font-size: max(1rem, 1em);
+      min-height: 48px;
+      border: 1.5px solid #CBD5E1;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+    }
+
+    .ca-input:focus-visible {
+      outline: 3px solid #1D4ED8;
+      outline-offset: 2px;
+      border-color: #1D4ED8;
+    }
+
+    .ca-error-msg {
+      display: none;
+      color: #B91C1C;
+      font-size: 0.8125rem;
+      font-weight: 500;
+      margin-top: 0.35rem;
+    }
+
+    :is(.ca-input:user-invalid, .ca-input.user-invalid-fallback) {
+      border-color: #DC2626;
+      background-color: #FEF2F2;
+    }
+
+    :is(.ca-input:user-invalid, .ca-input.user-invalid-fallback) + .ca-error-msg {
+      display: block;
+    }
+
+    .ca-input:user-valid {
+      border-color: #16A34A;
+    }
+
+    @media (max-width: 767px) {
+      body.has-mobile-dock {
+        padding-bottom: calc(5rem + env(safe-area-inset-bottom));
+      }
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-900 antialiased selection:bg-[#1D4ED8] selection:text-white flex flex-col min-h-screen has-mobile-dock">
+
+  <!-- ======================================================================= -->
+  <!-- BARRA SUPERIOR DE PROPUESTA PRIVADA (ERIK WEBSITE)                      -->
+  <!-- ======================================================================= -->
+  <aside aria-label="Aviso de propuesta privada" class="bg-[#0B1120] text-slate-200 text-[11px] sm:text-xs py-2 px-4 border-b border-white/10 sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-sky-400"></span>
+        <span>Propuesta Web Institucional para <strong class="text-white">Caminos Andinos S.R.L.</strong> (San Juan · Calingasta)</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="#propuesta-comercial-erik" class="text-sky-400 hover:text-sky-300 font-bold underline">
+          Ver inversión ($150.000) ↓
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ======================================================================= -->
+  <!-- 1. FRANJA SUPERIOR CORPORATIVA                                          -->
+  <!-- ======================================================================= -->
+  <div class="bg-[#0B2239] text-slate-200 text-xs py-2 px-4 hidden md:block border-b border-white/10">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <div class="flex items-center gap-6">
+        <span class="flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5 text-sky-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          <span>Base operativa: <strong>Barreal – Calingasta | San Juan Capital</strong></span>
+        </span>
+        <span class="text-slate-500">|</span>
+        <span>Empresas · Proyectos Mineros · Contratistas · Particulares</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="https://www.linkedin.com/in/caminos-andinos-srl-05289444a/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">LinkedIn</a>
+        <a href="https://www.instagram.com/caminos_andinos/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- 2. HEADER PRINCIPAL CON LOGOTIPO VECTORIAL RESTAURADO                   -->
+  <!-- ======================================================================= -->
+  <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-[34px] sm:top-[36px] z-40 shadow-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <a href="#inicio" class="flex items-center gap-3 group" aria-label="Caminos Andinos S.R.L. Inicio">
+        <!-- Logotipo vectorial fiel al original (4 picos andinos + camino sinuoso) -->
+        <svg class="h-11 sm:h-12 w-auto text-[#0B2239]" viewBox="0 0 150 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M18 46 L42 22 L54 33 L68 18 L74 24 L84 8 L97 29 L111 20 L129 40" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M37 31 L42 26 L46 31" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M62 27 L68 22 L73 27" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M77 20 L84 13 L91 22" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M105 28 L111 23 L117 31" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M14 55 C 32 54, 48 48, 52 52 C 56 56, 40 59, 46 62 C 54 66, 78 52, 86 56 C 92 59, 76 64, 86 66 C 98 68, 122 59, 137 64" stroke="#1D4ED8" stroke-width="3.2" stroke-linecap="round"/>
+        </svg>
+        <div class="flex flex-col leading-none">
+          <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-[#0B2239]">Caminos Andinos</span>
+          <span class="text-[10px] font-bold uppercase tracking-[0.18em] text-[#1D4ED8] mt-1">S.R.L. · Soluciones de Transporte</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-7 text-xs sm:text-sm font-semibold text-slate-700">
+        <a href="#nosotros" class="hover:text-[#1D4ED8] transition-colors">Quiénes Somos</a>
+        <a href="#servicios" class="hover:text-[#1D4ED8] transition-colors">Servicios</a>
+        <a href="#flota" class="hover:text-[#1D4ED8] transition-colors">Nuestra Flota</a>
+        <a href="#cotizar" class="hover:text-[#1D4ED8] transition-colors">Cotizar Viaje</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <a href="#cotizar" class="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl bg-[#0B2239] hover:bg-[#1D4ED8] text-white text-xs font-bold shadow-sm transition-colors">
+          <span>Solicitar Presupuesto</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio" class="flex-grow">
+
+    <!-- ===================================================================== -->
+    <!-- 3. HERO INSTITUCIONAL (BROCHURE DE PRESENTACIÓN CORPORATIVA)          -->
+    <!-- ===================================================================== -->
+    <section class="relative overflow-hidden bg-[#0B1120] text-white">
+      <div class="absolute inset-0">
+        <img src="/propuestas/caminos-andinos/assets/hero-andes-ruta.webp"
+             alt="Ruta cordillerana hacia Barreal y Calingasta en San Juan, zona de operación de Caminos Andinos S.R.L."
+             fetchpriority="high"
+             width="1280" height="768"
+             class="w-full h-full object-cover opacity-45">
+        <div class="absolute inset-0 bg-gradient-to-r from-[#0B1120]/95 via-[#0B2239]/80 to-[#0B1120]/45"></div>
+      </div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 py-16 sm:py-24 lg:py-28 grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <p class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-xs font-semibold text-sky-200">
+            <span class="w-1.5 h-1.5 rounded-full bg-sky-400"></span>
+            <span>Barreal – Calingasta · San Juan Capital</span>
+          </p>
+
+          <h1 class="font-display text-3xl sm:text-5xl lg:text-[52px] font-extrabold tracking-tight leading-[1.08] text-white">
+            Transporte de personal y traslados corporativos en San Juan
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-200 leading-relaxed max-w-2xl">
+            En <strong>Caminos Andinos S.R.L.</strong> conectamos caminos y acercamos soluciones para empresas, proyectos mineros, contratistas, industrias y particulares, con flota propia 4x4, vans ejecutivas y minibuses.
+          </p>
+
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="#cotizar" class="px-6 py-3.5 rounded-xl bg-[#1D4ED8] hover:bg-blue-600 text-white font-bold text-sm shadow-lg transition-colors">
+              Solicitar presupuesto por WhatsApp
+            </a>
+            <a href="#flota" class="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold text-sm transition-colors">
+              Conocer nuestra flota
+            </a>
+          </div>
+        </div>
+
+        <!-- Tarjeta lateral resumen institucional -->
+        <div class="lg:col-span-5">
+          <div class="bg-white/95 text-slate-900 rounded-3xl p-6 sm:p-8 shadow-2xl border border-white/40 space-y-5">
+            <div class="flex items-center justify-between border-b border-slate-200 pb-4">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-[#1D4ED8] block">Perfil Institucional</span>
+                <strong class="font-display text-xl text-[#0B2239]">Caminos Andinos S.R.L.</strong>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-blue-50 text-[#1D4ED8] text-xs font-bold">San Juan</span>
+            </div>
+
+            <ul class="space-y-3 text-xs sm:text-sm text-slate-700">
+              <li class="flex items-start gap-2.5">
+                <svg class="w-4 h-4 text-[#1D4ED8] shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Transporte de personal:</strong> cuadrillas, operarios y contratistas en Sprinter 19 plazas y buses.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-4 h-4 text-[#1D4ED8] shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Alta montaña y proyectos mineros:</strong> unidades Toyota Hilux 4x4 preparadas para terrenos exigentes.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-4 h-4 text-[#1D4ED8] shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Traslados ejecutivos y especiales:</strong> Mercedes-Benz Vito 7 plazas, Toyota Corolla y Fiat Cronos.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-4 h-4 text-[#1D4ED8] shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Logística y apoyo operativo:</strong> camiones y unidades aguateras a requerimiento.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. QUIÉNES SOMOS & NUESTRO COMPROMISO (SEGURIDAD, COMPROMISO, EXP.)   -->
+    <!-- ===================================================================== -->
+    <section id="nosotros" class="py-16 sm:py-24 px-4 sm:px-6 bg-white border-b border-slate-200">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid lg:grid-cols-12 gap-10 items-center mb-12">
+          <div class="lg:col-span-6 space-y-4">
+            <span class="text-xs font-bold uppercase tracking-[0.18em] text-[#1D4ED8]">Quiénes Somos</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#0B2239] tracking-tight">
+              Conectamos caminos, acercamos soluciones reales
+            </h2>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              Somos una empresa sanjuanina de transporte de pasajeros y logística operativa con base estratégica en <strong>Barreal (Calingasta)</strong> y <strong>San Juan Capital</strong>. Trabajamos codo a codo con empresas, proyectos mineros, contratistas e industrias que necesitan traslados puntuales, seguros y con respuesta inmediata ante cada requerimiento operativo.
+            </p>
+          </div>
+          <div class="lg:col-span-6 grid sm:grid-cols-2 gap-4">
+            <div class="p-6 rounded-2xl bg-[#F8FAFC] border border-slate-200">
+              <strong class="font-display text-2xl font-extrabold text-[#0B2239] block">Barreal – Calingasta</strong>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1">Cobertura directa en el corredor cordillerano y proyectos mineros de altura.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-[#F8FAFC] border border-slate-200">
+              <strong class="font-display text-2xl font-extrabold text-[#0B2239] block">San Juan Capital</strong>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1">Traslados ejecutivos, aeropuerto, hoteles y viajes especiales a todo el país.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Pilares: Seguridad, Compromiso y Experiencia -->
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="p-7 rounded-3xl bg-[#0B2239] text-white space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-white/10 text-sky-300 text-xs font-bold">Pilar 01</span>
+            <h3 class="font-display text-xl font-bold">Seguridad en cada ruta</h3>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Unidades revisadas periódicamente, documentación al día, conducción responsable y equipamiento acorde a las exigencias de ruta y montaña.
+            </p>
+          </div>
+          <div class="p-7 rounded-3xl bg-[#F8FAFC] border border-slate-200 space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-blue-50 text-[#1D4ED8] text-xs font-bold">Pilar 02</span>
+            <h3 class="font-display text-xl font-bold text-[#0B2239]">Compromiso y puntualidad</h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              Cumplimos horarios de diagrama, cambios de guardia y recorridos programados para que tu equipo o empresa nunca pierda tiempo operativo.
+            </p>
+          </div>
+          <div class="p-7 rounded-3xl bg-[#F8FAFC] border border-slate-200 space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-blue-50 text-[#1D4ED8] text-xs font-bold">Pilar 03</span>
+            <h3 class="font-display text-xl font-bold text-[#0B2239]">Experiencia en el terreno</h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              Conocimiento real de los caminos de San Juan, ripio, cordillera y distancias operativas para elegir siempre el vehículo correcto para cada viaje.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. SOLUCIONES DE TRANSPORTE (3 SERVICIOS PRINCIPALES)                 -->
+    <!-- ===================================================================== -->
+    <section id="servicios" class="py-16 sm:py-24 px-4 sm:px-6 bg-[#F8FAFC] border-b border-slate-200">
+      <div class="max-w-7xl mx-auto">
+        <div class="max-w-2xl mb-12">
+          <span class="text-xs font-bold uppercase tracking-[0.18em] text-[#1D4ED8]">Soluciones a medida</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#0B2239] mt-2">
+            Servicios pensados para empresas y particulares
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <article class="bg-white rounded-3xl border border-slate-200 p-7 flex flex-col justify-between gap-6 shadow-xs">
+            <div>
+              <span class="w-11 h-11 rounded-2xl bg-[#0B2239] text-white flex items-center justify-center font-display font-bold text-base mb-5">01</span>
+              <h3 class="font-display text-xl font-bold text-[#0B2239] mb-2.5">Transporte de Personal</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Traslados regulares y diagramas por turnos para proyectos mineros, obras civiles, industrias y empresas contratistas desde San Juan Capital o localidades del interior.
+              </p>
+            </div>
+            <a href="#cotizar" class="text-xs font-bold text-[#1D4ED8] hover:underline">Cotizar traslado de personal →</a>
+          </article>
+
+          <article class="bg-white rounded-3xl border border-slate-200 p-7 flex flex-col justify-between gap-6 shadow-xs">
+            <div>
+              <span class="w-11 h-11 rounded-2xl bg-[#1D4ED8] text-white flex items-center justify-center font-display font-bold text-base mb-5">02</span>
+              <h3 class="font-display text-xl font-bold text-[#0B2239] mb-2.5">Traslados y Logística</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Movilidad ejecutiva puerta a puerta para gerencias, ingenieros y visitas técnicas al aeropuerto o yacimientos, además de logística operativa con camiones y aguateros.
+              </p>
+            </div>
+            <a href="#cotizar" class="text-xs font-bold text-[#1D4ED8] hover:underline">Consultar servicio corporativo →</a>
+          </article>
+
+          <article class="bg-white rounded-3xl border border-slate-200 p-7 flex flex-col justify-between gap-6 shadow-xs">
+            <div>
+              <span class="w-11 h-11 rounded-2xl bg-slate-900 text-white flex items-center justify-center font-display font-bold text-base mb-5">03</span>
+              <h3 class="font-display text-xl font-bold text-[#0B2239] mb-2.5">Viajes Especiales</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Contratación privada para delegaciones, eventos empresariales, viajes familiares o traslados interprovinciales a medida con chofer profesional.
+              </p>
+            </div>
+            <a href="#cotizar" class="text-xs font-bold text-[#1D4ED8] hover:underline">Solicitar viaje especial →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 6. NUESTRA FLOTA VERSÁTIL (HILUX 4X4, SPRINTER, VITO, COROLLA/CRONOS) -->
+    <!-- ===================================================================== -->
+    <section id="flota" class="py-16 sm:py-24 px-4 sm:px-6 bg-white border-b border-slate-200">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.18em] text-[#1D4ED8]">Nuestra Flota</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#0B2239] mt-2">
+              Un vehículo preparado para cada terreno y necesidad
+            </h2>
+          </div>
+          <p class="text-sm text-slate-600 max-w-md">
+            Contamos con unidades modernas para ciudad, ruta, montaña y operaciones de apoyo.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Hilux 4x4 -->
+          <article class="rounded-3xl border border-slate-200 bg-[#F8FAFC] overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] bg-slate-900 overflow-hidden">
+              <img src="/propuestas/caminos-andinos/assets/hilux-4x4.webp" alt="Toyota Hilux 4x4 para proyectos mineros y alta montaña" loading="lazy" decoding="async" width="1000" height="625" class="w-full h-full object-cover">
+            </div>
+            <div class="p-6 flex-grow flex flex-col justify-between gap-3">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-[#1D4ED8]">Alta Montaña &amp; Minería</span>
+                <h3 class="font-display text-lg font-bold text-[#0B2239] mt-1">Toyota Hilux 4x4</h3>
+                <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Potencia, tracción 4x4 y desempeño en altura para terrenos exigentes, inspecciones y caminos cordilleranos.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sprinter 19 pasajeros -->
+          <article class="rounded-3xl border border-slate-200 bg-[#F8FAFC] overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] bg-slate-900 overflow-hidden">
+              <img src="/propuestas/caminos-andinos/assets/sprinter-19.webp" alt="Mercedes-Benz Sprinter para 19 pasajeros" loading="lazy" decoding="async" width="1000" height="625" class="w-full h-full object-cover">
+            </div>
+            <div class="p-6 flex-grow flex flex-col justify-between gap-3">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-[#1D4ED8]">Personal &amp; Delegaciones</span>
+                <h3 class="font-display text-lg font-bold text-[#0B2239] mt-1">Sprinter 19 Pasajeros</h3>
+                <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Amplia capacidad, climatización y confort para traslado diario de personal, contratistas y viajes especiales.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Vito 7 pasajeros -->
+          <article class="rounded-3xl border border-slate-200 bg-[#F8FAFC] overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] bg-slate-900 overflow-hidden">
+              <img src="/propuestas/caminos-andinos/assets/vito-7.webp" alt="Mercedes-Benz Vito ejecutiva para 7 pasajeros" loading="lazy" decoding="async" width="1000" height="625" class="w-full h-full object-cover">
+            </div>
+            <div class="p-6 flex-grow flex flex-col justify-between gap-3">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-[#1D4ED8]">Traslados Ejecutivos</span>
+                <h3 class="font-display text-lg font-bold text-[#0B2239] mt-1">Vito 7 Pasajeros</h3>
+                <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Agilidad y comodidad ejecutiva para equipos técnicos, traslados al aeropuerto y comitivas empresariales.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sedanes Corolla / Cronos -->
+          <article class="rounded-3xl border border-slate-200 bg-[#F8FAFC] overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] bg-slate-900 overflow-hidden">
+              <img src="/propuestas/caminos-andinos/assets/corolla-ejecutivo.webp" alt="Sedanes ejecutivos Toyota Corolla y Fiat Cronos" loading="lazy" decoding="async" width="1000" height="625" class="w-full h-full object-cover">
+            </div>
+            <div class="p-6 flex-grow flex flex-col justify-between gap-3">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-[#1D4ED8]">Movilidad Individual</span>
+                <h3 class="font-display text-lg font-bold text-[#0B2239] mt-1">Corolla &amp; Cronos</h3>
+                <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Sedanes confortables para traslados ejecutivos individuales, reuniones en ciudad y viajes particulares.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Franja de flota completa extendida -->
+        <div class="mt-8 p-5 sm:p-6 rounded-2xl bg-[#0B2239] text-white flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-sky-300 block">Disponibilidad completa de unidades</span>
+            <p class="text-xs sm:text-sm text-slate-200 mt-1">
+              Cronos · Corolla · Hilux 4x4 · Vito 7 pasajeros · Sprinter 19 pasajeros · Buses · Camiones · Aguateros
+            </p>
+          </div>
+          <a href="#cotizar" class="px-5 py-2.5 rounded-xl bg-[#1D4ED8] hover:bg-blue-600 text-white text-xs font-bold whitespace-nowrap text-center transition-colors">
+            Consultar disponibilidad
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 7. FORMULARIO / CUESTIONARIO DE COTIZACIÓN DIRECTA A WHATSAPP         -->
+    <!-- ===================================================================== -->
+    <section id="cotizar" class="py-16 sm:py-24 px-4 sm:px-6 bg-[#0B2239] text-white" aria-labelledby="cotizar-heading">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <span class="text-xs font-bold uppercase tracking-[0.18em] text-sky-300">Atención directa y cotizaciones</span>
+          <h2 id="cotizar-heading" class="font-display text-3xl sm:text-4xl font-extrabold text-white mt-2 mb-3">
+            Solicitá tu presupuesto en menos de un minuto
+          </h2>
+          <p class="text-sm text-slate-300">
+            Completá los datos del viaje y al presionar el botón se abre WhatsApp con toda tu solicitud ordenada para responderte rápido.
+          </p>
+        </div>
+
+        <form id="ca-quote-form" class="bg-white text-slate-900 rounded-3xl p-6 sm:p-10 shadow-2xl grid lg:grid-cols-12 gap-8" novalidate aria-labelledby="cotizar-heading">
+          <div class="lg:col-span-7 space-y-5">
+            <div>
+              <label for="ca-cliente" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                Nombre o Empresa <span aria-hidden="true" class="text-red-600">*</span>
+              </label>
+              <input id="ca-cliente" name="cliente" type="text" required autocomplete="name" enterkeyhint="next"
+                     placeholder="Ej: Constructora San Juan / Martín López"
+                     data-error="ca-cliente-error"
+                     class="ca-input w-full px-4 rounded-xl bg-slate-50 text-slate-900">
+              <div id="ca-cliente-error" class="ca-error-msg">Ingresá tu nombre o el de la empresa.</div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="ca-origen" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                  Origen del viaje <span aria-hidden="true" class="text-red-600">*</span>
+                </label>
+                <input id="ca-origen" name="origen" type="text" required enterkeyhint="next"
+                       placeholder="Ej: San Juan Capital / Aeropuerto"
+                       data-error="ca-origen-error"
+                       class="ca-input w-full px-4 rounded-xl bg-slate-50 text-slate-900">
+                <div id="ca-origen-error" class="ca-error-msg">Indicá desde dónde sale el viaje.</div>
+              </div>
+
+              <div>
+                <label for="ca-destino" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                  Destino del viaje <span aria-hidden="true" class="text-red-600">*</span>
+                </label>
+                <input id="ca-destino" name="destino" type="text" required enterkeyhint="next"
+                       placeholder="Ej: Barreal / Calingasta / Proyecto"
+                       data-error="ca-destino-error"
+                       class="ca-input w-full px-4 rounded-xl bg-slate-50 text-slate-900">
+                <div id="ca-destino-error" class="ca-error-msg">Indicá el destino del traslado.</div>
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="ca-pasajeros" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                  Cantidad de pasajeros <span aria-hidden="true" class="text-red-600">*</span>
+                </label>
+                <input id="ca-pasajeros" name="pasajeros" type="text" inputmode="numeric" pattern="[0-9]{1,3}" required enterkeyhint="next"
+                       placeholder="Ej: 4 o 19"
+                       data-error="ca-pasajeros-error"
+                       class="ca-input w-full px-4 rounded-xl bg-slate-50 text-slate-900">
+                <div id="ca-pasajeros-error" class="ca-error-msg">Ingresá un número válido de pasajeros (ej: 4).</div>
+              </div>
+
+              <div>
+                <label for="ca-fecha" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                  Fecha estimada <span aria-hidden="true" class="text-red-600">*</span>
+                </label>
+                <input id="ca-fecha" name="fecha" type="date" required
+                       data-error="ca-fecha-error"
+                       class="ca-input w-full px-4 rounded-xl bg-slate-50 text-slate-900">
+                <div id="ca-fecha-error" class="ca-error-msg">Elegí una fecha estimada para el traslado.</div>
+              </div>
+            </div>
+
+            <div>
+              <label for="ca-servicio" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                Tipo de servicio o unidad
+              </label>
+              <select id="ca-servicio" name="servicio" class="ca-input w-full px-4 rounded-xl bg-slate-50 text-slate-900 font-medium">
+                <option value="Transporte de personal (Sprinter / Bus)">Transporte de personal (Sprinter / Bus)</option>
+                <option value="Traslado en Toyota Hilux 4x4 (Alta Montaña / Minería)">Traslado en Toyota Hilux 4x4 (Alta Montaña / Minería)</option>
+                <option value="Traslado ejecutivo (Vito 7 pax / Corolla / Cronos)">Traslado ejecutivo (Vito 7 pax / Corolla / Cronos)</option>
+                <option value="Logística / Camiones / Aguateros">Logística / Camiones / Aguateros</option>
+                <option value="Viaje especial / A asesorar">Viaje especial / A asesorar</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="ca-notas" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                Detalles adicionales (opcional)
+              </label>
+              <textarea id="ca-notas" name="notas" rows="3" placeholder="Ej: Ida y vuelta en el día, traslado recurrente semanal, horario de salida..."
+                        class="ca-input w-full p-3.5 rounded-xl bg-slate-50 text-slate-900"></textarea>
+            </div>
+          </div>
+
+          <!-- Vista previa + Botón WhatsApp -->
+          <div class="lg:col-span-5 bg-slate-50 rounded-2xl border border-slate-200 p-6 flex flex-col justify-between gap-5">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-[#1D4ED8] block mb-2">Resumen listo para WhatsApp</span>
+              <pre id="ca-wa-preview" class="whitespace-pre-wrap font-sans text-xs text-slate-700 bg-white p-4 rounded-xl border border-slate-200 leading-relaxed min-h-[160px]"></pre>
+              <p id="ca-form-status" role="status" aria-live="polite" class="text-xs text-emerald-700 font-semibold mt-3 min-h-[1rem]"></p>
+            </div>
+
+            <div class="space-y-3">
+              <button type="submit" class="w-full py-4 px-6 rounded-xl bg-[#1D4ED8] hover:bg-blue-700 text-white font-bold text-sm flex items-center justify-center gap-2 shadow-md cursor-pointer transition-colors">
+                <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+                <span>Enviar solicitud por WhatsApp</span>
+              </button>
+              <p class="text-[11px] text-slate-500 text-center">
+                * En esta demo se abre el WhatsApp de muestra; al publicar conectamos tu número oficial de Caminos Andinos.
+              </p>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 8. REDES OFICIALES DE CAMINOS ANDINOS                                 -->
+    <!-- ===================================================================== -->
+    <section class="py-12 px-4 sm:px-6 bg-white border-b border-slate-200">
+      <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-[#1D4ED8]">Canales Institucionales</span>
+          <h2 class="font-display text-xl sm:text-2xl font-bold text-[#0B2239] mt-1">Seguí nuestras novedades y flota en redes</h2>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a href="https://www.linkedin.com/in/caminos-andinos-srl-05289444a/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-[#0B2239] hover:bg-[#1D4ED8] text-white text-xs font-bold transition-colors">
+            LinkedIn Oficial
+          </a>
+          <a href="https://www.instagram.com/caminos_andinos/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-900 text-xs font-bold border border-slate-200 transition-colors">
+            Instagram @caminos_andinos
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 9. PROPUESTA COMERCIAL DE ERIK WEBSITE ($150.000 + $20.000/MES)       -->
+    <!-- ===================================================================== -->
+    <section id="propuesta-comercial-erik" class="py-16 sm:py-24 px-4 sm:px-6 bg-slate-950 text-white border-t-4 border-sky-500">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-500/15 border border-sky-500/30 text-sky-300 text-xs font-bold mb-4">
+            <span class="w-2 h-2 rounded-full bg-sky-400"></span>
+            <span>Propuesta Web Privada · Erik Website</span>
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white mb-4">
+            Tu web institucional lista para presentar a empresas y proyectos mineros
+          </h2>
+          <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+            Preparamos esta landing page con la identidad azul, blanca y negra de <strong>Caminos Andinos S.R.L.</strong>, el <strong>logotipo vectorizado sin pixelado</strong> y el cotizador directo a WhatsApp para que puedan compartir el enlace por correo, LinkedIn o WhatsApp como brochure oficial.
+          </p>
+        </div>
+
+        <div class="bg-white text-slate-900 rounded-3xl p-6 sm:p-10 shadow-2xl border-2 border-sky-500 grid lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-5 lg:border-r border-slate-200 lg:pr-8 space-y-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-[#1D4ED8] bg-blue-50 px-2.5 py-1 rounded-md">Landing Institucional Completa</span>
+              <p class="text-xs text-slate-500 mt-3 font-medium">Desarrollo a medida en página única:</p>
+              <div class="flex items-baseline gap-1.5 mt-1">
+                <span class="text-4xl font-extrabold text-slate-900 tabular-nums">$150.000</span>
+                <span class="text-xs font-bold text-slate-500">ARS (pago único)</span>
+              </div>
+              <p class="text-xs text-emerald-700 font-semibold mt-1">50% al iniciar y 50% contra entrega aprobada</p>
+            </div>
+
+            <div class="pt-5 border-t border-slate-200">
+              <p class="text-xs text-slate-500 font-medium">Mantenimiento Mensual:</p>
+              <div class="flex items-baseline gap-1.5 mt-1">
+                <span class="text-3xl font-extrabold text-[#0B2239] tabular-nums">$20.000</span>
+                <span class="text-xs font-bold text-slate-500">ARS / mes</span>
+              </div>
+              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                Incluye hosting rápido, certificado SSL, copias de seguridad y actualización de fotos de su flota real, teléfonos o textos cuando lo necesiten.
+              </p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 space-y-4">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500">Qué incluye la entrega llave en mano:</h3>
+            <ul class="space-y-3 text-xs sm:text-sm text-slate-700">
+              <li class="flex items-start gap-2.5"><span class="text-[#1D4ED8] font-bold">✓</span><span><strong>Logo vectorizado limpio (Bonus):</strong> lo reconstruimos en alta definición para que luzca nítido en la web y también puedan usarlo en impresiones o ploteos.</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-[#1D4ED8] font-bold">✓</span><span><strong>Formulario cotizador conectado a su WhatsApp:</strong> recibe origen, destino, cantidad de pasajeros, fecha y unidad elegida.</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-[#1D4ED8] font-bold">✓</span><span><strong>Optimizada para celular y Google:</strong> carga veloz desde cualquier teléfono, estructura limpia para búsquedas en San Juan y Calingasta.</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-[#1D4ED8] font-bold">✓</span><span><strong>Fotos reales de su flota:</strong> podemos reemplazar las imágenes de referencia por las fotos reales de sus camionetas, Sprinter, Vito y sedanes.</span></li>
+            </ul>
+
+            <div class="pt-4 flex flex-col sm:flex-row gap-3">
+              <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20Vi%20la%20propuesta%20web%20para%20Caminos%20Andinos%20y%20quiero%20avanzar." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-[#1D4ED8] hover:bg-blue-700 text-white font-bold text-sm shadow-sm transition-colors">
+                <span>Aprobar propuesta por WhatsApp</span>
+              </a>
+              <a href="/" class="inline-flex items-center justify-center px-5 py-3.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-xs sm:text-sm transition-colors">
+                Ver sitio de Erik Website
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#0B1120] text-slate-400 py-8 px-4 sm:px-6 text-xs border-t border-white/10">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p>Propuesta institucional elaborada por <strong class="text-white">Erik Website</strong> (Erik Ladstatter) para <strong class="text-white">Caminos Andinos S.R.L.</strong></p>
+      <p>Barreal – Calingasta | San Juan Capital · © 2026</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Action Dock -->
+  <aside aria-label="Acceso rápido móvil" class="fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-lg border-t border-slate-200 px-4 py-2.5 flex md:hidden items-center justify-between gap-3 shadow-2xl">
+    <div class="leading-tight">
+      <span class="block text-xs font-bold text-[#0B2239]">Caminos Andinos S.R.L.</span>
+      <span class="block text-[10px] text-slate-500">San Juan · Calingasta</span>
+    </div>
+    <a href="#cotizar" class="px-5 py-2.5 rounded-xl bg-[#1D4ED8] text-white text-xs font-bold shadow-sm">
+      Cotizar viaje
+    </a>
+  </aside>
+
+  <script>
+    (function () {
+      var WA_PHONE = '5492645185359';
+      var form = document.getElementById('ca-quote-form');
+      if (!form) return;
+
+      var clienteEl = document.getElementById('ca-cliente');
+      var origenEl = document.getElementById('ca-origen');
+      var destinoEl = document.getElementById('ca-destino');
+      var paxEl = document.getElementById('ca-pasajeros');
+      var fechaEl = document.getElementById('ca-fecha');
+      var servicioEl = document.getElementById('ca-servicio');
+      var notasEl = document.getElementById('ca-notas');
+      var previewEl = document.getElementById('ca-wa-preview');
+      var statusEl = document.getElementById('ca-form-status');
+
+      // Región viva educada para anunciar errores de campos tras interacción
+      var announcer = document.createElement('div');
+      announcer.setAttribute('aria-live', 'polite');
+      announcer.className = 'visually-hidden';
+      document.body.appendChild(announcer);
+      var announceTimer;
+
+      function linkError(el, shown) {
+        var errorId = el.getAttribute('data-error');
+        if (!errorId) return;
+        var ids = (el.getAttribute('aria-describedby') || '').split(/\s+/).filter(function (id) {
+          return id && id !== errorId;
+        });
+        if (shown) ids.push(errorId);
+        if (ids.length) el.setAttribute('aria-describedby', ids.join(' '));
+        else el.removeAttribute('aria-describedby');
+      }
+
+      var supportsUserInvalid = false;
+      try { supportsUserInvalid = CSS.supports('selector(:user-invalid)'); } catch (e) {}
+
+      var dirty = new WeakMap();
+      function syncField(el, shouldAnnounce) {
+        if (!el || !el.checkValidity) return;
+        var valid = el.validity.valid;
+        var state = dirty.get(el) || { interacted: false, blurred: false };
+        var showErr = !valid && (supportsUserInvalid ? el.matches(':user-invalid') : (state.interacted && state.blurred));
+
+        if (!supportsUserInvalid) {
+          el.classList.toggle('user-invalid-fallback', showErr);
+        }
+        el.setAttribute('aria-invalid', showErr ? 'true' : 'false');
+        linkError(el, showErr);
+
+        if (showErr && shouldAnnounce) {
+          var errNode = document.getElementById(el.getAttribute('data-error') || '');
+          if (errNode) {
+            clearTimeout(announceTimer);
+            announcer.textContent = '';
+            announceTimer = setTimeout(function () {
+              announcer.textContent = errNode.textContent.trim();
+            }, 350);
+          }
+        }
+      }
+
+      form.querySelectorAll('input, select, textarea').forEach(function (el) {
+        el.setAttribute('aria-invalid', 'false');
+        el.addEventListener('input', function () {
+          var st = dirty.get(el) || { interacted: false, blurred: false };
+          st.interacted = true;
+          dirty.set(el, st);
+          syncField(el, false);
+          updatePreview();
+        });
+        el.addEventListener('blur', function () {
+          var st = dirty.get(el) || { interacted: false, blurred: false };
+          st.blurred = true;
+          dirty.set(el, st);
+          syncField(el, true);
+        });
+        el.addEventListener('change', function () {
+          var st = dirty.get(el) || { interacted: false, blurred: false };
+          st.interacted = true;
+          st.blurred = true;
+          dirty.set(el, st);
+          syncField(el, true);
+          updatePreview();
+        });
+      });
+
+      function buildMessage() {
+        var cliente = (clienteEl.value || '').trim() || '[Nombre / Empresa]';
+        var origen = (origenEl.value || '').trim() || '[Origen]';
+        var destino = (destinoEl.value || '').trim() || '[Destino]';
+        var pax = (paxEl.value || '').trim() || '[Pasajeros]';
+        var fecha = (fechaEl.value || '').trim() || '[Fecha a confirmar]';
+        var serv = servicioEl.value || 'A asesorar';
+        var notas = (notasEl.value || '').trim();
+
+        var msg =
+          'Hola Caminos Andinos S.R.L.! Quiero solicitar cotización de traslado:\n' +
+          '• Empresa / Contacto: ' + cliente + '\n' +
+          '• Origen: ' + origen + '\n' +
+          '• Destino: ' + destino + '\n' +
+          '• Pasajeros: ' + pax + '\n' +
+          '• Fecha estimada: ' + fecha + '\n' +
+          '• Servicio / Unidad: ' + serv;
+        if (notas) msg += '\n• Comentarios: ' + notas;
+        return msg;
+      }
+
+      function updatePreview() {
+        if (previewEl) previewEl.textContent = buildMessage();
+      }
+      updatePreview();
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var fields = [clienteEl, origenEl, destinoEl, paxEl, fechaEl];
+        var firstInvalid = null;
+
+        fields.forEach(function (el) {
+          dirty.set(el, { interacted: true, blurred: true });
+          if (!supportsUserInvalid && !el.validity.valid) {
+            el.classList.add('user-invalid-fallback');
+          }
+          syncField(el, false);
+          if (!el.validity.valid && !firstInvalid) {
+            firstInvalid = el;
+          }
+        });
+
+        if (firstInvalid) {
+          if (statusEl) statusEl.textContent = '';
+          firstInvalid.focus();
+          return;
+        }
+
+        var url = 'https://wa.me/' + WA_PHONE + '?text=' + encodeURIComponent(buildMessage());
+        if (statusEl) statusEl.textContent = 'Solicitud lista. Abriendo WhatsApp...';
+        window.open(url, '_blank', 'noopener,noreferrer');
+      });
+    })();
+  </script>
+</body>
+</html>
