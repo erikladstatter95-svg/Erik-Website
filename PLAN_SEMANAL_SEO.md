@@ -1092,17 +1092,18 @@ El slug de la URL **debe coincidir de forma natural y exacta con la Palabra Clav
 
 ---
 
-### [ ] Martes 01/12 — Eje Especialista SEO & Turismo (SXO SEO On-Page 273 Impr + Saneamiento Auditoría SEO Precio + Nuevo Artículo SEO Hoteles & Turismo)
-1. **Boost 1 SXO (`/blog/seo-on-page-checklist-optimizacion/` — `273` impr, Pos `6.9` en Página 1, `0` clics, 14+ días):**
-   - **Cirugía SXO:** Optimizar `<title>` y `meta description` orientados a CTR real (checklist accionable 2026 sin humo), sumar bloque BLUF en las primeras 50 palabras y reforzar enlaces contextuales hacia `/auditoria-seo/` y `/blog/cuanto-cuesta-auditoria-seo-posicionamiento-web-google-argentina/`.
-2. **Boost 2 Saneamiento Crítico (`/blog/cuanto-cuesta-auditoria-seo-posicionamiento-web-google-argentina/` — 4 FAIL en higiene):**
-   - **Defectos:** `<title>` **103c**, `<h1>` **95c**, `meta desc` **193c**, **FAQ `2/3` roto**, `'no solo'`.
-   - **Cirugía:** `<title>` (**55c**): `Cuánto Cuesta una Auditoría SEO en Argentina (2026)`; `<h1>` (**62c**): `Cuánto Cuesta una Auditoría SEO en Argentina: Precios y Alcance`; `meta desc` (**149c**); reparar y ampliar a **6/6 FAQs**; limpiar `'no solo'`; aplicar Regla #31 (honestidad SEO) y enlazar fuerte a `/auditoria-seo/`.
-3. **Artículo Nuevo SEO Sectorial (`/blog/seo-hoteles-turismo-argentina/` — 2 sug. AR `'seo local para hoteles'` / `'agencia seo para hoteles'`):**
+### [x] Martes 01/12 — Eje Especialista SEO & Turismo (Ejecutado)
+1. **Boost 1 SXO (`/blog/seo-on-page-checklist-optimizacion/` — `273` impr, Pos `6.9` en Página 1, `0` clics):**
+   - `<title>`, `og:title` y `twitter:title` reescritos orientados a CTR (**53c**): `Checklist SEO On-Page 2026: Guía Paso a Paso Sin Humo`.
+   - `meta description` (**146c**), bloque **BLUF** en las primeras 50 palabras con checklist de 5 puntos + enlaces directos a `/auditoria-seo/` y `/blog/cuanto-cuesta-auditoria-seo-posicionamiento-web-google-argentina/` + `dateModified: 2026-12-01T09:30:00-03:00`.
+2. **Boost 2 Saneamiento Crítico (`/blog/cuanto-cuesta-auditoria-seo-posicionamiento-web-google-argentina/` — 4 FAIL previos):**
+   - `<title>` y `og:title` acortados de 103c a **51c** (`Cuánto Cuesta una Auditoría SEO en Argentina (2026)`), `<h1>` y `headline` de 95c a **62c** (`Cuánto Cuesta una Auditoría SEO en Argentina: Precios y Alcance`), `meta description` de 193c a **148c**.
+   - Limpiado `'no solo'` y aplicado ajuste Regla #31 (`aparece primero en Google` -> `aparece arriba en Google`), reparado el 3er FAQ y ampliado a **6/6 FAQs** + `dateModified: 2026-12-01`.
+3. **Artículo Nuevo SEO Sectorial (`/blog/seo-hoteles-turismo-argentina/` — sug. AR `'seo local para hoteles'`):**
    - **`<title>` (57c):** `SEO para Hoteles y Turismo en Argentina: Reservas Directas`
    - **`<h1>` (64c):** `SEO para Hoteles, Cabañas y Agencias de Turismo en Argentina`
-   - **Categoría `blog/index.html`:** `seo` · **Imagen PIL (`< 450 KB`):** `guia_seo_hoteles_turismo_argentina.png` (`"SEO TURISMO & HOTELES"`).
-   - **Sinergia directa:** Enlazar bidireccionalmente con **`/demos/agencia-viajes/`**, `/blog/paginas-web-agencias-de-viajes-excursiones-turismo-argentina/`, `/blog/paginas-web-cabanas-hoteles-turismo/` y `/auditoria-seo/`.
+   - **Categoría `blog/index.html`:** `seo` (`39` en SEO y **194 guías** totales) · **Imagen PIL:** `guia_seo_hoteles_turismo_argentina.png` (`"SEO TURISMO & HOTELES"`).
+   - **Sinergia directa:** Enlazado bidireccionalmente con **`/demos/agencia-viajes/`** (Portada + `/san-juan/`, `/argentina/`, `/internacional/`), `/blog/paginas-web-agencias-de-viajes-excursiones-turismo-argentina/`, `/blog/paginas-web-cabanas-hoteles-turismo/` y `/auditoria-seo/`.
 
 ---
 

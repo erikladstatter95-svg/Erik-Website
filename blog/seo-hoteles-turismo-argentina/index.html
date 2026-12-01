@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <!-- Filtro de Trafico Interno (Capa 1: ?soy_erik=1 / localhost / localStorage) -->
+  <script id="ew-internal-filter">
+    (function() {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik');
+        if (mode === '1') {
+          localStorage.setItem('ew_ignore_analytics', '1');
+        } else if (mode === '0') {
+          localStorage.removeItem('ew_ignore_analytics');
+        }
+        if (
+          window.location.hostname === 'localhost' ||
+          window.location.hostname === '127.0.0.1' ||
+          localStorage.getItem('ew_ignore_analytics') === '1'
+        ) {
+          window._ewIgnoreAnalytics = true;
+          window['ga-disable-G-KWD0WYVK4J'] = true;
+        }
+        if (mode === '1' || mode === '0') {
+          window.addEventListener('DOMContentLoaded', function() {
+            var b = document.createElement('div');
+            b.style.cssText = 'position:fixed;bottom:20px;left:20px;z-index:99999;background:#0f172a;color:#10b981;border:1px solid #10b981;padding:12px 18px;border-radius:10px;font-family:sans-serif;font-size:13px;font-weight:600;box-shadow:0 10px 25px rgba(0,0,0,0.5);';
+            b.textContent = mode === '1'
+              ? 'Filtro Interno Activado: Tus visitas y clics en este navegador ya NO cuentan en GA4 ni Meta Pixel.'
+              : 'Filtro Interno Desactivado: Este navegador vuelve a enviar datos a GA4.';
+            document.body.appendChild(b);
+            setTimeout(function() { b.remove(); }, 6000);
+          });
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEO para Hoteles y Turismo en Argentina: Reservas Directas</title>
+  <meta name="description" content="Guía de SEO para hoteles, cabañas y agencias de turismo en Argentina: captá reservas directas en Google y Maps sin ceder comisiones del 20% a las OTAs.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://erikwebsite.com/blog/seo-hoteles-turismo-argentina/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="SEO para Hoteles y Turismo en Argentina: Reservas Directas">
+  <meta property="og:description" content="Guía de SEO para hoteles, cabañas y agencias de turismo en Argentina: captá reservas directas en Google y Maps sin ceder comisiones del 20% a las OTAs.">
+  <meta property="og:url" content="https://erikwebsite.com/blog/seo-hoteles-turismo-argentina/">
+  <meta property="og:image" content="https://erikwebsite.com/images/guia_seo_hoteles_turismo_argentina.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Erik Website">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SEO para Hoteles y Turismo en Argentina: Reservas Directas">
+  <meta name="twitter:description" content="Guía de SEO para hoteles, cabañas y agencias de turismo en Argentina: captá reservas directas en Google y Maps sin ceder comisiones del 20% a las OTAs.">
+  <meta name="twitter:image" content="https://erikwebsite.com/images/guia_seo_hoteles_turismo_argentina.png">
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/styles/main.css">
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1143177121539028');
+    if (!window._ewIgnoreAnalytics) fbq('track', 'PageView');
+  </script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWD0WYVK4J"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (!window._ewIgnoreAnalytics) {
+      gtag('js', new Date());
+      gtag('config', 'G-KWD0WYVK4J');
+    }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "SEO para Hoteles, Cabañas y Agencias de Turismo en Argentina",
+        "description": "Guía de SEO para hoteles, cabañas y agencias de turismo en Argentina: captá reservas directas en Google y Maps sin ceder comisiones del 20% a las OTAs.",
+        "url": "https://erikwebsite.com/blog/seo-hoteles-turismo-argentina/",
+        "datePublished": "2026-12-01T09:30:00-03:00",
+        "dateModified": "2026-12-01T09:30:00-03:00",
+        "image": "https://erikwebsite.com/images/guia_seo_hoteles_turismo_argentina.png",
+        "author": {
+          "@type": "Person",
+          "name": "Erik Ladstatter",
+          "url": "https://erikwebsite.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Erik Website",
+          "url": "https://erikwebsite.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://erikwebsite.com/favicon.svg"
+          }
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://erikwebsite.com/blog/seo-hoteles-turismo-argentina/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://erikwebsite.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://erikwebsite.com/blog/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "SEO para Hoteles y Turismo en Argentina",
+            "item": "https://erikwebsite.com/blog/seo-hoteles-turismo-argentina/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Puede un hotel o cabaña competir contra Booking o Despegar en Google?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, pero no compitiendo por palabras genéricas nacionales sino por búsquedas de marca, Google Maps local, tipo de alojamiento específico (por ejemplo, cabañas con pileta climatizada en Barreal o hotel boutique en Mendoza) y consultas de turismo receptivo donde las OTAs no tienen contenido local profundo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué es el efecto Billboard en el SEO local para hoteles?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Es cuando un viajero descubre tu hotel o cabaña dentro de Booking o Airbnb, copia el nombre en Google para verificar reseñas y encuentra tu sitio web oficial primero con mejor tarifa directa por transferencia o WhatsApp, ahorrando entre el 15% y 22% de comisión."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo debe estructurarse una web de turismo o agencia para posicionar varios destinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Mediante una arquitectura Madre -> Hijas: una portada general, páginas hub por región o tipo de viaje (receptivo local, nacional, internacional) y fichas individuales por cada paquete o cabaña, con URLs limpias, Schema TouristTrip o LodgingBusiness y carga móvil menor a 1 segundo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué papel juega Google Business Profile en el SEO turístico?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Es clave. El perfil de Google Maps concentra gran parte de las búsquedas de viajeros en destino y permite sumar tu enlace directo al sitio oficial, fotos reales actualizadas, atributos de servicios (cochera, Wi-Fi, desayuno) y reseñas frecuentes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Sirve el Schema Markup para hoteles y agencias de viajes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Implementar Schema Hotel, LodgingBusiness o TravelAgency con dirección, rango de precios, FAQs y datos de contacto ayuda a Google y a asistentes como ChatGPT o Gemini a entender con precisión qué ofrecés y dónde estás ubicado."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto tiempo tarda en verse el retorno del SEO turístico en reservas directas?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La mejora de conversión sobre quienes buscan tu marca y entran desde Google Maps es inmediata. En búsquedas locales nuevas sin marca, los resultados orgánicos suelen consolidarse entre 4 y 12 semanas si el sitio tiene buena velocidad y fichas bien armadas."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- Google Preferred Sources (Subscribe with Google) -->
+  <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
+</head>
+<body class="bg-[#fafafa] text-slate-900 font-sans antialiased">
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1143177121539028&ev=PageView&noscript=1" alt="" />
+  </noscript>
+
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-black/[0.06]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="/" class="font-display font-extrabold text-lg tracking-tight text-slate-900">
+        Erik <span class="text-emerald-600">Website</span>
+      </a>
+      <nav aria-label="Navegación principal" class="flex items-center gap-4 sm:gap-6 text-xs sm:text-sm font-medium text-slate-600">
+        <a href="/" class="hover:text-slate-900 transition-colors">Inicio</a>
+        <a href="/auditoria-seo/" class="text-emerald-700 font-semibold hover:text-emerald-800 transition-colors hidden sm:inline">Auditoría SEO</a>
+        <a href="/san-juan/" class="hover:text-slate-900 transition-colors hidden sm:inline">San Juan</a>
+        <a href="/blog/" class="text-slate-900 font-semibold">Blog</a>
+        <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20Tengo%20un%20hotel%20/%20caba%C3%B1a%20/%20agencia%20de%20turismo%20y%20quiero%20consultar%20por%20SEO%20y%20web."
+           target="_blank" rel="noopener noreferrer"
+           class="px-3.5 py-2 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs transition-all shadow-xs">
+          Consultar por WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+    <nav aria-label="Breadcrumb" class="text-xs text-slate-500 mb-6 flex items-center gap-2 flex-wrap">
+      <a href="/" class="hover:text-emerald-700">Inicio</a>
+      <span>/</span>
+      <a href="/blog/" class="hover:text-emerald-700">Blog</a>
+      <span>/</span>
+      <span class="text-slate-700 font-medium">SEO para Hoteles y Turismo en Argentina</span>
+    </nav>
+
+    <article>
+      <header class="mb-8">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800">
+            SEO Sectorial · Hoteles &amp; Turismo
+          </span>
+          <span class="text-xs text-slate-400">Actualizado 1 de diciembre de 2026 · 7 min de lectura</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-4xl font-extrabold font-display tracking-tight text-slate-900 leading-[1.15] mb-6">
+          SEO para Hoteles, Cabañas y Agencias de Turismo en Argentina
+        </h1>
+
+        <!-- BLOQUE DE RESPUESTA DIRECTA AEO / GEO -->
+        <div class="p-5 sm:p-6 rounded-2xl bg-emerald-50/70 border border-emerald-200/80 mb-8">
+          <p class="text-xs font-bold uppercase tracking-wider text-emerald-800 mb-2">
+            Respuesta Directa
+          </p>
+          <p class="text-sm sm:text-base text-slate-800 leading-relaxed">
+            El <strong>SEO para hoteles y turismo en Argentina</strong> permite capturar viajeros justo cuando buscan tu nombre desde Booking (efecto Billboard) o consultan alojamientos y excursiones en Google Maps y asistentes de IA. Al combinar una ficha local optimizada, velocidad móvil real y fichas específicas por destino o cabaña, transformás esas búsquedas en reservas directas por WhatsApp sin ceder comisiones del 15% al 22% a intermediarios.
+          </p>
+        </div>
+
+        <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-900">
+          <img src="/images/guia_seo_hoteles_turismo_argentina.png"
+               alt="Recepción de hotel boutique en Argentina con gestor revisando reservas directas y métricas de SEO local turístico"
+               width="1200" height="675"
+               loading="eager" decoding="async"
+               class="w-full h-auto object-cover">
+        </figure>
+      </header>
+
+      <div class="prose prose-slate max-w-none space-y-6 text-base leading-relaxed">
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          1. Cómo funciona el SEO local para hoteles cuando Google está lleno de OTAs
+        </h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Si buscás "hoteles en Mendoza" o "cabañas en Bariloche", los primeros resultados orgánicos suelen estar ocupados por Booking, Despegar, Airbnb o TripAdvisor. Intentar pelearles de frente por la palabra más genérica con un presupuesto chico es frustrante y poco rentable.
+        </p>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Una estrategia seria de <strong>SEO local para hoteles</strong> y complejos turísticos gana terreno en tres frentes donde las plataformas extranjeras son débiles:
+        </p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Efecto Billboard (búsquedas de tu marca):</strong> el turista ve tu complejo en Booking, copia tu nombre en Google para chequear si existe o tiene mejor precio directo, y tu web oficial tiene que salir primera con un beneficio claro (por ejemplo, descuento pagando por transferencia o cochera incluida).</li>
+          <li><strong>Paquete Local de Google Maps:</strong> cuando el viajero ya está en la ciudad o planifica por zona ("cabañas cerca de Valle Fértil", "hotel con desayuno en Salta"), el mapa muestra 3 fichas locales antes que los portales.</li>
+          <li><strong>Consultas hiper-específicas (Long-Tail BoFu):</strong> búsquedas con intención de compra inmediata como "cabañas que aceptan mascotas en Tandil" o "excursión Ischigualasto salida desde San Juan".</li>
+        </ul>
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          2. Arquitectura Madre -> Hijas para agencias de viajes, hoteles y excursiones
+        </h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Un error frecuente en sitios hechos con plantillas viejas de WordPress es meter 15 cabañas o 20 excursiones dentro de una sola página interminable que tarda 6 segundos en abrir con señal 4G en ruta. Google no puede posicionar con fuerza un único archivo que mezcla todo.
+        </p>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Podés ver exactamente cómo resolvemos esta arquitectura en nuestra <a href="/demos/agencia-viajes/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">demo multipágina interactiva para agencias de viajes</a>: separamos una portada limpia y rápida en hubs temáticos (<a href="/demos/agencia-viajes/san-juan/" class="text-emerald-700 font-semibold hover:underline">Receptivo San Juan</a>, <a href="/demos/agencia-viajes/argentina/" class="text-emerald-700 font-semibold hover:underline">Destinos Nacionales</a> e <a href="/demos/agencia-viajes/internacional/" class="text-emerald-700 font-semibold hover:underline">Internacional</a>), y cada producto tiene su propia URL dedicada con itinerario, galería liviana en WebP y cotizador directo a WhatsApp.
+        </p>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Si querés revisar el enfoque comercial completo según tu rubro, mirá también nuestras guías de <a href="/blog/paginas-web-agencias-de-viajes-excursiones-turismo-argentina/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">páginas web para agencias de viajes y turismo</a> y <a href="/blog/paginas-web-cabanas-hoteles-turismo/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">páginas web para cabañas y hoteles sin comisiones</a>.
+        </p>
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          3. Checklist técnica: Google Maps, Schema.org y velocidad en celular
+        </h2>
+        <div class="overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-xs">
+          <table class="w-full text-left text-sm text-slate-700 bg-white">
+            <thead class="bg-slate-900 text-white text-xs uppercase">
+              <tr>
+                <th class="px-4 py-3.5">Pilar Técnico</th>
+                <th class="px-4 py-3.5">Implementación Recomendada</th>
+                <th class="px-4 py-3.5">Impacto en Reservas Directas</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200">
+              <tr>
+                <td class="px-4 py-3.5 font-semibold text-slate-900">Google Business Profile</td>
+                <td class="px-4 py-3.5">Categoría principal exacta, enlace a web con UTM y fotos reales recientes</td>
+                <td class="px-4 py-3.5">Capta búsquedas urgentes en destino y valida confianza con reseñas</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3.5 font-semibold text-slate-900">Schema JSON-LD</td>
+                <td class="px-4 py-3.5">Datos estructurados <code>LodgingBusiness</code> / <code>TravelAgency</code> + <code>FAQPage</code></td>
+                <td class="px-4 py-3.5">Facilita citación en Google AI Overviews, ChatGPT y Perplexity</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3.5 font-semibold text-slate-900">Velocidad Móvil (CWV)</td>
+                <td class="px-4 py-3.5">HTML estático y fotos WebP comprimidas (&lt; 150 KB)</td>
+                <td class="px-4 py-3.5">Evita rebotes cuando el turista navega con señal débil en ruta</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3.5 font-semibold text-slate-900">Conversión a WhatsApp</td>
+                <td class="px-4 py-3.5">Mensaje prearmado con fechas, cantidad de personas o excursión elegida</td>
+                <td class="px-4 py-3.5">Filtra consultas listas para señar por transferencia</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          4. Cuándo necesitás una auditoría SEO turística antes de pagar anuncios
+        </h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Si ya tenés una web publicada para tu hotel, complejo de cabañas o agencia de viajes pero no apareces por búsquedas de tu destino o pagás campañas de Google Ads enviando gente a una portada lenta, primero conviene corregir los cimientos técnicos.
+        </p>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Desde nuestro servicio de <a href="/auditoria-seo/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">Auditoría SEO y Optimización Web</a> revisamos gratis tu link actual por WhatsApp, detectamos qué páginas están compitiendo entre sí o cargando lento, y aplicamos la solución directamente sobre el código (podés revisar cómo evaluamos presupuestos en <a href="/blog/cuanto-cuesta-auditoria-seo-posicionamiento-web-google-argentina/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">cuánto cuesta una auditoría SEO en Argentina</a>).
+        </p>
+
+        <!-- CTA COMERCIAL -->
+        <div class="my-10 p-6 sm:p-8 rounded-3xl bg-slate-900 text-white border border-slate-800 shadow-xl not-prose">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-400 mb-2">
+            SEO Turístico y Webs para Hoteles, Cabañas y Agencias
+          </span>
+          <h3 class="text-xl sm:text-2xl font-extrabold font-display mb-3">
+            ¿Querés bajar tu dependencia de Booking y recibir más reservas directas por WhatsApp?
+          </h3>
+          <p class="text-slate-300 text-sm leading-relaxed mb-6">
+            Mandame el link de tu web o ficha de Google Maps por WhatsApp. Hacemos un diagnóstico inicial sin cargo para ver cómo posicionar tus alojamientos o excursiones lo más alto posible y convertir visitas en reservas reales.
+          </p>
+          <div class="flex flex-col sm:flex-row items-center gap-3.5">
+            <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20Le%C3%AD%20tu%20gu%C3%ADa%20de%20SEO%20para%20hoteles%20y%20turismo%20y%20quiero%20consultar%20por%20mi%20web."
+               target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm px-6 py-3.5 rounded-xl transition-all cursor-pointer shadow-lg">
+              <span>Consultar por WhatsApp</span>
+            </a>
+            <a href="/demos/agencia-viajes/"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 text-white font-semibold text-sm px-6 py-3.5 rounded-xl border border-white/15 transition-all">
+              <span>Ver Demo de Turismo en Vivo</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- PREGUNTAS FRECUENTES -->
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 pt-4">
+          Preguntas frecuentes
+        </h2>
+        <div class="space-y-4">
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Puede un hotel o cabaña competir contra Booking o Despegar en Google?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Sí, pero no compitiendo por palabras genéricas nacionales sino por búsquedas de marca, Google Maps local, tipo de alojamiento específico (por ejemplo, cabañas con pileta climatizada en Barreal o hotel boutique en Mendoza) y consultas de turismo receptivo donde las OTAs no tienen contenido local profundo.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Qué es el efecto Billboard en el SEO local para hoteles?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Es cuando un viajero descubre tu hotel o cabaña dentro de Booking o Airbnb, copia el nombre en Google para verificar reseñas y encuentra tu sitio web oficial primero con mejor tarifa directa por transferencia o WhatsApp, ahorrando entre el 15% y 22% de comisión.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Cómo debe estructurarse una web de turismo o agencia para posicionar varios destinos?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Mediante una arquitectura Madre -> Hijas: una portada general, páginas hub por región o tipo de viaje (receptivo local, nacional, internacional) y fichas individuales por cada paquete o cabaña, con URLs limpias, Schema TouristTrip o LodgingBusiness y carga móvil menor a 1 segundo.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Qué papel juega Google Business Profile en el SEO turístico?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Es clave. El perfil de Google Maps concentra gran parte de las búsquedas de viajeros en destino y permite sumar tu enlace directo al sitio oficial, fotos reales actualizadas, atributos de servicios (cochera, Wi-Fi, desayuno) y reseñas frecuentes.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Sirve el Schema Markup para hoteles y agencias de viajes?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Sí. Implementar Schema Hotel, LodgingBusiness o TravelAgency con dirección, rango de precios, FAQs y datos de contacto ayuda a Google y a asistentes como ChatGPT o Gemini a entender con precisión qué ofrecés y dónde estás ubicado.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Cuánto tiempo tarda en verse el retorno del SEO turístico en reservas directas?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">La mejora de conversión sobre quienes buscan tu marca y entran desde Google Maps es inmediata. En búsquedas locales nuevas sin marca, los resultados orgánicos suelen consolidarse entre 4 y 12 semanas si el sitio tiene buena velocidad y fichas bien armadas.</p>
+          </details>
+        </div>
+
+      </div>
+
+      <!-- Modulo Google Preferred Source (Fuente Preferida en Google) -->
+      <div class="mt-12 p-6 sm:p-7 rounded-3xl bg-neutral-50/80 border border-black/[0.06] shadow-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 not-prose">
+        <div class="flex items-start sm:items-center gap-4">
+          <div class="w-10 h-10 rounded-2xl bg-white border border-black/[0.08] shadow-2xs flex items-center justify-center flex-shrink-0">
+            <svg aria-hidden="true" class="w-5 h-5" viewBox="0 0 24 24">
+              <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+              <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+              <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/>
+              <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/>
+            </svg>
+          </div>
+          <div>
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 text-[10px] font-bold uppercase tracking-wider mb-1 border border-emerald-100/80">
+              Google Search &amp; AI Overviews
+            </div>
+            <h4 class="font-bold text-sm sm:text-base text-neutral-900 tracking-tight">¿Te resultó útil esta guía de erikwebsite.com?</h4>
+            <p class="text-xs text-neutral-500 leading-relaxed max-w-xl">
+              Agreganos como <strong>fuente preferida</strong> en Google para que nuestros tutoriales de diseño web y SEO aparezcan prioritarios con la etiqueta «Preferida» en tus búsquedas y respuestas de IA.
+            </p>
+          </div>
+        </div>
+        <div class="flex-shrink-0 w-full sm:w-auto flex justify-start sm:justify-end">
+          <div google-add-preferred-source-btn data-theme="light" data-lang="es"></div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#161617] text-neutral-400 py-10 border-t border-white/[0.08] text-xs overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-5 text-center sm:text-left">
+        <div class="space-y-1">
+          <a href="/" class="font-display font-semibold text-white tracking-tight text-sm hover:text-emerald-400 transition-colors">
+            erikwebsite.com
+          </a>
+          <p class="text-neutral-400 text-xs">
+            Diseño web profesional, desarrollo a medida y SEO en Argentina.
+          </p>
+        </div>
+        <nav aria-label="Navegación del pie de página" class="flex flex-wrap items-center justify-center sm:justify-end gap-x-6 gap-y-2.5 text-xs">
+          <a href="/" class="text-neutral-300 hover:text-white transition-colors">Inicio</a>
+          <a href="/auditoria-seo/" class="text-emerald-400 hover:text-emerald-300 font-medium transition-colors">Auditoría SEO</a>
+          <a href="/san-juan/" class="text-neutral-300 hover:text-white transition-colors">San Juan</a>
+          <a href="/blog/" class="text-neutral-300 hover:text-white transition-colors">Blog</a>
+          <a href="/terminos" class="text-neutral-400 hover:text-white transition-colors">Términos y Condiciones</a>
+        </nav>
+      </div>
+      <div class="mt-8 pt-6 border-t border-white/[0.08] flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left text-[11px] text-neutral-500">
+        <p>© 2026 erikwebsite.com. Todos los derechos reservados.</p>
+        <p>San Juan, Argentina • Diseñado y optimizado para celulares.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
