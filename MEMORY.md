@@ -864,6 +864,11 @@
   - Landing page institucional (`noindex, nofollow`) en paleta azul cordillera (`#0B2239` / `#1D4ED8`), blanco y negro, con **reconstrucción vectorial SVG** del logotipo original de Caminos Andinos (4 picos + camino sinuoso).
   - Contenido relevado del audio y gráficas de LinkedIn/Instagram: base operativa en **Barreal – Calingasta y San Juan Capital**, enfoque corporativo/minero/empresas/particulares, 3 pilares (*Seguridad, Compromiso, Experiencia*), catálogo visual de flota (**Toyota Hilux 4x4, Mercedes-Benz Sprinter 19 pasajeros, Vito 7 pasajeros, Corolla/Cronos, Buses, Camiones y Aguateros**) y cuestionario cotizador conectado a WhatsApp (origen, destino, pasajeros, fecha, servicio/unidad) con validación accesible tras interacción (`:user-invalid`, `aria-invalid`, `aria-live`).
   - Bloque comercial adaptado al acuerdo (\$150.000 ARS pago único + \$20.000 ARS/mes mantenimiento). Registrada en `vite.config.js` (`propuestas_caminos_andinos`), compilada en Vite y desplegada a `main`.
+- [x] **2026-12-02 (Ejecución Miércoles 02/12 + Estandarización Global de `<h1>` y Tipografía `Plus Jakarta Sans` en todo `/blog/`):**
+  - **Estandarización Tipográfica Global (`blog/*/index.html`):** Normalizados `27` encabezados `<h1>` con `font-bold`/`font-heading` a `font-extrabold font-display` (peso 800 uniforme) e inyectada la fuente `Plus Jakarta Sans` en los `114` artículos que no la cargaban en `<head>`.
+  - **Boost 1 (`/blog/paginas-web-cabanas-hoteles-turismo/`):** `<title>` **55c**, `meta description` **151c**, removidos emojis `✓`, enlazado en vivo hacia `/demos/agencia-viajes/` y `/blog/seo-hoteles-turismo-argentina/`, paridad **6/6 FAQs** y `dateModified: 2026-12-02`.
+  - **Boost 2 (`/blog/diseno-web-zona-sur/`):** Reforzado bloque BLUF para `'diseño web profesional en zona sur'` y `'landing page optimizada para Google Ads en Zona Sur'`, enlazado con `/blog/diseno-web-avellaneda/`, paridad **6/6 FAQs** y `dateModified: 2026-12-02`.
+  - **Nuevo Artículo (`/blog/diseno-web-olavarria/`):** `<title>` **55c**, `<h1>` **61c**, `meta description` **151c**, imagen editorial `guia_diseno_web_olavarria.png` (`< 450 KB` dual-sync), paridad **6/6 FAQs**, registrado en `blog/index.html` (**195 guías**), `vite.config.js`, `sitemap.xml` / `public/sitemap.xml`, `llms.txt` / `public/llms.txt` y `PLAN_SEMANAL_SEO.md`.
 
 
 

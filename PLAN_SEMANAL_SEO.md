@@ -1107,7 +1107,7 @@ El slug de la URL **debe coincidir de forma natural y exacta con la Palabra Clav
 
 ---
 
-### [ ] Miércoles 02/12 — Eje Diseño Web, Turismo y Localidades (Boost Cabañas/Hoteles + Boost Zona Sur 108 Impr + Nuevo Artículo Olavarría)
+### [x] Miércoles 02/12 — Eje Diseño Web, Turismo y Localidades (Boost Cabañas/Hoteles + Boost Zona Sur 108 Impr + Nuevo Artículo Olavarría + Estandarización H1/Tipografía Blog)
 1. **Boost 1 Saneamiento + Demo (`/blog/paginas-web-cabanas-hoteles-turismo/` — 3 FAIL en higiene):**
    - **Defectos:** `<title>` **64c**, `meta desc` **164c**, emojis `✓`, solo `2` FAQs, sin enlace a `/demos/agencia-viajes/`.
    - **Cirugía:** `<title>` (**56c**): `Páginas Web para Cabañas y Hoteles en Argentina (2026)`; `meta desc` (**149c**); quitar emojis `✓`; enlazar en vivo a **`/demos/agencia-viajes/`** y `/blog/seo-hoteles-turismo-argentina/`; ampliar a **6/6 FAQs**.

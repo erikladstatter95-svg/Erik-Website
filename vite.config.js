@@ -264,6 +264,7 @@ export default defineConfig({
         blog_wordpress_hackeado_limpiar_migrar_seguro: resolve(__dirname, 'blog/wordpress-hackeado-limpiar-migrar-seguro/index.html'),
         blog_archivo_llms_txt_seo_ia: resolve(__dirname, 'blog/archivo-llms-txt-seo-ia/index.html'),
         blog_diseno_web_avellaneda: resolve(__dirname, 'blog/diseno-web-avellaneda/index.html'),
+        blog_diseno_web_olavarria: resolve(__dirname, 'blog/diseno-web-olavarria/index.html'),
         blog_seo_shopify_argentina: resolve(__dirname, 'blog/seo-shopify-argentina/index.html'),
         blog_integrar_mercado_pago_pagina_web: resolve(__dirname, 'blog/integrar-mercado-pago-pagina-web/index.html'),
         blog_bing_webmaster_tools_indexnow_chatgpt: resolve(__dirname, 'blog/bing-webmaster-tools-indexnow-chatgpt/index.html'),
