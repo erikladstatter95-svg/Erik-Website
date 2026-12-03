@@ -1120,7 +1120,7 @@ El slug de la URL **debe coincidir de forma natural y exacta con la Palabra Clav
 
 ---
 
-### [ ] Jueves 03/12 — Eje Especialista SEO E-commerce & B2B (Boost Shopify 111 Impr + Boost SEO B2B Pos 7.0 + Nuevo Artículo SEO WooCommerce)
+### [x] Jueves 03/12 — Eje Especialista SEO E-commerce & B2B (Boost Shopify 111 Impr + Boost SEO B2B Pos 7.0 + Nuevo Artículo SEO WooCommerce)
 1. **Boost 1 Joya BoFu (`/blog/precios-shopify-argentina-conviene/` — `111` impr, Pos `11.7–14.5` en `'shopify argentina'`):**
    - **Cirugía:** Reforzar bloque BLUF de las primeras 50 palabras, actualizar cuadro comparativo en ARS y cruzar con `/blog/seo-shopify-argentina/` y `/blog/seo-woocommerce-argentina/`.
 2. **Boost 2 Joya B2B (`/blog/seo-b2b-empresas-industriales-argentina/` — Pos `7.0` en `'agencia seo para b2b'`):**

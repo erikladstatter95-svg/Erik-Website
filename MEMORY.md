@@ -869,6 +869,10 @@
   - **Boost 1 (`/blog/paginas-web-cabanas-hoteles-turismo/`):** `<title>` **55c**, `meta description` **151c**, removidos emojis `✓`, enlazado en vivo hacia `/demos/agencia-viajes/` y `/blog/seo-hoteles-turismo-argentina/`, paridad **6/6 FAQs** y `dateModified: 2026-12-02`.
   - **Boost 2 (`/blog/diseno-web-zona-sur/`):** Reforzado bloque BLUF para `'diseño web profesional en zona sur'` y `'landing page optimizada para Google Ads en Zona Sur'`, enlazado con `/blog/diseno-web-avellaneda/`, paridad **6/6 FAQs** y `dateModified: 2026-12-02`.
   - **Nuevo Artículo (`/blog/diseno-web-olavarria/`):** `<title>` **55c**, `<h1>` **61c**, `meta description` **151c**, imagen editorial `guia_diseno_web_olavarria.png` (`< 450 KB` dual-sync), paridad **6/6 FAQs**, registrado en `blog/index.html` (**195 guías**), `vite.config.js`, `sitemap.xml` / `public/sitemap.xml`, `llms.txt` / `public/llms.txt` y `PLAN_SEMANAL_SEO.md`.
+- [x] **2026-12-03 (Ejecución Jueves 03/12 — Eje Especialista SEO E-commerce & B2B):**
+  - **Boost 1 (`/blog/precios-shopify-argentina-conviene/`):** Reforzado bloque BLUF para `'shopify argentina'`, cruzado con `/blog/seo-woocommerce-argentina/` y `/blog/seo-shopify-argentina/`, `dateModified: 2026-12-03`.
+  - **Boost 2 (`/blog/seo-b2b-empresas-industriales-argentina/`):** Inyectadas `'agencia SEO para B2B'` y `'posicionamiento SEO industrial'` en `<h2>` y párrafos con CTA hacia `/auditoria-seo/`, `dateModified: 2026-12-03`.
+  - **Nuevo Artículo (`/blog/seo-woocommerce-argentina/`):** `<title>` **56c**, `<h1>` **63c**, `meta description` **150c**, imagen editorial `guia_seo_woocommerce_argentina.png` (`227.1 KB` dual-sync), paridad **6/6 FAQs**, registrado en `blog/index.html` (**196 guías**), `vite.config.js`, `sitemap.xml` / `public/sitemap.xml`, `llms.txt` / `public/llms.txt` y `PLAN_SEMANAL_SEO.md`.
 
 
 

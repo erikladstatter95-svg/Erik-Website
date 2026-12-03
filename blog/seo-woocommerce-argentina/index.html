@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <!-- Filtro de Tráfico Interno (Capa 1: ?soy_erik=1 / localhost / localStorage) -->
+  <script id="ew-internal-filter">
+    (function() {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik');
+        if (mode === '1') { localStorage.setItem('ew_ignore_analytics', '1'); }
+        else if (mode === '0') { localStorage.removeItem('ew_ignore_analytics'); }
+        if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' || localStorage.getItem('ew_ignore_analytics') === '1') {
+          window._ewIgnoreAnalytics = true;
+          window['ga-disable-G-KWD0WYVK4J'] = true;
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEO para WooCommerce en Argentina: Guía de Velocidad 2026</title>
+  <meta name="description" content="Guía de SEO para WooCommerce en Argentina: optimizá categorías, filtros, velocidad móvil LCP y URLs sin plugins pesados para vender más sin pagar ads.">
+  <link rel="canonical" href="https://erikwebsite.com/blog/seo-woocommerce-argentina/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://erikwebsite.com/blog/seo-woocommerce-argentina/">
+  <meta property="og:title" content="SEO para WooCommerce en Argentina: Guía de Velocidad 2026">
+  <meta property="og:description" content="Guía de SEO para WooCommerce en Argentina: optimizá categorías, filtros, velocidad móvil LCP y URLs sin plugins pesados para vender más sin pagar ads.">
+  <meta property="og:image" content="https://erikwebsite.com/images/guia_seo_woocommerce_argentina.png">
+  <meta property="og:locale" content="es_AR">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SEO para WooCommerce en Argentina: Guía de Velocidad 2026">
+  <meta name="twitter:description" content="Guía de SEO para WooCommerce en Argentina: optimizá categorías, filtros, velocidad móvil LCP y URLs sin plugins pesados para vender más sin pagar ads.">
+  <meta name="twitter:image" content="https://erikwebsite.com/images/guia_seo_woocommerce_argentina.png">
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/src/styles/main.css">
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1143177121539028');
+    if (!window._ewIgnoreAnalytics) fbq('track', 'PageView');
+  </script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWD0WYVK4J"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (!window._ewIgnoreAnalytics) {
+      gtag('js', new Date());
+      gtag('config', 'G-KWD0WYVK4J');
+    }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://erikwebsite.com/blog/seo-woocommerce-argentina/#article",
+        "headline": "SEO para WooCommerce en Argentina: Optimizar Tiendas en WordPress",
+        "description": "Guía de SEO para WooCommerce en Argentina: optimizá categorías, filtros, velocidad móvil LCP y URLs sin plugins pesados para vender más sin pagar ads.",
+        "inLanguage": "es-AR",
+        "mainEntityOfPage": "https://erikwebsite.com/blog/seo-woocommerce-argentina/",
+        "datePublished": "2026-12-03T09:30:00-03:00",
+        "dateModified": "2026-12-03T09:30:00-03:00",
+        "author": {
+          "@type": "Person",
+          "name": "Erik Ladstatter",
+          "url": "https://erikwebsite.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Erik Website",
+          "url": "https://erikwebsite.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://erikwebsite.com/favicon.svg"
+          }
+        },
+        "image": "https://erikwebsite.com/images/guia_seo_woocommerce_argentina.png"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://erikwebsite.com/blog/seo-woocommerce-argentina/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://erikwebsite.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://erikwebsite.com/blog/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "SEO para WooCommerce en Argentina",
+            "item": "https://erikwebsite.com/blog/seo-woocommerce-argentina/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://erikwebsite.com/blog/seo-woocommerce-argentina/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿WooCommerce posiciona mejor en Google que Tiendanube o Shopify en Argentina?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "WooCommerce ofrece control total sobre URLs, textos de categorías y datos estructurados frente a Tiendanube o Shopify, pero solo posiciona mejor si resolvés la velocidad móvil (LCP) y evitás que Elementor y los filtros frenen el servidor."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo evitar el contenido duplicado de filtros y etiquetas en WooCommerce?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Configurá noindex en páginas de etiquetas vacías, resultados de búsqueda interna y URLs con parámetros de filtros (?orderby=, ?filter_), dejando indexables únicamente las categorías principales y fichas de producto."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Por qué mi tienda WooCommerce tarda más de 4 segundos en abrir desde el celular?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Generalmente por exceso de plugins activos, constructores visuales pesados como Elementor o Divi, scripts de carrito AJAX sin caché y fotos de productos sin formato WebP ni dimensiones declaradas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué plugin SEO conviene usar en WooCommerce: Yoast SEO o Rank Math?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ambos funcionan bien si se configuran con criterio técnico, aunque Rank Math suele ser más liviano y completo en Schema Product sin requerir tantos módulos pagos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo configurar el Schema Product en pesos argentinos (ARS) en WooCommerce?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Asegurate de que tu plantilla o plugin SEO emita priceCurrency en ARS, stock actualizado y SKU visible para que Google muestre precio y disponibilidad directamente en los resultados."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuándo conviene auditar mi WooCommerce o migrar a un catálogo rápido a WhatsApp?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Si vendés menos de 40 productos o cerrás ventas por WhatsApp, un catálogo liviano a medida cuesta $150.000 ARS (pago único) y carga en menos de 1 segundo; si operás miles de SKUs, conviene una Auditoría SEO técnica sobre WooCommerce."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-emerald-500 selection:text-white">
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1143177121539028&ev=PageView&noscript=1" alt=""></noscript>
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-black/[0.06]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="/" class="font-display font-extrabold text-lg tracking-tight text-slate-900">
+        Erik <span class="text-emerald-600">Website</span>
+      </a>
+      <nav aria-label="Navegación principal" class="flex items-center gap-4 sm:gap-6 text-xs sm:text-sm font-medium text-slate-600">
+        <a href="/" class="hover:text-slate-900 transition-colors">Inicio</a>
+        <a href="/auditoria-seo/" class="text-emerald-700 font-semibold hover:text-emerald-800 transition-colors hidden sm:inline">Auditoría SEO</a>
+        <a href="/san-juan/" class="hover:text-slate-900 transition-colors hidden sm:inline">San Juan</a>
+        <a href="/blog/" class="text-slate-900 font-semibold">Blog</a>
+        <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20Le%C3%AD%20tu%20gu%C3%ADa%20de%20SEO%20para%20WooCommerce%20y%20quiero%20auditar%20mi%20tienda."
+           target="_blank" rel="noopener noreferrer"
+           class="px-3.5 py-2 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-xs transition-all shadow-xs">
+          Consultar por WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+    <nav aria-label="Breadcrumb" class="text-xs text-slate-500 mb-6 flex items-center gap-2 flex-wrap">
+      <a href="/" class="hover:text-emerald-700">Inicio</a>
+      <span>/</span>
+      <a href="/blog/" class="hover:text-emerald-700">Blog</a>
+      <span>/</span>
+      <span class="text-slate-700 font-medium">SEO para WooCommerce</span>
+    </nav>
+
+    <article>
+      <header class="mb-8">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800">
+            SEO E-Commerce · WordPress
+          </span>
+          <span class="text-xs text-slate-400">Actualizado 3 de diciembre de 2026 · 7 min de lectura</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-4xl font-extrabold font-display tracking-tight text-slate-900 leading-[1.15] mb-6">
+          SEO para WooCommerce en Argentina: Optimizar Tiendas en WordPress
+        </h1>
+
+        <!-- BLOQUE DE RESPUESTA DIRECTA AEO / GEO -->
+        <div class="p-5 sm:p-6 rounded-2xl bg-emerald-50/70 border border-emerald-200/80 mb-8">
+          <p class="text-xs font-bold uppercase tracking-wider text-emerald-800 mb-2">
+            Respuesta Directa
+          </p>
+          <p class="text-sm sm:text-base text-slate-800 leading-relaxed">
+            <strong>El SEO para WooCommerce en Argentina</strong> consiste en controlar la indexación de filtros y etiquetas, optimizar las páginas de categorías comerciales con texto real, emitir Schema Product en pesos (ARS) y bajar el tiempo de carga móvil por debajo de 2 segundos para competir en Google sin depender del costo de Meta Ads.
+          </p>
+        </div>
+
+        <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-900">
+          <img src="/images/guia_seo_woocommerce_argentina.png"
+               alt="Optimización SEO y velocidad móvil para tiendas WooCommerce en WordPress en Argentina"
+               width="1200" height="675"
+               loading="eager" decoding="async"
+               class="w-full h-auto object-cover">
+        </figure>
+      </header>
+
+      <div class="prose prose-slate max-w-none space-y-6 text-base leading-relaxed">
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          1. Ventajas y frenos reales del SEO en WooCommerce frente a Tiendanube y Shopify
+        </h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          A diferencia de plataformas cerradas, WooCommerce te da control absoluto sobre tus URLs, el archivo <code>robots.txt</code>, las etiquetas canónicas y la estructura de categorías. Sin embargo, la mayoría de las tiendas WordPress en Argentina pierden posiciones por dos problemas evitables: <strong>lentitud extrema en celulares</strong> y <strong>miles de URLs basura indexadas por filtros y etiquetas</strong>.
+        </p>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Si estás comparando plataformas antes de lanzar o migrar, te conviene revisar nuestra comparativa de <a href="/blog/woocommerce-vs-tiendanube-cual-conviene-argentina/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">WooCommerce vs. Tiendanube en Argentina</a>, el análisis de <a href="/blog/seo-shopify-argentina/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">SEO para Shopify</a> y nuestra guía de <a href="/blog/seo-para-tiendanube-ecommerce-argentina-posicionar-productos/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">SEO para Tiendanube</a>.
+        </p>
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          2. Cómo ordenar categorías, filtros y Crawl Budget sin duplicar URLs
+        </h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          El error más común en WooCommerce es dejar que cada filtro de talle, color o precio genere URLs rastreables (<code>?filter_talle=m&amp;orderby=price</code>). Google termina gastando tu presupuesto de rastreo en combinaciones repetidas en vez de indexar tus productos clave.
+        </p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Bloqueá parámetros de filtros y búsqueda interna:</strong> aplicá <code>noindex</code> y bloqueá en <code>robots.txt</code> los parámetros de ordenamiento y filtros combinados.</li>
+          <li><strong>Optimizá las categorías madre:</strong> las búsquedas comerciales fuertes (ej. <em>"zapatillas running mujer argentina"</em>) posicionan por categoría, no por producto suelto. Sumá un título H1 claro, 150 palabras descriptivas arriba o abajo de la grilla y preguntas frecuentes.</li>
+          <li><strong>Desindexá etiquetas vacías (product_tag):</strong> si una etiqueta agrupa solo 1 o 2 productos, genera contenido fino que perjudica el dominio.</li>
+        </ul>
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          3. Velocidad Web y Core Web Vitals: por qué WooCommerce suele fallar en el celular
+        </h2>
+        <div class="overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-xs">
+          <table class="w-full text-left text-sm text-slate-700 bg-white">
+            <thead class="bg-slate-900 text-white text-xs uppercase">
+              <tr>
+                <th class="px-4 py-3.5">Factor Técnico</th>
+                <th class="px-4 py-3.5">WooCommerce Sin Optimizar</th>
+                <th class="px-4 py-3.5 text-emerald-400">WooCommerce Optimizado / Alternativa Ligera</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200">
+              <tr>
+                <td class="px-4 py-3.5 font-bold text-slate-900">Velocidad móvil (LCP)</td>
+                <td class="px-4 py-3.5">4 a 7 segundos (Elementor + 30 plugins)</td>
+                <td class="px-4 py-3.5 font-semibold text-emerald-700">&lt; 1,8 s con caché de página + WebP (o &lt; 0,8 s en código propio)</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3.5 font-bold text-slate-900">Script <code>wc-ajax=get_refreshed_fragments</code></td>
+                <td class="px-4 py-3.5">Se ejecuta en cada visita bloqueando INP</td>
+                <td class="px-4 py-3.5 font-semibold text-emerald-700">Desactivado en portada y categorías</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3.5 font-bold text-slate-900">Imágenes de catálogo</td>
+                <td class="px-4 py-3.5">JPG/PNG de 1 a 3 MB sin lazy-load</td>
+                <td class="px-4 py-3.5 font-semibold text-emerald-700">WebP comprimido + dimensiones explícitas</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3.5 font-bold text-slate-900">Datos Estructurados (ARS)</td>
+                <td class="px-4 py-3.5">Incompletos o sin stock/marca</td>
+                <td class="px-4 py-3.5 font-semibold text-emerald-700">Schema Product completo en pesos argentinos</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          4. Cuándo auditar tu WooCommerce y cuándo simplificar a Catálogo WhatsApp
+        </h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Si ya manejás cientos de SKUs y logística integrada con Andreani o Correo Argentino, podés mejorar radicalmente tu tráfico orgánico aplicando nuestra <a href="/auditoria-seo/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">Auditoría SEO técnica</a> y revisando la guía de <a href="/blog/mejorar-velocidad-wordpress-y-poner-sitio-en-mantenimiento/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">cómo acelerar WordPress</a>. En cambio, si tenés menos de 40 artículos y cerrás las ventas hablando con el cliente, un <a href="/blog/como-crear-catalogo-online-pedidos-whatsapp/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">catálogo online por WhatsApp</a> en código limpio ($150.000 ARS pago único) elimina plugins, hackeos y demoras para siempre.
+        </p>
+
+        <!-- CTA COMERCIAL -->
+        <div class="mt-12 p-6 sm:p-8 rounded-3xl bg-emerald-950 text-white border border-emerald-800 shadow-xl text-center">
+          <span class="text-emerald-400 text-xs font-bold tracking-widest uppercase">Auditoría Técnica &amp; Optimización SEO</span>
+          <h3 class="text-2xl sm:text-3xl font-extrabold font-display mt-2 mb-3">
+            ¿Tu tienda WooCommerce está lenta o no posiciona en Google?
+          </h3>
+          <p class="text-slate-300 text-sm sm:text-base max-w-xl mx-auto mb-6 leading-relaxed">
+            Diagnosticamos tus Core Web Vitals, filtros indexados, Schema Product y arquitectura de categorías para destrabar ventas orgánicas sin depender 100% de pauta.
+          </p>
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20Tengo%20una%20tienda%20WooCommerce%20y%20quiero%20consultar%20por%20una%20Auditor%C3%ADa%20SEO."
+               target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto px-6 py-3.5 rounded-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm transition-all shadow-lg text-center">
+              Pedir Diagnóstico por WhatsApp
+            </a>
+            <a href="/auditoria-seo/"
+               class="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 hover:bg-white/20 text-white font-semibold text-sm transition-all text-center">
+              Ver Servicio de Auditoría SEO
+            </a>
+          </div>
+        </div>
+
+        <!-- PREGUNTAS FRECUENTES -->
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 pt-4">
+          Preguntas frecuentes
+        </h2>
+        <div class="space-y-4">
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿WooCommerce posiciona mejor en Google que Tiendanube o Shopify en Argentina?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">WooCommerce ofrece control total sobre URLs, textos de categorías y datos estructurados frente a Tiendanube o Shopify, pero solo posiciona mejor si resolvés la velocidad móvil (LCP) y evitás que Elementor y los filtros frenen el servidor.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Cómo evitar el contenido duplicado de filtros y etiquetas en WooCommerce?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Configurá noindex en páginas de etiquetas vacías, resultados de búsqueda interna y URLs con parámetros de filtros (?orderby=, ?filter_), dejando indexables únicamente las categorías principales y fichas de producto.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Por qué mi tienda WooCommerce tarda más de 4 segundos en abrir desde el celular?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Generalmente por exceso de plugins activos, constructores visuales pesados como Elementor o Divi, scripts de carrito AJAX sin caché y fotos de productos sin formato WebP ni dimensiones declaradas.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Qué plugin SEO conviene usar en WooCommerce: Yoast SEO o Rank Math?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Ambos funcionan bien si se configuran con criterio técnico, aunque Rank Math suele ser más liviano y completo en Schema Product sin requerir tantos módulos pagos.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Cómo configurar el Schema Product en pesos argentinos (ARS) en WooCommerce?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Asegurate de que tu plantilla o plugin SEO emita priceCurrency en ARS, stock actualizado y SKU visible para que Google muestre precio y disponibilidad directamente en los resultados.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Cuándo conviene auditar mi WooCommerce o migrar a un catálogo rápido a WhatsApp?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Si vendés menos de 40 productos o cerrás ventas por WhatsApp, un catálogo liviano a medida cuesta $150.000 ARS (pago único) y carga en menos de 1 segundo; si operás miles de SKUs, conviene una Auditoría SEO técnica sobre WooCommerce.</p>
+          </details>
+        </div>
+
+      </div>
+
+      <!-- Modulo Google Preferred Source -->
+      <div class="mt-12 p-6 sm:p-7 rounded-3xl bg-neutral-50/80 border border-black/[0.06] shadow-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 not-prose">
+        <div class="flex items-start sm:items-center gap-4">
+          <div class="w-10 h-10 rounded-2xl bg-white border border-black/[0.08] shadow-2xs flex items-center justify-center flex-shrink-0">
+            <svg aria-hidden="true" class="w-5 h-5" viewBox="0 0 24 24">
+              <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+              <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+              <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/>
+              <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/>
+            </svg>
+          </div>
+          <div>
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 text-[10px] font-bold uppercase tracking-wider mb-1 border border-emerald-100/80">
+              Google Search &amp; AI Overviews
+            </div>
+            <h4 class="font-bold text-sm sm:text-base text-neutral-900 tracking-tight">¿Te resultó útil esta guía de erikwebsite.com?</h4>
+            <p class="text-xs text-neutral-500 leading-relaxed max-w-xl">
+              Agreganos como <strong>fuente preferida</strong> en Google para que nuestros tutoriales de diseño web y SEO aparezcan prioritarios con la etiqueta «Preferida» en tus búsquedas y respuestas de IA.
+            </p>
+          </div>
+        </div>
+        <div class="flex-shrink-0 w-full sm:w-auto flex justify-start sm:justify-end">
+          <div google-add-preferred-source-btn data-theme="light" data-lang="es"></div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#161617] text-neutral-400 py-10 border-t border-white/[0.08] text-xs overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p>© 2026 erikwebsite.com. Todos los derechos reservados.</p>
+      <p>San Juan, Argentina · Diseño web y SEO en todo el país.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
