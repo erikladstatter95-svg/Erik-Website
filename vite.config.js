@@ -271,6 +271,7 @@ export default defineConfig({
         blog_bing_webmaster_tools_indexnow_chatgpt: resolve(__dirname, 'blog/bing-webmaster-tools-indexnow-chatgpt/index.html'),
         blog_paginas_web_farmacias_perfumerias: resolve(__dirname, 'blog/paginas-web-farmacias-perfumerias/index.html'),
         blog_seo_hoteles_turismo_argentina: resolve(__dirname, 'blog/seo-hoteles-turismo-argentina/index.html'),
+        blog_cuanto_tarda_hacer_pagina_web: resolve(__dirname, 'blog/cuanto-tarda-hacer-pagina-web/index.html'),
         // Propuestas privadas a clientes (noindex)
         propuestas_template: resolve(__dirname, 'propuestas/template/index.html'),
         propuestas_segu24: resolve(__dirname, 'propuestas/segu24/index.html'),

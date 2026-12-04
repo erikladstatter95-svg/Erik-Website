@@ -1132,34 +1132,40 @@ El slug de la URL **debe coincidir de forma natural y exacta con la Palabra Clav
 
 ---
 
-### [ ] Viernes 04/12 — Eje Diseño Web, Catálogos WhatsApp y Conversión BoFu (SXO Catálogo 738 Impr + Boost Web Gratis Pos 18.1 + Nuevo Artículo Tiempos de Entrega)
+### [x] Viernes 04/12 — Eje Diseño Web, Catálogos WhatsApp y Conversión BoFu (Ejecutado)
 1. **Boost 1 SXO #1 (`/blog/como-crear-catalogo-online-pedidos-whatsapp/` — `738` impr, Pos `9.7` en Página 1, `0` clics):**
-   - **Cirugía SXO:** Reescribir `<title>` y `meta description` para destrabar el CTR en `'catalogo virtual whatsapp'` (Pos `14.7`) y `'catalogo digital para whatsapp'` (Pos `17.8`), sumar bloque BLUF arriba del pliegue y enlace directo a `/demos/vajilla/` y `/demos/funnel/`.
+   - `<title>`, `og:title` reescritos para CTR (**55c**): `Catálogo Virtual para WhatsApp con Carrito (0% Comisión)`, `meta description` (**147c**), bloque **BLUF** arriba del pliegue con `'catálogo virtual para WhatsApp'` y `'catálogo digital para WhatsApp'` + enlaces en vivo a `/demos/vajilla/` y `/demos/funnel/` + `dateModified: 2026-12-04T09:30:00-03:00`.
 2. **Boost 2 Joya BoFu (`/blog/crear-pagina-web-gratis-para-vender-argentina/` — Pos `18.1` en `'crear página web argentina'`):**
-   - **Cirugía:** Verificar `<title>` <= 60c, `<h1>` <= 78c, reforzar BLUF para `'crear página web argentina'`, tabla comparativa gratis vs. landing profesional `$150.000 ARS` y paridad **6/6 FAQs**.
-3. **Artículo Nuevo Objeción Comercial #1 (`/blog/cuanto-tarda-hacer-pagina-web/` — 2 sug. AR `'cuanto tarda hacer una pagina web'`):**
+   - `<title>`, `og:title` y `twitter:title` acortados de 84c a **54c** (`Crear Página Web Gratis en Argentina vs. Web Pro (2026)`), `meta description` (**151c**), limpiados los 4 emojis `✕` (Regla #17), reforzado bloque **BLUF** para `'crear página web en Argentina gratis'` con enlace a `/#demos` y `/blog/presupuesto-diseno-web-argentina/`, y ampliado de 3 a **6/6 FAQs** + `dateModified: 2026-12-04T09:30:00-03:00`.
+3. **Artículo Nuevo Objeción Comercial #1 (`/blog/cuanto-tarda-hacer-pagina-web/` — sug. AR `'cuanto tarda hacer una pagina web'`):**
    - **`<title>` (56c):** `Cuánto Tarda Hacer una Página Web en Argentina (5 Días)`
    - **`<h1>` (63c):** `Cuánto Tarda Hacer una Página Web: 3 a 5 Días vs. Agencias`
-   - **Categoría `blog/index.html`:** `precios` · **Imagen PIL (`< 450 KB`):** `guia_cuanto_tarda_hacer_pagina_web.png` (`"PLAZOS & PROCESO"`).
-   - **Enfoque BoFu:** Desglosa día por día nuestro sistema de 3 a 5 días hábiles vs. 4–8 semanas en agencias tradicionales de WordPress, enlazando a `/#demos`, `/blog/presupuesto-diseno-web-argentina/` y `/demos/agencia-viajes/` (ejemplo de proyecto multipágina más grande).
+   - **Categoría `blog/index.html`:** `precios` (`29` en Precios y **197 guías** totales) · **Imagen PIL:** `guia_cuanto_tarda_hacer_pagina_web.png` (`"PLAZOS & PROCESO"`).
+   - **Enfoque BoFu:** Cronograma día por día del sistema de 3 a 5 días hábiles vs. 4–8 semanas en agencias WordPress, tabla comparativa por formato (Landing vs. Multipágina vs. E-commerce), enlaces a `/#demos`, `/blog/presupuesto-diseno-web-argentina/`, `/demos/agencia-viajes/` y **6/6 FAQs** + enlace entrante desde `crear-pagina-web-gratis-para-vender-argentina`.
 
 ---
 
-### [ ] Sábado 05/12 — Eje Especialista SEO Local, Gastronomía y Turismo (Boost Bariloche Pos 11.3 + Boost Restaurantes + Nuevo Artículo SEO Restaurantes)
+### [ ] Sábado 05/12 — Eje Especialista SEO Local, Gastronomía, Turismo y Clúster Empresas Consolidadas (Boost Bariloche Pos 11.3 + Boost Restaurantes + 2 Artículos Nuevos)
 1. **Boost 1 Local Turismo (`/blog/diseno-web-bariloche/` — Pos `11.3` en `'desarrollo de sitios web profesionales bariloche'`):**
    - **Cirugía:** Reforzar BLUF, enlazar en vivo hacia **`/demos/agencia-viajes/`** (destacando `/demos/agencia-viajes/argentina/el-calafate-glaciares/` como referencia patagónica) y `/blog/seo-hoteles-turismo-argentina/`, y confirmar paridad **6/6 FAQs**.
 2. **Boost 2 Gastronomía (`/blog/paginas-web-restaurantes-carta-qr-pedidos-whatsapp/`):**
    - **Cirugía:** Auditar higiene (`verify_article_hygiene.py`), enlazar bidireccionalmente con `/demos/restaurante/` y con el nuevo artículo del día, y unificar **6/6 FAQs**.
-3. **Artículo Nuevo SEO Sectorial (`/blog/seo-restaurantes-gastronomia-argentina/` — 3 sug. AR `'seo para restaurantes'`, `'seo local para restaurantes'`, `0%` canibalización):**
+3. **Artículo Nuevo #1 SEO Sectorial (`/blog/seo-restaurantes-gastronomia-argentina/` — 3 sug. AR `'seo para restaurantes'`, `'seo local para restaurantes'`, `0%` canibalización):**
    - **`<title>` (57c):** `SEO para Restaurantes en Argentina: Google Maps y Reservas`
    - **`<h1>` (62c):** `SEO Local para Restaurantes y Bares en Argentina: Más Reservas`
    - **Categoría `blog/index.html`:** `seo` · **Imagen PIL (`< 450 KB`):** `guia_seo_restaurantes_gastronomia.png` (`"SEO GASTRONOMÍA"`).
    - **Sinergia directa:** Enlazar con `/demos/restaurante/`, `/blog/paginas-web-restaurantes-carta-qr-pedidos-whatsapp/`, `/blog/como-poner-agregar-negocio-local-google-maps-gratis/` y `/auditoria-seo/`.
+4. **Artículo Nuevo #2 Clúster SEO Empresas Consolidadas (`/blog/por-que-web-empresa-no-genera-consultas-seo/` — apertura de clúster hacia `/auditoria-seo/`):**
+   - **`<title>` (55c):** `Por Qué Tu Web Empresarial No Genera Consultas en Google`
+   - **`<h1>` (63c):** `Por Qué la Web de Tu Empresa Tiene Visitas Pero No Genera Leads`
+   - **Categoría `blog/index.html`:** `seo` · **Imagen PIL (`< 450 KB`):** `guia_web_empresa_sin_consultas_seo.png` (`"SEO CORPORATIVO"`).
+   - **Enfoque & Sinergia:** Orientado a empresas consolidadas que ya tienen web y tráfico pero no convierten en oportunidades comerciales; enlaza 2 veces hacia `/auditoria-seo/` (primer tercio y cierre) y cruza con `/blog/seo-b2b-empresas-industriales-argentina/`.
 
 ---
 
 ## 7. Próximo Comando Dominical Programado (Domingo 6 de Diciembre de 2026)
 - **Evaluación a 2 Semanas del Interlinking de Money Pages (23/11 -> 06/12):** Medir evolución exacta de `/san-juan/` y `/auditoria-seo/` (hoy ya subió de `19` a `45` impr).
+- **Planificación del Clúster SEO para Empresas Consolidadas (Semana 5):** Programar los 4 artículos satélite restantes que empujan hacia `/auditoria-seo/`: (1) recuperación ante caídas de tráfico orgánico, (2) arquitectura SEO multisede/multilínea sin canibalización, (3) KPIs, ROI y señales de alerta de agencia SEO, y (4) deuda técnica SEO en webs corporativas (indexación, JS y velocidad) + sección de diagnósticos en `/auditoria-seo/`.
 - **Evaluación Post-Bloque 0 Semana 4:** Confirmar ruptura de la canibalización de dominios `.ar`/`.com`, mejora del TTFB tras `public/_headers`, impacto del `<title>` Gatekeeper de la Home (`index.html`) y primeros datos de tracción en `/demos/agencia-viajes/`.
 - **Optimización estructural de `blog/index.html` (`588 KB`):** Planificar paginación o carga progresiva en Semana 5 si sigue creciendo por encima de `600 KB`.
 - **Frente Off-Page:** Chequear alta de Google Business Profile de Erik Website en San Juan y menciones externas/enlaces en clientes (`InLinks` en Bing).

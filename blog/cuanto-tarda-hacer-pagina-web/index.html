@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <!-- Filtro de Trafico Interno (Capa 1: ?soy_erik=1 / localhost / localStorage) -->
+  <script id="ew-internal-filter">
+    (function() {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik');
+        if (mode === '1') {
+          localStorage.setItem('ew_ignore_analytics', '1');
+        } else if (mode === '0') {
+          localStorage.removeItem('ew_ignore_analytics');
+        }
+        if (
+          window.location.hostname === 'localhost' ||
+          window.location.hostname === '127.0.0.1' ||
+          localStorage.getItem('ew_ignore_analytics') === '1'
+        ) {
+          window._ewIgnoreAnalytics = true;
+          window['ga-disable-G-KWD0WYVK4J'] = true;
+        }
+        if (mode === '1' || mode === '0') {
+          window.addEventListener('DOMContentLoaded', function() {
+            var b = document.createElement('div');
+            b.style.cssText = 'position:fixed;bottom:20px;left:20px;z-index:99999;background:#0f172a;color:#10b981;border:1px solid #10b981;padding:12px 18px;border-radius:10px;font-family:sans-serif;font-size:13px;font-weight:600;box-shadow:0 10px 25px rgba(0,0,0,0.5);';
+            b.textContent = mode === '1'
+              ? 'Filtro Interno Activado: Tus visitas y clics en este navegador ya NO cuentan en GA4 ni Meta Pixel.'
+              : 'Filtro Interno Desactivado: Este navegador vuelve a enviar datos a GA4.';
+            document.body.appendChild(b);
+            setTimeout(function() { b.remove(); }, 6000);
+          });
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cuánto Tarda Hacer una Página Web en Argentina (5 Días)</title>
+  <meta name="description" content="Cuánto tarda hacer una página web en Argentina: desglose día por día de nuestro sistema de 3 a 5 días hábiles frente a las 4 a 8 semanas de agencias.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://erikwebsite.com/blog/cuanto-tarda-hacer-pagina-web/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Cuánto Tarda Hacer una Página Web en Argentina (5 Días)">
+  <meta property="og:description" content="Cuánto tarda hacer una página web en Argentina: desglose día por día de nuestro sistema de 3 a 5 días hábiles frente a las 4 a 8 semanas de agencias.">
+  <meta property="og:url" content="https://erikwebsite.com/blog/cuanto-tarda-hacer-pagina-web/">
+  <meta property="og:image" content="https://erikwebsite.com/images/guia_cuanto_tarda_hacer_pagina_web.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Erik Website">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cuánto Tarda Hacer una Página Web en Argentina (5 Días)">
+  <meta name="twitter:description" content="Cuánto tarda hacer una página web en Argentina: desglose día por día de nuestro sistema de 3 a 5 días hábiles frente a las 4 a 8 semanas de agencias.">
+  <meta name="twitter:image" content="https://erikwebsite.com/images/guia_cuanto_tarda_hacer_pagina_web.png">
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/styles/main.css">
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1143177121539028');
+    if (!window._ewIgnoreAnalytics) fbq('track', 'PageView');
+  </script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWD0WYVK4J"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (!window._ewIgnoreAnalytics) {
+      gtag('js', new Date());
+      gtag('config', 'G-KWD0WYVK4J');
+    }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "Cuánto Tarda Hacer una Página Web: 3 a 5 Días vs. Agencias",
+        "description": "Cuánto tarda hacer una página web en Argentina: desglose día por día de nuestro sistema de 3 a 5 días hábiles frente a las 4 a 8 semanas de agencias.",
+        "url": "https://erikwebsite.com/blog/cuanto-tarda-hacer-pagina-web/",
+        "datePublished": "2026-12-04T09:30:00-03:00",
+        "dateModified": "2026-12-04T09:30:00-03:00",
+        "image": "https://erikwebsite.com/images/guia_cuanto_tarda_hacer_pagina_web.png",
+        "author": {
+          "@type": "Person",
+          "name": "Erik Ladstatter",
+          "url": "https://erikwebsite.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Erik Website",
+          "url": "https://erikwebsite.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://erikwebsite.com/favicon.svg"
+          }
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://erikwebsite.com/blog/cuanto-tarda-hacer-pagina-web/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://erikwebsite.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://erikwebsite.com/blog/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Cuánto Tarda Hacer una Página Web",
+            "item": "https://erikwebsite.com/blog/cuanto-tarda-hacer-pagina-web/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Cuánto tarda hacer una página web profesional en Argentina?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Una Landing Page comercial lista para recibir consultas en WhatsApp tarda entre 3 y 5 días hábiles en Erik Website. Un sitio multipágina corporativo o catálogo turístico completo demora de 10 a 15 días hábiles, frente a las 4 a 8 semanas que suelen pedir las agencias tradicionales."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Por qué las agencias tardan 1 o 2 meses en entregar una web simple?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Porque dependen de reuniones internas largas, diseñadores y programadores en áreas distintas, instalación pesada de WordPress con decenas de plugins y demoras esperando textos que el cliente nunca sabe cómo redactar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué tengo que enviar para que mi página web esté lista en 3 a 5 días?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Solo tus datos básicos: nombre del negocio, ciudad, servicios principales, logo si tenés y fotos reales (o referencias de qué querés mostrar). Nosotros redactamos el copywriting comercial, armamos la estructura y conectamos tu WhatsApp."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto tarda en quedar activo el dominio .com.ar en NIC Argentina?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El registro en NIC Argentina demora unos 10 minutos con Clave Fiscal y la delegación de DNS hacia el servidor suele propagarse en 1 a 6 horas, por lo que no frena la entrega de la semana."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto tarda un proyecto web multipágina más grande, como una agencia de viajes o catálogo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Un sitio multipágina con categorías por destino, fichas individuales de excursiones y cotizador conectado a WhatsApp (como nuestra demo de agencia de viajes) tarda aproximadamente entre 10 y 15 días hábiles según el volumen de fichas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Incluye rondas de revisión antes de publicar la página definitiva?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Entre el día 3 y el día 5 te pasamos el enlace de vista previa en vivo para que revises textos, fotos y precios con hasta 2 rondas de ajustes incluidas antes de publicar en tu dominio."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- Google Preferred Sources (Subscribe with Google) -->
+  <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
+</head>
+<body class="bg-[#fafafa] text-slate-900 font-sans antialiased">
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1143177121539028&ev=PageView&noscript=1" alt="" />
+  </noscript>
+
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-black/[0.06]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="/" class="font-display font-extrabold text-lg tracking-tight text-slate-900">
+        Erik <span class="text-emerald-600">Website</span>
+      </a>
+      <nav aria-label="Navegación principal" class="flex items-center gap-4 sm:gap-6 text-xs sm:text-sm font-medium text-slate-600">
+        <a href="/" class="hover:text-slate-900 transition-colors">Inicio</a>
+        <a href="/auditoria-seo/" class="text-emerald-700 font-semibold hover:text-emerald-800 transition-colors hidden sm:inline">Auditoría SEO</a>
+        <a href="/san-juan/" class="hover:text-slate-900 transition-colors hidden sm:inline">San Juan</a>
+        <a href="/blog/" class="text-slate-900 font-semibold">Blog</a>
+        <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20Quiero%20consultar%20por%20los%20plazos%20para%20hacer%20mi%20p%C3%A1gina%20web."
+           target="_blank" rel="noopener noreferrer"
+           class="px-3.5 py-2 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs transition-all shadow-xs">
+          Consultar por WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+    <nav aria-label="Breadcrumb" class="text-xs text-slate-500 mb-6 flex items-center gap-2 flex-wrap">
+      <a href="/" class="hover:text-emerald-700">Inicio</a>
+      <span>/</span>
+      <a href="/blog/" class="hover:text-emerald-700">Blog</a>
+      <span>/</span>
+      <span class="text-slate-700 font-medium">Cuánto Tarda Hacer una Página Web</span>
+    </nav>
+
+    <article>
+      <header class="mb-8">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800">
+            Plazos &amp; Proceso de Entrega
+          </span>
+          <span class="text-xs text-slate-400">Actualizado 4 de diciembre de 2026 · 6 min de lectura</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-4xl font-extrabold font-display tracking-tight text-slate-900 leading-[1.15] mb-6">
+          Cuánto Tarda Hacer una Página Web: 3 a 5 Días vs. Agencias
+        </h1>
+
+        <!-- BLOQUE DE RESPUESTA DIRECTA AEO / GEO -->
+        <div class="p-5 sm:p-6 rounded-2xl bg-emerald-50/70 border border-emerald-200/80 mb-8">
+          <p class="text-xs font-bold uppercase tracking-wider text-emerald-800 mb-2">
+            Respuesta Directa
+          </p>
+          <p class="text-sm sm:text-base text-slate-800 leading-relaxed">
+            <strong>Hacer una página web profesional</strong> tarda entre <strong>3 y 5 días hábiles</strong> para una Landing Page comercial lista para recibir consultas por WhatsApp ($150.000 ARS pago único), o entre <strong>10 y 15 días hábiles</strong> para un sitio multipágina o catálogo turístico completo, frente a las 4 a 8 semanas que demora una agencia tradicional con WordPress.
+          </p>
+        </div>
+
+        <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-900">
+          <img src="/images/guia_cuanto_tarda_hacer_pagina_web.png"
+               alt="Escritorio de desarrollador web en Argentina con cronograma de lanzamiento de página web en 5 días hábiles"
+               width="1200" height="675"
+               loading="eager" decoding="async"
+               class="w-full h-auto object-cover">
+        </figure>
+      </header>
+
+      <div class="prose prose-slate max-w-none space-y-6 text-base leading-relaxed">
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          1. Por qué una agencia tradicional tarda 4 a 8 semanas (y cómo lo acortamos a 5 días)
+        </h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Cuando pedís cotización en una agencia tradicional, suelen pasarte un plazo de 30 a 60 días hábiles incluso para una web de servicios simple. Ese retraso rara vez se debe a complejidad técnica: ocurre por cadenas de reuniones, diseño en Figma sin aprobar, plantillas pesadas de WordPress llenas de plugins y la espera eterna de que vos redactes todos los textos.
+        </p>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          En nuestro sistema de trabajo eliminamos esos cuellos de botella porque ya contamos con arquitecturas probadas de alta conversión (que podés ver funcionando en <a href="/#demos" class="text-emerald-700 font-semibold underline hover:text-emerald-800">nuestras 15 demos interactivas</a>) y redactamos nosotros mismos los copys orientados a cierre por WhatsApp.
+        </p>
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          2. Cronograma día por día: qué pasa desde el día 1 hasta la publicación
+        </h2>
+        <div class="overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-xs">
+          <table class="w-full text-left text-sm text-slate-700 bg-white">
+            <thead class="bg-slate-900 text-white text-xs uppercase">
+              <tr>
+                <th class="px-4 py-3.5">Etapa</th>
+                <th class="px-4 py-3.5">Qué hacemos nosotros</th>
+                <th class="px-4 py-3.5">Qué necesitás hacer vos</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200">
+              <tr>
+                <td class="px-4 py-3.5 font-semibold text-slate-900">Día 1 · Arranque</td>
+                <td class="px-4 py-3.5">Definimos estructura, elegimos estilo visual y ordenamos textos comerciales</td>
+                <td class="px-4 py-3.5">Mandás tus datos, fotos y abonás la seña del 50%</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3.5 font-semibold text-slate-900">Día 2–3 · Desarrollo</td>
+                <td class="px-4 py-3.5">Programamos en código limpio mobile-first, conectamos WhatsApp, GA4 y Píxel</td>
+                <td class="px-4 py-3.5">Nada: avanzamos sin molestarte con reuniones</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3.5 font-semibold text-slate-900">Día 4 · Revisión en Vivo</td>
+                <td class="px-4 py-3.5">Te enviamos un link de prueba real para que la navegues desde tu celular</td>
+                <td class="px-4 py-3.5">Revisás textos y precios (incluye 2 rondas de ajuste)</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3.5 font-semibold text-slate-900">Día 5 · Lanzamiento</td>
+                <td class="px-4 py-3.5">Conectamos tu dominio, SSL HTTPS, sitemap y avisamos a Google Search Console</td>
+                <td class="px-4 py-3.5">Abonás el 50% final y empezás a recibir consultas</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          3. Plazos según el tipo de proyecto: Landing vs. Multipágina vs. E-commerce
+        </h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          No todos los sitios tienen la misma cantidad de pantallas ni lógica interna. Para que compares con claridad qué incluye cada presupuesto (podés ver los detalles en nuestra guía de <a href="/blog/presupuesto-diseno-web-argentina/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">presupuesto de diseño web en Argentina</a> y en <a href="/blog/cuanto-cuesta-una-pagina-web-argentina/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">cuánto cuesta una página web</a>):
+        </p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Landing Page Comercial o Página Modo Funnel (3 a 5 días hábiles):</strong> ideal para profesionales, consultorios, oficios, inmobiliarias o servicios locales que quieren convertir visitas en mensajes directos de WhatsApp por $150.000 ARS finales.</li>
+          <li><strong>Sitio Multipágina con Catálogo o Fichas (10 a 15 días hábiles):</strong> proyectos más amplios con varias categorías, galerías de destino y cotizadores dedicados, como nuestra <a href="/demos/agencia-viajes/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">demo multipágina para agencias de viajes</a> con 7 páginas conectadas entre sí.</li>
+          <li><strong>Tiendas Online con cientos de productos (2 a 4 semanas):</strong> requieren carga masiva de SKUs, configuración de medios de pago y reglas de envío por provincia.</li>
+        </ul>
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          4. Lo único que puede demorar tu lanzamiento (y cómo evitarlo hoy)
+        </h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          El 90% de las demoras al crear una página web vienen de dos puntos externos al código: no tener registrado el dominio a tu nombre y dudar semanas esperando sacar "fotos de estudio".
+        </p>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Si querés usar extensión nacional, registrá el nombre hoy mismo en 10 minutos siguiendo nuestra guía para <a href="/blog/como-registrar-dominio-com-ar-nic-argentina/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">comprar un dominio .com.ar en NIC Argentina</a>; y si recién estás evaluando alternativas sin inversión inicial, revisá antes nuestra comparativa sobre <a href="/blog/crear-pagina-web-gratis-para-vender-argentina/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">crear una página web gratis vs. web profesional</a>.
+        </p>
+
+        <!-- CTA COMERCIAL -->
+        <div class="my-10 p-6 sm:p-8 rounded-3xl bg-slate-900 text-white border border-slate-800 shadow-xl not-prose">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-400 mb-2">
+            Sistema de 3 a 5 Días Hábiles · $150.000 ARS Pago Único
+          </span>
+          <h3 class="text-xl sm:text-2xl font-extrabold font-display mb-3">
+            ¿Querés tener tu página web publicada esta misma semana y lista para recibir consultas?
+          </h3>
+          <p class="text-slate-300 text-sm leading-relaxed mb-6">
+            Escribime por WhatsApp, elegimos el formato ideal para tu rubro y en 3 a 5 días hábiles tenés tu sitio rápido, con dominio propio y conectado a Google Maps.
+          </p>
+          <div class="flex flex-col sm:flex-row items-center gap-3.5">
+            <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20Le%C3%AD%20tu%20gu%C3%ADa%20sobre%20cu%C3%A1nto%20tarda%20hacer%20una%20p%C3%A1gina%20web%20y%20quiero%20consultar%20disponibilidad."
+               target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm px-6 py-3.5 rounded-xl transition-all cursor-pointer shadow-lg">
+              <span>Consultar Disponibilidad por WhatsApp</span>
+            </a>
+            <a href="/#demos"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 text-white font-semibold text-sm px-6 py-3.5 rounded-xl border border-white/15 transition-all">
+              <span>Ver Demos en Vivo</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- PREGUNTAS FRECUENTES -->
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 pt-4">
+          Preguntas frecuentes
+        </h2>
+        <div class="space-y-4">
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Cuánto tarda hacer una página web profesional en Argentina?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Una Landing Page comercial lista para recibir consultas en WhatsApp tarda entre 3 y 5 días hábiles en Erik Website. Un sitio multipágina corporativo o catálogo turístico completo demora de 10 a 15 días hábiles, frente a las 4 a 8 semanas que suelen pedir las agencias tradicionales.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Por qué las agencias tardan 1 o 2 meses en entregar una web simple?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Porque dependen de reuniones internas largas, diseñadores y programadores en áreas distintas, instalación pesada de WordPress con decenas de plugins y demoras esperando textos que el cliente nunca sabe cómo redactar.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Qué tengo que enviar para que mi página web esté lista en 3 a 5 días?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Solo tus datos básicos: nombre del negocio, ciudad, servicios principales, logo si tenés y fotos reales (o referencias de qué querés mostrar). Nosotros redactamos el copywriting comercial, armamos la estructura y conectamos tu WhatsApp.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Cuánto tarda en quedar activo el dominio .com.ar en NIC Argentina?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">El registro en NIC Argentina demora unos 10 minutos con Clave Fiscal y la delegación de DNS hacia el servidor suele propagarse en 1 a 6 horas, por lo que no frena la entrega de la semana.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Cuánto tarda un proyecto web multipágina más grande, como una agencia de viajes o catálogo?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Un sitio multipágina con categorías por destino, fichas individuales de excursiones y cotizador conectado a WhatsApp (como nuestra demo de agencia de viajes) tarda aproximadamente entre 10 y 15 días hábiles según el volumen de fichas.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Incluye rondas de revisión antes de publicar la página definitiva?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Sí. Entre el día 3 y el día 5 te pasamos el enlace de vista previa en vivo para que revises textos, fotos y precios con hasta 2 rondas de ajustes incluidas antes de publicar en tu dominio.</p>
+          </details>
+        </div>
+
+      </div>
+
+      <!-- Modulo Google Preferred Source (Fuente Preferida en Google) -->
+      <div class="mt-12 p-6 sm:p-7 rounded-3xl bg-neutral-50/80 border border-black/[0.06] shadow-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 not-prose">
+        <div class="flex items-start sm:items-center gap-4">
+          <div class="w-10 h-10 rounded-2xl bg-white border border-black/[0.08] shadow-2xs flex items-center justify-center flex-shrink-0">
+            <svg aria-hidden="true" class="w-5 h-5" viewBox="0 0 24 24">
+              <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+              <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+              <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/>
+              <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/>
+            </svg>
+          </div>
+          <div>
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 text-[10px] font-bold uppercase tracking-wider mb-1 border border-emerald-100/80">
+              Google Search &amp; AI Overviews
+            </div>
+            <h4 class="font-bold text-sm sm:text-base text-neutral-900 tracking-tight">¿Te resultó útil esta guía de erikwebsite.com?</h4>
+            <p class="text-xs text-neutral-500 leading-relaxed max-w-xl">
+              Agreganos como <strong>fuente preferida</strong> en Google para que nuestros tutoriales de diseño web y SEO aparezcan prioritarios con la etiqueta «Preferida» en tus búsquedas y respuestas de IA.
+            </p>
+          </div>
+        </div>
+        <div class="flex-shrink-0 w-full sm:w-auto flex justify-start sm:justify-end">
+          <div google-add-preferred-source-btn data-theme="light" data-lang="es"></div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#161617] text-neutral-400 py-10 border-t border-white/[0.08] text-xs overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-5 text-center sm:text-left">
+        <div class="space-y-1">
+          <a href="/" class="font-display font-semibold text-white tracking-tight text-sm hover:text-emerald-400 transition-colors">
+            erikwebsite.com
+          </a>
+          <p class="text-neutral-400 text-xs">
+            Diseño web profesional, desarrollo a medida y SEO en Argentina.
+          </p>
+        </div>
+        <nav aria-label="Navegación del pie de página" class="flex flex-wrap items-center justify-center sm:justify-end gap-x-6 gap-y-2.5 text-xs">
+          <a href="/" class="text-neutral-300 hover:text-white transition-colors">Inicio</a>
+          <a href="/auditoria-seo/" class="text-emerald-400 hover:text-emerald-300 font-medium transition-colors">Auditoría SEO</a>
+          <a href="/san-juan/" class="text-neutral-300 hover:text-white transition-colors">San Juan</a>
+          <a href="/blog/" class="text-neutral-300 hover:text-white transition-colors">Blog</a>
+          <a href="/terminos" class="text-neutral-400 hover:text-white transition-colors">Términos y Condiciones</a>
+        </nav>
+      </div>
+      <div class="mt-8 pt-6 border-t border-white/[0.08] flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left text-[11px] text-neutral-500">
+        <p>© 2026 erikwebsite.com. Todos los derechos reservados.</p>
+        <p>San Juan, Argentina • Diseñado y optimizado para celulares.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
