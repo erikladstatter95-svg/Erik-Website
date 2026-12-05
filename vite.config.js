@@ -273,6 +273,7 @@ export default defineConfig({
         blog_seo_hoteles_turismo_argentina: resolve(__dirname, 'blog/seo-hoteles-turismo-argentina/index.html'),
         blog_cuanto_tarda_hacer_pagina_web: resolve(__dirname, 'blog/cuanto-tarda-hacer-pagina-web/index.html'),
         blog_seo_restaurantes_gastronomia_argentina: resolve(__dirname, 'blog/seo-restaurantes-gastronomia-argentina/index.html'),
+        blog_por_que_web_empresa_no_genera_consultas_seo: resolve(__dirname, 'blog/por-que-web-empresa-no-genera-consultas-seo/index.html'),
         // Propuestas privadas a clientes (noindex)
         propuestas_template: resolve(__dirname, 'propuestas/template/index.html'),
         propuestas_segu24: resolve(__dirname, 'propuestas/segu24/index.html'),

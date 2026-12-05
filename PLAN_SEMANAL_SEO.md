@@ -1145,21 +1145,17 @@ El slug de la URL **debe coincidir de forma natural y exacta con la Palabra Clav
 
 ---
 
-### [ ] Sábado 05/12 — Eje Especialista SEO Local, Gastronomía, Turismo y Clúster Empresas Consolidadas (Boost Bariloche Pos 11.3 + Boost Restaurantes + 2 Artículos Nuevos)
+### [x] Sábado 05/12 — Eje Especialista SEO Local, Gastronomía, Turismo y Clúster Empresas Consolidadas (Ejecutado — Cierre Semana 4)
 1. **Boost 1 Local Turismo (`/blog/diseno-web-bariloche/` — Pos `11.3` en `'desarrollo de sitios web profesionales bariloche'`):**
-   - **Cirugía:** Reforzar BLUF, enlazar en vivo hacia **`/demos/agencia-viajes/`** (destacando `/demos/agencia-viajes/argentina/el-calafate-glaciares/` como referencia patagónica) y `/blog/seo-hoteles-turismo-argentina/`, y confirmar paridad **6/6 FAQs**.
+   - `meta description`, `og:description`, `twitter:description` y JSON-LD `description` acortadas de 168c a **147c**; reforzado **BLUF** arriba del pliegue con enlace en vivo hacia `/demos/agencia-viajes/argentina/el-calafate-glaciares/` y `/blog/seo-hoteles-turismo-argentina/`, ampliado a **6/6 FAQs** + `dateModified: 2026-12-05T09:30:00-03:00`.
 2. **Boost 2 Gastronomía (`/blog/paginas-web-restaurantes-carta-qr-pedidos-whatsapp/`):**
-   - **Cirugía:** Auditar higiene (`verify_article_hygiene.py`), enlazar bidireccionalmente con `/demos/restaurante/` y con el nuevo artículo del día, y unificar **6/6 FAQs**.
-3. **Artículo Nuevo #1 SEO Sectorial (`/blog/seo-restaurantes-gastronomia-argentina/` — 3 sug. AR `'seo para restaurantes'`, `'seo local para restaurantes'`, `0%` canibalización):**
-   - **`<title>` (57c):** `SEO para Restaurantes en Argentina: Google Maps y Reservas`
-   - **`<h1>` (62c):** `SEO Local para Restaurantes y Bares en Argentina: Más Reservas`
-   - **Categoría `blog/index.html`:** `seo` · **Imagen PIL (`< 450 KB`):** `guia_seo_restaurantes_gastronomia.png` (`"SEO GASTRONOMÍA"`).
-   - **Sinergia directa:** Enlazar con `/demos/restaurante/`, `/blog/paginas-web-restaurantes-carta-qr-pedidos-whatsapp/`, `/blog/como-poner-agregar-negocio-local-google-maps-gratis/` y `/auditoria-seo/`.
+   - `<title>` y `og:title` acortados de 93c a **56c** (`Páginas Web para Restaurantes: Carta QR y WhatsApp (0%)`), `meta description` de 178c a **148c**, enlazado bidireccionalmente con `/demos/restaurante/` y `/blog/seo-restaurantes-gastronomia-argentina/`, y unificadas **6/6 FAQs** exactas HTML/Schema + `dateModified: 2026-12-05T09:30:00-03:00`.
+3. **Artículo Nuevo #1 SEO Sectorial (`/blog/seo-restaurantes-gastronomia-argentina/` — `0%` canibalización):**
+   - **`<title>` (57c):** `SEO para Restaurantes en Argentina: Google Maps y Reservas` · **`<h1>` (62c):** `SEO Local para Restaurantes y Bares en Argentina: Más Reservas`.
+   - **Imagen PIL (`398.3 KB`):** `guia_seo_restaurantes_gastronomia.png` (`"SEO GASTRONOMÍA"`), conectado con `/demos/restaurante/`, `/blog/paginas-web-restaurantes-carta-qr-pedidos-whatsapp/`, `/blog/como-poner-agregar-negocio-local-google-maps-gratis/` y `/auditoria-seo/` + **6/6 FAQs**.
 4. **Artículo Nuevo #2 Clúster SEO Empresas Consolidadas (`/blog/por-que-web-empresa-no-genera-consultas-seo/` — apertura de clúster hacia `/auditoria-seo/`):**
-   - **`<title>` (55c):** `Por Qué Tu Web Empresarial No Genera Consultas en Google`
-   - **`<h1>` (63c):** `Por Qué la Web de Tu Empresa Tiene Visitas Pero No Genera Leads`
-   - **Categoría `blog/index.html`:** `seo` · **Imagen PIL (`< 450 KB`):** `guia_web_empresa_sin_consultas_seo.png` (`"SEO CORPORATIVO"`).
-   - **Enfoque & Sinergia:** Orientado a empresas consolidadas que ya tienen web y tráfico pero no convierten en oportunidades comerciales; enlaza 2 veces hacia `/auditoria-seo/` (primer tercio y cierre) y cruza con `/blog/seo-b2b-empresas-industriales-argentina/`.
+   - **`<title>` (55c):** `Por Qué Tu Web Empresarial No Genera Consultas en Google` · **`<h1>` (63c):** `Por Qué la Web de Tu Empresa Tiene Visitas Pero No Genera Leads`.
+   - **Categoría `blog/index.html`:** `seo` (`42` en SEO y **199 guías** totales) · **Imagen PIL:** `guia_web_empresa_sin_consultas_seo.png` (`"SEO CORPORATIVO"`), con doble enlace hacia `/auditoria-seo/`, cruce con `/blog/seo-b2b-empresas-industriales-argentina/` y **6/6 FAQs**.
 
 ---
 

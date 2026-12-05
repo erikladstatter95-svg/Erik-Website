@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <!-- Filtro de Trafico Interno (Capa 1: ?soy_erik=1 / localhost / localStorage) -->
+  <script id="ew-internal-filter">
+    (function() {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik');
+        if (mode === '1') {
+          localStorage.setItem('ew_ignore_analytics', '1');
+        } else if (mode === '0') {
+          localStorage.removeItem('ew_ignore_analytics');
+        }
+        if (
+          window.location.hostname === 'localhost' ||
+          window.location.hostname === '127.0.0.1' ||
+          localStorage.getItem('ew_ignore_analytics') === '1'
+        ) {
+          window._ewIgnoreAnalytics = true;
+          window['ga-disable-G-KWD0WYVK4J'] = true;
+        }
+        if (mode === '1' || mode === '0') {
+          window.addEventListener('DOMContentLoaded', function() {
+            var b = document.createElement('div');
+            b.style.cssText = 'position:fixed;bottom:20px;left:20px;z-index:99999;background:#0f172a;color:#10b981;border:1px solid #10b981;padding:12px 18px;border-radius:10px;font-family:sans-serif;font-size:13px;font-weight:600;box-shadow:0 10px 25px rgba(0,0,0,0.5);';
+            b.textContent = mode === '1'
+              ? 'Filtro Interno Activado: Tus visitas y clics en este navegador ya NO cuentan en GA4 ni Meta Pixel.'
+              : 'Filtro Interno Desactivado: Este navegador vuelve a enviar datos a GA4.';
+            document.body.appendChild(b);
+            setTimeout(function() { b.remove(); }, 6000);
+          });
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Por Qué Tu Web Empresarial No Genera Consultas en Google</title>
+  <meta name="description" content="Por qué la web de tu empresa tiene visitas pero no genera consultas comerciales: fugas de conversión, tráfico ToFu, lentitud móvil y cómo auditarla.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://erikwebsite.com/blog/por-que-web-empresa-no-genera-consultas-seo/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Por Qué Tu Web Empresarial No Genera Consultas en Google">
+  <meta property="og:description" content="Por qué la web de tu empresa tiene visitas pero no genera consultas comerciales: fugas de conversión, tráfico ToFu, lentitud móvil y cómo auditarla.">
+  <meta property="og:url" content="https://erikwebsite.com/blog/por-que-web-empresa-no-genera-consultas-seo/">
+  <meta property="og:image" content="https://erikwebsite.com/images/guia_web_empresa_sin_consultas_seo.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Erik Website">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Por Qué Tu Web Empresarial No Genera Consultas en Google">
+  <meta name="twitter:description" content="Por qué la web de tu empresa tiene visitas pero no genera consultas comerciales: fugas de conversión, tráfico ToFu, lentitud móvil y cómo auditarla.">
+  <meta name="twitter:image" content="https://erikwebsite.com/images/guia_web_empresa_sin_consultas_seo.png">
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/styles/main.css">
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1143177121539028');
+    if (!window._ewIgnoreAnalytics) fbq('track', 'PageView');
+  </script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWD0WYVK4J"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (!window._ewIgnoreAnalytics) {
+      gtag('js', new Date());
+      gtag('config', 'G-KWD0WYVK4J');
+    }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "Por Qué la Web de Tu Empresa Tiene Visitas Pero No Genera Leads",
+        "description": "Por qué la web de tu empresa tiene visitas pero no genera consultas comerciales: fugas de conversión, tráfico ToFu, lentitud móvil y cómo auditarla.",
+        "url": "https://erikwebsite.com/blog/por-que-web-empresa-no-genera-consultas-seo/",
+        "datePublished": "2026-12-05T09:30:00-03:00",
+        "dateModified": "2026-12-05T09:30:00-03:00",
+        "image": "https://erikwebsite.com/images/guia_web_empresa_sin_consultas_seo.png",
+        "author": {
+          "@type": "Person",
+          "name": "Erik Ladstatter",
+          "url": "https://erikwebsite.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Erik Website",
+          "url": "https://erikwebsite.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://erikwebsite.com/favicon.svg"
+          }
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://erikwebsite.com/blog/por-que-web-empresa-no-genera-consultas-seo/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://erikwebsite.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://erikwebsite.com/blog/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Por Qué Tu Web Empresarial No Genera Consultas",
+            "item": "https://erikwebsite.com/blog/por-que-web-empresa-no-genera-consultas-seo/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Por qué una página web corporativa recibe visitas en Analytics pero cero presupuestos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Generalmente ocurre por tres causas combinadas: el tráfico llega por búsquedas informativas sin intención de compra (ToFu), la versión móvil tarda más de 4 segundos en responder o el recorrido hacia WhatsApp/formulario está escondido tras textos institucionales genéricos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo saber qué palabras clave están trayendo visitas que no compran?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cruzando Google Search Console (consultas reales y páginas de aterrizaje) con los eventos de conversión en Google Analytics 4 (generate_lead y whatsapp_click). Así distinguís qué URLs solo informan y cuáles tienen intención comercial B2B o local."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Hace falta rehacer toda la web de la empresa para empezar a recibir leads?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No siempre. En muchos sitios en WordPress o código propio alcanza con corregir los títulos H1/title de las páginas comerciales, acelerar el LCP móvil, simplificar el llamado a la acción hacia WhatsApp y reparar enlaces o formularios rotos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué es la canibalización SEO y cómo frena las consultas de una empresa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sucede cuando dos o más páginas de tu propio sitio compiten por la misma búsqueda comercial. Google reparte la relevancia entre ambas y las mantiene en segunda página sin clics. Consolidar o diferenciar esas URLs destraba el tráfico de compra."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto influye la velocidad móvil en que un gerente cierre la pestaña sin consultar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Muchísimo: si un comprador B2B abre tu web desde LinkedIn, Google Maps o WhatsApp en 4G y tarda más de 3 segundos en mostrar el servicio y el botón de contacto, la mayoría vuelve atrás antes de leer el primer párrafo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo puedo pedir una auditoría real de mi web empresarial?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Podés enviarnos el link de tu sitio por WhatsApp desde nuestra página de Auditoría SEO. Hacemos un diagnóstico inicial sin cargo donde te mostramos las fugas exactas y qué conviene corregir primero."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- Google Preferred Sources (Subscribe with Google) -->
+  <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
+</head>
+<body class="bg-[#fafafa] text-slate-900 font-sans antialiased">
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1143177121539028&ev=PageView&noscript=1" alt="" />
+  </noscript>
+
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-black/[0.06]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="/" class="font-display font-extrabold text-lg tracking-tight text-slate-900">
+        Erik <span class="text-emerald-600">Website</span>
+      </a>
+      <nav aria-label="Navegación principal" class="flex items-center gap-4 sm:gap-6 text-xs sm:text-sm font-medium text-slate-600">
+        <a href="/" class="hover:text-slate-900 transition-colors">Inicio</a>
+        <a href="/auditoria-seo/" class="text-emerald-700 font-semibold hover:text-emerald-800 transition-colors hidden sm:inline">Auditoría SEO</a>
+        <a href="/san-juan/" class="hover:text-slate-900 transition-colors hidden sm:inline">San Juan</a>
+        <a href="/blog/" class="text-slate-900 font-semibold">Blog</a>
+        <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20La%20web%20de%20mi%20empresa%20tiene%20visitas%20pero%20no%20genera%20consultas%20y%20quiero%20una%20auditor%C3%ADa."
+           target="_blank" rel="noopener noreferrer"
+           class="px-3.5 py-2 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs transition-all shadow-xs">
+          Consultar por WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+    <nav aria-label="Breadcrumb" class="text-xs text-slate-500 mb-6 flex items-center gap-2 flex-wrap">
+      <a href="/" class="hover:text-emerald-700">Inicio</a>
+      <span>/</span>
+      <a href="/blog/" class="hover:text-emerald-700">Blog</a>
+      <span>/</span>
+      <span class="text-slate-700 font-medium">Por Qué Tu Web Empresarial No Genera Consultas</span>
+    </nav>
+
+    <article>
+      <header class="mb-8">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800">
+            SEO Corporativo &amp; Conversión B2B
+          </span>
+          <span class="text-xs text-slate-400">Actualizado 5 de diciembre de 2026 · 7 min de lectura</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-4xl font-extrabold font-display tracking-tight text-slate-900 leading-[1.15] mb-6">
+          Por Qué la Web de Tu Empresa Tiene Visitas Pero No Genera Leads
+        </h1>
+
+        <!-- BLOQUE DE RESPUESTA DIRECTA AEO / GEO -->
+        <div class="p-5 sm:p-6 rounded-2xl bg-emerald-50/70 border border-emerald-200/80 mb-8">
+          <p class="text-xs font-bold uppercase tracking-wider text-emerald-800 mb-2">
+            Respuesta Directa
+          </p>
+          <p class="text-sm sm:text-base text-slate-800 leading-relaxed">
+            Cuando <strong>tu web empresarial no genera consultas</strong> a pesar de tener tráfico en Google Analytics, la fuga suele estar en cuatro puntos concretos: visitas de búsquedas informativas sin intención de compra, lentitud móvil superior a 3 segundos, páginas de servicio que compiten entre sí en Google (canibalización) o formularios largos sin salida directa a WhatsApp. Con una <a href="/auditoria-seo/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">Auditoría SEO y Optimización Técnica</a> detectás qué página frena tus ventas y lo corregís sobre el código real.
+          </p>
+        </div>
+
+        <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-900">
+          <img src="/images/guia_web_empresa_sin_consultas_seo.png"
+               alt="Director de empresa y consultor técnico revisando embudo de conversión y Search Console en oficina moderna"
+               width="1200" height="675"
+               loading="eager" decoding="async"
+               class="w-full h-auto object-cover">
+        </figure>
+      </header>
+
+      <div class="prose prose-slate max-w-none space-y-6 text-base leading-relaxed">
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          1. Tráfico equivocado: muchas visitas ToFu y cero intención de compra (BoFu)
+        </h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Muchas empresas consolidadas celebran que su sitio recibe 2.000 visitas mensuales en Analytics, pero al revisar Google Search Console descubren que el 85% entra por artículos genéricos, definiciones o búsquedas de estudiantes, mientras que sus páginas de servicios comerciales están en la posición 25 sin impresiones.
+        </p>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          En búsquedas corporativas y B2B, lo que genera presupuestos son las consultas <strong>Bottom-of-Funnel (BoFu)</strong>: personas buscando proveedor, precios, plazos o soluciones industriales en tu región (podés profundizar cómo estructurarlas en nuestra guía de <a href="/blog/seo-b2b-empresas-industriales-argentina/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">SEO B2B para empresas industriales en Argentina</a>).
+        </p>
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          2. Fugas silenciosas en la propia página comercial
+        </h2>
+        <div class="overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-xs">
+          <table class="w-full text-left text-sm text-slate-700 bg-white">
+            <thead class="bg-slate-900 text-white text-xs uppercase">
+              <tr>
+                <th class="px-4 py-3.5">Fuga Detectada</th>
+                <th class="px-4 py-3.5">Qué ve el cliente</th>
+                <th class="px-4 py-3.5">Cómo se corrige</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200">
+              <tr>
+                <td class="px-4 py-3.5 font-semibold text-slate-900">Portada institucional vaga</td>
+                <td class="px-4 py-3.5">"Líderes en soluciones integrales desde 1998" sin explicar qué hacés</td>
+                <td class="px-4 py-3.5">H1 y primer párrafo BLUF con servicio, alcance y botón de contacto</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3.5 font-semibold text-slate-900">Lentitud móvil (&gt; 4s)</td>
+                <td class="px-4 py-3.5">WordPress pesado que traba el teléfono al abrir desde Maps o Ads</td>
+                <td class="px-4 py-3.5">Optimización Core Web Vitals (LCP &lt; 2s) o migración a código limpio</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3.5 font-semibold text-slate-900">Formulario de 9 campos sin WhatsApp</td>
+                <td class="px-4 py-3.5">El comprador cierra la pestaña antes de completar CUIT y empresa</td>
+                <td class="px-4 py-3.5">Botón directo a WhatsApp con mensaje prearmado + medición GA4</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3.5 font-semibold text-slate-900">Canibalización interna</td>
+                <td class="px-4 py-3.5">Dos páginas de la empresa compiten y quedan ambas en página 2</td>
+                <td class="px-4 py-3.5">Consolidar intención, alinear <code>&lt;title&gt;</code> y reforzar enlaces internos</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          3. Cómo auditar si tu sitio pierde clientes por código, SEO o mensaje
+        </h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Antes de volver a gastar dinero en rediseñar la estética de cero o subir el presupuesto de Google Ads, necesitás saber exactamente dónde se corta el embudo: si el usuario no llega desde Google, si llega y rebota por velocidad, o si navega pero no toca ningún botón de contacto.
+        </p>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          En nuestro servicio de <a href="/auditoria-seo/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">Auditoría SEO, Optimización y Mantenimiento Web</a> revisamos gratis tu URL actual, cruzamos Search Console con la experiencia móvil real y ejecutamos los cambios directamente sobre tu sitio para transformar visitas existentes en consultas comerciales reales.
+        </p>
+
+        <!-- CTA COMERCIAL -->
+        <div class="my-10 p-6 sm:p-8 rounded-3xl bg-slate-900 text-white border border-slate-800 shadow-xl not-prose">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-400 mb-2">
+            Diagnóstico Inicial Sin Cargo · Empresas &amp; PyMEs Consolidadas
+          </span>
+          <h3 class="text-xl sm:text-2xl font-extrabold font-display mb-3">
+            ¿La web de tu empresa recibe visitas pero el teléfono no suena?
+          </h3>
+          <p class="text-slate-300 text-sm leading-relaxed mb-6">
+            Pasame el link de tu web por WhatsApp. Hacemos un diagnóstico inicial sin cargo para mostrarte qué fugas técnicas o de contenido están frenando tus presupuestos y cómo resolverlas.
+          </p>
+          <div class="flex flex-col sm:flex-row items-center gap-3.5">
+            <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20La%20web%20de%20mi%20empresa%20tiene%20visitas%20pero%20no%20genera%20consultas%20y%20quiero%20una%20auditor%C3%ADa."
+               target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm px-6 py-3.5 rounded-xl transition-all cursor-pointer shadow-lg">
+              <span>Pedir Diagnóstico por WhatsApp</span>
+            </a>
+            <a href="/auditoria-seo/"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 text-white font-semibold text-sm px-6 py-3.5 rounded-xl border border-white/15 transition-all">
+              <span>Ver Servicio de Auditoría SEO</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- PREGUNTAS FRECUENTES -->
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 pt-4">
+          Preguntas frecuentes
+        </h2>
+        <div class="space-y-4">
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Por qué una página web corporativa recibe visitas en Analytics pero cero presupuestos?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Generalmente ocurre por tres causas combinadas: el tráfico llega por búsquedas informativas sin intención de compra (ToFu), la versión móvil tarda más de 4 segundos en responder o el recorrido hacia WhatsApp/formulario está escondido tras textos institucionales genéricos.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Cómo saber qué palabras clave están trayendo visitas que no compran?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Cruzando Google Search Console (consultas reales y páginas de aterrizaje) con los eventos de conversión en Google Analytics 4 (generate_lead y whatsapp_click). Así distinguís qué URLs solo informan y cuáles tienen intención comercial B2B o local.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Hace falta rehacer toda la web de la empresa para empezar a recibir leads?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">No siempre. En muchos sitios en WordPress o código propio alcanza con corregir los títulos H1/title de las páginas comerciales, acelerar el LCP móvil, simplificar el llamado a la acción hacia WhatsApp y reparar enlaces o formularios rotos.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Qué es la canibalización SEO y cómo frena las consultas de una empresa?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Sucede cuando dos o más páginas de tu propio sitio compiten por la misma búsqueda comercial. Google reparte la relevancia entre ambas y las mantiene en segunda página sin clics. Consolidar o diferenciar esas URLs destraba el tráfico de compra.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Cuánto influye la velocidad móvil en que un gerente cierre la pestaña sin consultar?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Muchísimo: si un comprador B2B abre tu web desde LinkedIn, Google Maps o WhatsApp en 4G y tarda más de 3 segundos en mostrar el servicio y el botón de contacto, la mayoría vuelve atrás antes de leer el primer párrafo.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Cómo puedo pedir una auditoría real de mi web empresarial?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Podés enviarnos el link de tu sitio por WhatsApp desde nuestra página de Auditoría SEO. Hacemos un diagnóstico inicial sin cargo donde te mostramos las fugas exactas y qué conviene corregir primero.</p>
+          </details>
+        </div>
+
+      </div>
+
+      <!-- Modulo Google Preferred Source (Fuente Preferida en Google) -->
+      <div class="mt-12 p-6 sm:p-7 rounded-3xl bg-neutral-50/80 border border-black/[0.06] shadow-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 not-prose">
+        <div class="flex items-start sm:items-center gap-4">
+          <div class="w-10 h-10 rounded-2xl bg-white border border-black/[0.08] shadow-2xs flex items-center justify-center flex-shrink-0">
+            <svg aria-hidden="true" class="w-5 h-5" viewBox="0 0 24 24">
+              <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+              <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+              <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/>
+              <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/>
+            </svg>
+          </div>
+          <div>
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 text-[10px] font-bold uppercase tracking-wider mb-1 border border-emerald-100/80">
+              Google Search &amp; AI Overviews
+            </div>
+            <h4 class="font-bold text-sm sm:text-base text-neutral-900 tracking-tight">¿Te resultó útil esta guía de erikwebsite.com?</h4>
+            <p class="text-xs text-neutral-500 leading-relaxed max-w-xl">
+              Agreganos como <strong>fuente preferida</strong> en Google para que nuestros tutoriales de diseño web y SEO aparezcan prioritarios con la etiqueta «Preferida» en tus búsquedas y respuestas de IA.
+            </p>
+          </div>
+        </div>
+        <div class="flex-shrink-0 w-full sm:w-auto flex justify-start sm:justify-end">
+          <div google-add-preferred-source-btn data-theme="light" data-lang="es"></div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#161617] text-neutral-400 py-10 border-t border-white/[0.08] text-xs overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-5 text-center sm:text-left">
+        <div class="space-y-1">
+          <a href="/" class="font-display font-semibold text-white tracking-tight text-sm hover:text-emerald-400 transition-colors">
+            erikwebsite.com
+          </a>
+          <p class="text-neutral-400 text-xs">
+            Diseño web profesional, desarrollo a medida y SEO en Argentina.
+          </p>
+        </div>
+        <nav aria-label="Navegación del pie de página" class="flex flex-wrap items-center justify-center sm:justify-end gap-x-6 gap-y-2.5 text-xs">
+          <a href="/" class="text-neutral-300 hover:text-white transition-colors">Inicio</a>
+          <a href="/auditoria-seo/" class="text-emerald-400 hover:text-emerald-300 font-medium transition-colors">Auditoría SEO</a>
+          <a href="/san-juan/" class="text-neutral-300 hover:text-white transition-colors">San Juan</a>
+          <a href="/blog/" class="text-neutral-300 hover:text-white transition-colors">Blog</a>
+          <a href="/terminos" class="text-neutral-400 hover:text-white transition-colors">Términos y Condiciones</a>
+        </nav>
+      </div>
+      <div class="mt-8 pt-6 border-t border-white/[0.08] flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left text-[11px] text-neutral-500">
+        <p>© 2026 erikwebsite.com. Todos los derechos reservados.</p>
+        <p>San Juan, Argentina • Diseñado y optimizado para celulares.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
