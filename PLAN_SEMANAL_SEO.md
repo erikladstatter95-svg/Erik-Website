@@ -1203,15 +1203,17 @@ El slug de la URL **debe coincidir de forma natural y exacta con la Palabra Clav
 3. **[x] Optimización de `blog/index.html` (`594 KB` -> `230,5 KB`, `-60,8%`):** Reemplazadas las utilidades duplicadas, atributos `data-title`/`data-desc` y 199 SVGs inline por CSS scoped + `content-visibility: auto`, `fetchpriority="high"` en las 3 primeras tarjetas y búsqueda normalizada sin tildes, conservando las 199 tarjetas estáticas 100% rastreables y `verify_article_hygiene.py --hub` en PASS.
 4. **[x] Refuerzo de `/auditoria-seo/` (`+231%` impr):** Agregada la sección **4 Diagnósticos Reales para Empresas Consolidadas** (`#diagnosticos-empresas`) enlazada al clúster B2B (`por-que-web-empresa-no-genera-consultas-seo`, `seo-b2b-empresas-industriales-argentina`, `canibalizacion-palabras-clave-seo`, `auditoria-velocidad-web-core-web-vitals-lcp-inp-google`) y actualizada la tarjeta de prueba a `erikwebsite.com (+225 URLs) · 97/100`.
 
-### [ ] Día 2 — Lunes 7/12: "Operación Dinero en Caja" (CRO + SXO en Money Pages, `/en/` USD y Top BoFu)
-1. **Exprimir Tráfico Internacional en Dólares (`/en/index.html` — `2` clics, Pos `4.9`):** Pulir copy, metadatos, sección de **Technical SEO Audit & Speed Optimization (USD)** y enlaces a demos en inglés para cerrar clientes en USD.
-2. **Cirugía CRO/SXO en Joyas BoFu que YA imprimen en Página 1–2:**
-   - `/blog/diseno-web-zona-sur/` (`249` impr, `7` keywords en Pos `7.9–12.7`).
-   - `/blog/seo-b2b-empresas-industriales-argentina/` (Pos `7.0` en `agencia seo para b2b`).
-   - `/blog/generador-link-qr-whatsapp-gratis/` (`359` impr, Pos `11.8`, `1` clic) -> insertar banner de conversión limpio debajo del generador hacia Landing/Catálogo WhatsApp.
-   - `/blog/precios-shopify-argentina-conviene/` (`139` impr, Pos `13.1`) y `/san-juan/` (subió a Pos `17.0` -> reforzar interlinking + CTA local para saltar a Página 1).
-   - Revisar banners de venta de Erik Website dentro de `/demos/estudio-fitness/` (`75` impr, Pos `9.3`, `1` clic) y `/demos/agencia-viajes/` (`19` impr en 7d).
-3. **Saneamiento Masivo de Metadatos Legacy:** Acortar los `87` `<title> > 60c`, `72` `<h1> > 78c` y `62` `meta desc > 160c` en todo `/blog/` para dejar el sitio en **0 FAIL globales**.
+### [x] Día 2 — Lunes 7/12: "Operación Dinero en Caja" (CRO + SXO en Money Pages, `/en/` USD y Top BoFu — COMPLETADO EL 06/12)
+1. **[x] Enlaces Salientes del Portfolio (`nofollow` en `index.html` y `en/index.html`):** Agregado `rel="noopener noreferrer nofollow"` en los 3 enlaces a clientes (`3dmon.shop`, `winkstudioar.com`, `uaqtours.com.ar`) para evitar intercambio simétrico link-por-link y concentrar el PageRank en las Money Pages de `erikwebsite.com`.
+2. **[x] Exprimir Tráfico Internacional en Dólares (`/en/index.html` — `2` clics, Pos `4.9`):** `<title>` Gatekeeper (`60c`: `Web Design & Technical SEO ($199 USD, 5 Days) | Erik Website`), `meta description` (`151c`), limpieza de textos alternativos residuales en español, navbar `SEO Audit` apuntando a la nueva sección en inglés **`#seo-audit`** (*Technical SEO Audit & Core Web Vitals Optimization*, **\$150 USD pago único** + implementación a medida desde \$250 USD, con 4 entregables concretos y CTA directo a WhatsApp en inglés).
+3. **[x] Cirugía CRO/SXO en Money Pages, Joyas BoFu y Demos:**
+   - `/san-juan/index.html` (Pos `17.0`): corregida `meta description` de `186c` a `149c` eliminando mención residual Regla #31 (`aparezca 1° en Google` y `Posicionamiento #1`), añadido `fetchpriority="high"` en imagen hero, y reparado el desfase crítico de FAQs (4 preguntas distintas entre HTML y JSON-LD -> **6/6 paridad exacta**).
+   - `/blog/generador-link-qr-whatsapp-gratis/` (`359` impr, Pos `11.8`): insertado banner CRO directo post-herramienta hacia Landing/Catálogo WhatsApp (\$150.000 ARS) + `/#demos`.
+   - `/blog/diseno-web-zona-sur/` (`249` impr, Pos `7.9–12.7`): `<h1>`/`headline` acortado de `113c` a `60c` + barra CRO rápida arriba del pliegue hacia WhatsApp y `/#demos`.
+   - `/blog/seo-b2b-empresas-industriales-argentina/` (Pos `7.0`): barra CRO B2B arriba del pliegue hacia `/auditoria-seo/`, `/blog/por-que-web-empresa-no-genera-consultas-seo/` y WhatsApp.
+   - `/blog/precios-shopify-argentina-conviene/` (`139` impr, Pos `13.1`): barra CRO en pesos arriba del pliegue enlazada a `/demos/vajilla/` y WhatsApp.
+   - `/demos/estudio-fitness/` (`75` impr, Pos `9.3`): `<title>` acortado (`56c`), `meta desc` (`150c`) y botón destacado `¿Querés esta web? $150k ↓` en la barra superior sticky. Verificada también la barra superior de `/demos/agencia-viajes/` y `/demos/agencia-viajes/argentina/`.
+4. **[x] Saneamiento Masivo de Metadatos Legacy (127 artículos curados manualmente):** `title_long: 87 -> 0`, `h1_long: 72 -> 0`, `desc_long: 62 -> 0`, sincronizados en `<title>`, `og:title`, `twitter:title`, `<h1>`, JSON-LD `headline`/`description` y `meta description`. **0 FAIL globales** en toda la auditoría estructural de `/blog/`.
 
 ### [ ] Día 3 — Martes 8/12: "Caja de Herramientas de Independencia + Prospección Directa $0"
 1. **Pack Comercial Listo para Facturar Esta Semana (`PACK_VENTAS_Y_PROSPECCION.md`):**

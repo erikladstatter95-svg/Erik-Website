@@ -72,14 +72,14 @@
   </script>
 
   <title>Cómo Delegar Dominio en NIC Argentina y Renovar .com.ar</title>
-  <meta name="description" content="Guía paso a paso para delegar un dominio .com.ar en NIC Argentina (TAD), cambiar DNS a Cloudflare o Hostinger, cuánto tarda en propagar y cómo renovar antes del vencimiento.">
+  <meta name="description" content="Paso a paso para delegar un dominio .com.ar en NIC Argentina (TAD), cambiar DNS a Cloudflare o Hostinger, tiempos de propagación y cómo renovarlo.">
   <link rel="canonical" href="https://erikwebsite.com/blog/como-delegar-dns-renovar-dominio-nic-argentina/">
 
   <!-- Open Graph -->
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://erikwebsite.com/blog/como-delegar-dns-renovar-dominio-nic-argentina/">
   <meta property="og:title" content="Cómo delegar un dominio en NIC Argentina, cambiar DNS y renovar tu .com.ar">
-  <meta property="og:description" content="Solucioná el estado 'No Delegado' en NIC.ar: cómo cargar los DNS desde Trámites a Distancia (TAD), cuánto tarda en delegar y cómo renovar tu dominio.">
+  <meta property="og:description" content="Paso a paso para delegar un dominio .com.ar en NIC Argentina (TAD), cambiar DNS a Cloudflare o Hostinger, tiempos de propagación y cómo renovarlo.">
   <meta property="og:image" content="https://erikwebsite.com/images/guia_delegar_dns_renovar_nic_ar.png">
   <meta property="og:locale" content="es_AR">
   <meta property="og:site_name" content="Erik Website">
@@ -102,110 +102,110 @@
 
   <!-- Schema.org -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BlogPosting",
-        "@id": "https://erikwebsite.com/blog/como-delegar-dns-renovar-dominio-nic-argentina/#article",
-        "headline": "Cómo delegar un dominio en NIC Argentina, cambiar DNS y renovar tu .com.ar",
-        "description": "Guía técnica paso a paso para delegar un dominio .com.ar en NIC Argentina desde Trámites a Distancia (TAD), configurar servidores DNS de Cloudflare o hosting y renovar dominios próximos a vencer.",
-        "url": "https://erikwebsite.com/blog/como-delegar-dns-renovar-dominio-nic-argentina/",
-        "datePublished": "2026-10-28T10:00:00-03:00",
-        "dateModified": "2026-11-17T09:30:00-03:00",
-        "author": {
-          "@type": "Person",
-          "name": "Erik Ladstatter",
-          "url": "https://erikwebsite.com/"
-        },
-        "publisher": {
-          "@type": "ProfessionalService",
-          "name": "Erik Website",
-          "url": "https://erikwebsite.com/"
-        },
-        "image": "https://erikwebsite.com/images/guia_delegar_dns_renovar_nic_ar.png",
-        "mainEntityOfPage": "https://erikwebsite.com/blog/como-delegar-dns-renovar-dominio-nic-argentina/"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://erikwebsite.com/blog/como-delegar-dns-renovar-dominio-nic-argentina/#article",
+      "headline": "Cómo delegar un dominio en NIC Argentina, cambiar DNS y renovar tu .com.ar",
+      "description": "Paso a paso para delegar un dominio .com.ar en NIC Argentina (TAD), cambiar DNS a Cloudflare o Hostinger, tiempos de propagación y cómo renovarlo.",
+      "url": "https://erikwebsite.com/blog/como-delegar-dns-renovar-dominio-nic-argentina/",
+      "datePublished": "2026-10-28T10:00:00-03:00",
+      "dateModified": "2026-11-17T09:30:00-03:00",
+      "author": {
+        "@type": "Person",
+        "name": "Erik Ladstatter",
+        "url": "https://erikwebsite.com/"
       },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://erikwebsite.com/blog/como-delegar-dns-renovar-dominio-nic-argentina/#breadcrumb",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Inicio",
-            "item": "https://erikwebsite.com/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Blog",
-            "item": "https://erikwebsite.com/blog/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Cómo delegar DNS y renovar dominio en NIC Argentina",
-            "item": "https://erikwebsite.com/blog/como-delegar-dns-renovar-dominio-nic-argentina/"
-          }
-        ]
+      "publisher": {
+        "@type": "ProfessionalService",
+        "name": "Erik Website",
+        "url": "https://erikwebsite.com/"
       },
-      {
-        "@type": "FAQPage",
-        "@id": "https://erikwebsite.com/blog/como-delegar-dns-renovar-dominio-nic-argentina/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "¿Cómo delegar un dominio en NIC.ar paso a paso?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Para delegar un dominio en NIC Argentina: 1) Ingresá a Trámites a Distancia (TAD) con tu CUIT y Clave Fiscal de ARCA; 2) Entrá a 'NIC Argentina - Operaciones sobre dominios'; 3) Hacé clic en el botón 'Delegar' junto a tu dominio .com.ar; 4) Hacé clic en 'Agregar una nueva delegación', pegá el Host 1 y Host 2 que te dio tu servidor o Cloudflare (sin espacios ni barra final) y presioná 'Guardar Cambios' y 'Ejecutar Cambios'."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Cuánto tarda NIC Argentina en delegar un dominio o cambiar los DNS?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "NIC Argentina actualiza su zona maestra (.com.ar) cada 30 a 60 minutos luego de presionar 'Ejecutar Cambios' en TAD. La propagación completa en todos los proveedores de internet de Argentina (Personal Flow, Movistar, Claro, Telecentro) suele demorar entre 1 y 6 horas, con un máximo técnico de 24 horas."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Por qué mi dominio en NIC Argentina dice 'No Delegado' aunque ya lo pagué?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "El estado 'No Delegado' significa que sos el titular legal del nombre .com.ar, pero todavía no le indicaste a NIC Argentina en qué servidor web está alojada tu página. Hasta que no cargues al menos dos servidores DNS (Host primario y secundario) y ejecutes los cambios en TAD, el dominio no mostrará ningún sitio web."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Qué pasa si no renuevo mi dominio en NIC Argentina a tiempo?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "El registro en NIC.ar dura exactamente 1 año. Cuando vence, entra en un período de gracia de 30 días corridos donde el sitio web y los correos corporativos dejan de funcionar a los pocos días, pero todavía podés renovarlo desde tu cuenta. Pasados esos 30 días, entra en proceso de baja (15 días adicionales) y se libera al público, permitiendo que cualquier tercero o bot de revendedores lo registre."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Qué pongo en 'Host' al delegar en NIC Argentina si mi servidor me dio una dirección IP?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "NIC Argentina no permite escribir números de IP directamente (como 192.0.2.1) salvo que crees un Autodelegado. La solución recomendada es crear una cuenta gratuita en Cloudflare, ingresar en NIC.ar los dos servidores DNS de Cloudflare (ej. lara.ns.cloudflare.com) y configurar la dirección IP de tu servidor web en el panel DNS de Cloudflare."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Cuánto sale renovar un dominio .com.ar en NIC Argentina en 2026?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "El arancel oficial de renovación anual en NIC Argentina para dominios .com.ar tiene el mismo valor que el alta inicial (aproximadamente $8.500 ARS por año pagando por VEP o Homebanking directamente al Estado nacional, sin comisiones ni intermediarios en dólares)."
-            }
+      "image": "https://erikwebsite.com/images/guia_delegar_dns_renovar_nic_ar.png",
+      "mainEntityOfPage": "https://erikwebsite.com/blog/como-delegar-dns-renovar-dominio-nic-argentina/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://erikwebsite.com/blog/como-delegar-dns-renovar-dominio-nic-argentina/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://erikwebsite.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://erikwebsite.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cómo delegar DNS y renovar dominio en NIC Argentina",
+          "item": "https://erikwebsite.com/blog/como-delegar-dns-renovar-dominio-nic-argentina/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://erikwebsite.com/blog/como-delegar-dns-renovar-dominio-nic-argentina/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo delegar un dominio en NIC.ar paso a paso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para delegar un dominio en NIC Argentina: 1) Ingresá a Trámites a Distancia (TAD) con tu CUIT y Clave Fiscal de ARCA; 2) Entrá a 'NIC Argentina - Operaciones sobre dominios'; 3) Hacé clic en el botón 'Delegar' junto a tu dominio .com.ar; 4) Hacé clic en 'Agregar una nueva delegación', pegá el Host 1 y Host 2 que te dio tu servidor o Cloudflare (sin espacios ni barra final) y presioná 'Guardar Cambios' y 'Ejecutar Cambios'."
           }
-        ]
-      }
-    ]
-  }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto tarda NIC Argentina en delegar un dominio o cambiar los DNS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "NIC Argentina actualiza su zona maestra (.com.ar) cada 30 a 60 minutos luego de presionar 'Ejecutar Cambios' en TAD. La propagación completa en todos los proveedores de internet de Argentina (Personal Flow, Movistar, Claro, Telecentro) suele demorar entre 1 y 6 horas, con un máximo técnico de 24 horas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué mi dominio en NIC Argentina dice 'No Delegado' aunque ya lo pagué?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El estado 'No Delegado' significa que sos el titular legal del nombre .com.ar, pero todavía no le indicaste a NIC Argentina en qué servidor web está alojada tu página. Hasta que no cargues al menos dos servidores DNS (Host primario y secundario) y ejecutes los cambios en TAD, el dominio no mostrará ningún sitio web."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué pasa si no renuevo mi dominio en NIC Argentina a tiempo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El registro en NIC.ar dura exactamente 1 año. Cuando vence, entra en un período de gracia de 30 días corridos donde el sitio web y los correos corporativos dejan de funcionar a los pocos días, pero todavía podés renovarlo desde tu cuenta. Pasados esos 30 días, entra en proceso de baja (15 días adicionales) y se libera al público, permitiendo que cualquier tercero o bot de revendedores lo registre."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué pongo en 'Host' al delegar en NIC Argentina si mi servidor me dio una dirección IP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "NIC Argentina no permite escribir números de IP directamente (como 192.0.2.1) salvo que crees un Autodelegado. La solución recomendada es crear una cuenta gratuita en Cloudflare, ingresar en NIC.ar los dos servidores DNS de Cloudflare (ej. lara.ns.cloudflare.com) y configurar la dirección IP de tu servidor web en el panel DNS de Cloudflare."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto sale renovar un dominio .com.ar en NIC Argentina en 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El arancel oficial de renovación anual en NIC Argentina para dominios .com.ar tiene el mismo valor que el alta inicial (aproximadamente $8.500 ARS por año pagando por VEP o Homebanking directamente al Estado nacional, sin comisiones ni intermediarios en dólares)."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
   <!-- Meta Pixel Code -->
   <script>
