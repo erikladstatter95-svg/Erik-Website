@@ -1215,11 +1215,12 @@ El slug de la URL **debe coincidir de forma natural y exacta con la Palabra Clav
    - `/demos/estudio-fitness/` (`75` impr, Pos `9.3`): `<title>` acortado (`56c`), `meta desc` (`150c`) y botón destacado `¿Querés esta web? $150k ↓` en la barra superior sticky. Verificada también la barra superior de `/demos/agencia-viajes/` y `/demos/agencia-viajes/argentina/`.
 4. **[x] Saneamiento Masivo de Metadatos Legacy (127 artículos curados manualmente):** `title_long: 87 -> 0`, `h1_long: 72 -> 0`, `desc_long: 62 -> 0`, sincronizados en `<title>`, `og:title`, `twitter:title`, `<h1>`, JSON-LD `headline`/`description` y `meta description`. **0 FAIL globales** en toda la auditoría estructural de `/blog/`.
 
-### [ ] Día 3 — Martes 8/12: "Caja de Herramientas de Independencia + Prospección Directa $0"
-1. **Pack Comercial Listo para Facturar Esta Semana (`PACK_VENTAS_Y_PROSPECCION.md`):**
-   - Guiones humanos (WhatsApp, email en frío, audio 45s, DM Instagram y seguimientos) para las 3 ofertas de caja inmediata: Landing `$150.000 ARS`, Web Multipágina Agencias de Viajes `$1.500.000 ARS + $100k/mes` usando `/demos/agencia-viajes/`, y Auditoría SEO Done-For-You usando `auditor_seo_comercial.py`.
-   - **Playbook Off-Page \$0:** paso a paso para Google Business Profile en San Juan, reseñas de clientes reales y enlaces `dofollow` de crédito en footers de clientes (`InLinks: 0 -> 10+`).
-2. **Kit Técnico Autónomo 100% Gratuito (`MANUAL_AUTONOMIA_SIN_IA.md` + `scratch/panel_erik.py`):**
-   - Menú local offline en Python para correr gratis cada domingo: reporte GSC/Bing/GA4/SerpBear, escáner comercial de prospectos, validador de higiene/enlaces y notificador automático (Google Indexing + IndexNow + Bing).
-   - **Prompt Maestro Portable** (para usar en versiones gratuitas de Gemini / ChatGPT / Claude) con todas las reglas de `erikwebsite.com` y `3dmon.shop`.
-3. **Deploy Final + Notificación Masiva a Google, IndexNow y Bing** (dejando todo compilado, verificado y en `origin/main`).
+### [x] Día 3 — Martes 8/12: "Caja de Herramientas de Independencia + Prospección Directa $0" (COMPLETADO EL 06/12 — 100% `erikwebsite.com`)
+1. **[x] Pack Comercial Listo para Facturar Esta Semana (`PACK_VENTAS_Y_PROSPECCION.md`):**
+   - Rutina diaria anti-sequía de 60 minutos (RGA Jamie Brindle) + mapa de 15 rubros a las 15 demos vivas de `erikwebsite.com`.
+   - Guiones humanos peer-to-peer (WhatsApp, DM Instagram, Cold Email, Audio 45s y Follow-ups Día 3 y Día 7, 0% AI slop, Regla #31 estricta) para las 3 ofertas: Landing `\$150.000 ARS`, Plataforma Multipágina Agencias de Viajes `\$1.500.000 ARS + \$100k/mes` usando `/demos/agencia-viajes/`, y Auditoría SEO Done-For-You (ARS y USD en inglés hacia `/en/`) con datos reales de `auditor_seo_comercial.py`.
+   - Respuestas de Asertividad Serena a las 6 objeciones clásicas (incluyendo *"¿me asegurás salir primero en Google?"*) + **Playbook Off-Page \$0** (GBP San Juan + reseñas + créditos `dofollow` en footers de clientes + 10 perfiles/directorios gratuitos `sameAs` para romper `InLinks = 0`).
+2. **[x] Kit Técnico Autónomo 100% Gratuito (`MANUAL_AUTONOMIA_SIN_IA.md` + `scratch/panel_erik.py` + `scratch/abrir_panel_erik.bat`):**
+   - Panel local en Python de 9 opciones probado en vivo (`--inventory`, `--health`, `--check` PASS): auditoría dominical GSC/Bing/GA4/SerpBear con guardado automático en `scratch/reportes/`, sync SerpBear, escáner comercial 100 pts de prospectos, validador global de higiene/enlaces, notificador unificado (Google Indexing + GSC Sitemap + IndexNow + Bing), compilador `npm run build` + Git y procesador offline PIL 16:9 (`< 450 KB` dual-sync `images/` + `public/images/`).
+   - Manual operativo paso a paso (rutina semanal de 45 min, receta de 7 pasos para publicar artículos nuevos con tarjeta compacta `.blog-card`, troubleshooting rápido) + **Prompt Maestro Portable** exclusivo de `erikwebsite.com` listo para pegar en Gemini / ChatGPT / Claude Free.
+3. **[x] Cierre y Respaldo en `origin/main`:** Todo verificado (`0` FAIL globales, `0` enlaces rotos, `225` URLs en ambos sitemaps, `199` guías) y respaldado en GitHub con 2 días completos de margen antes del 09/12.
