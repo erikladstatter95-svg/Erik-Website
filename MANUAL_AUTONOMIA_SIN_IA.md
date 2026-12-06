@@ -7,7 +7,7 @@
 ## 1. Arquitectura de `erikwebsite.com` en 1 Pantalla
 
 - **Repositorio local:** `c:\Users\erikl\Downloads\WebErik` (rama `main` -> despliegue automático en **Cloudflare Pages** con cada `git push origin main`).
-- **Stack:** HTML estático multipágina + **Vite 6** + **Tailwind CSS v4** (`npm run build` compila a `dist/`).
+- **Stack:** HTML estático multipágina + **Vite 6** + **Tailwind CSS v3** (`npm run build` compila a `dist/`).
 - **Caché y Redirecciones en Cloudflare Pages:**
   - `public/_headers`: caché inmutable de 1 año en `/assets/*` e `/images/*` y caché de borde HTML (`s-maxage=3600`).
   - `public/_redirects`: redirecciones HTTP `301` definitivas de slugs viejos consolidados.
@@ -45,8 +45,9 @@ Tenés dos formas de abrirlo:
 | **`[7]`** | `npm run build` + `git status` | Compila a producción y muestra exactamente qué archivos cambiaron antes de hacer commit. |
 | **`[8]`** | Procesador PIL 16:9 offline | Toma cualquier foto JPG/PNG/WebP, la recorta a `1200x675`, le agrega pastilla superior + sello `erikwebsite.com`, la comprime a `< 450 KB` y la guarda en `images/` y `public/images/`. |
 | **`[9]`** | Resumen de Inventario | Muestra conteos en vivo de guías, sitemaps, imágenes pesadas y estado de credenciales. |
+| **`[10]`** | **Clonador de Demo -> Cliente o Propuesta** | Clona cualquiera de tus 15 demos en segundos: o como **Propuesta Privada (`propuestas/<cliente>/` `noindex`, registrada en `vite.config.js`)** o como **Proyecto Independiente de Cliente** limpio (sin tus píxeles, con WhatsApp del cliente, `dofollow` a `erikwebsite.com` y `GEMINI.md` listo para Cloudflare Pages). |
 
-*(Atajos directos sin menú: `--inventory`, `--health`, `--sunday`, `--serpbear`, `--audit https://dominio.com`, `--check mi-slug`, `--notify https://erikwebsite.com/...`, `--build`.)*
+*(Atajos directos sin menú: `--inventory`, `--health`, `--sunday`, `--serpbear`, `--audit https://dominio.com`, `--check mi-slug`, `--notify https://erikwebsite.com/...`, `--build`, `--clone`.)*
 
 ---
 
@@ -124,7 +125,7 @@ Actuá como especialista senior en SEO Técnico (AEO/GEO), Copywriting de Conver
 - Oferta 1 (Argentina): Landing Page / Web de 1 sección estilo demo = $150.000 ARS pago único (50% inicio / 50% al aprobar). Entrega en 3 a 5 días hábiles, hasta 2 rondas de revisiones. Mantenimiento opcional desde el mes 2 = $20.000 ARS/mes (1° mes gratis, hosting veloz, SSL y hasta 3 cambios/mes). Buyout de código fuente = $200.000 ARS (10 mensualidades). Webs multipágina o funciones a medida se cotizan aparte.
 - Oferta 2 (Agencias de Viajes): Plataforma multipágina a medida (demo en /demos/agencia-viajes/) = $1.500.000 ARS (hasta 30 salidas) + $100.000 ARS/mes (hasta 15 cambios/mes).
 - Oferta 3 (Auditoría SEO Técnica): Servicio Done-For-You sobre código real (/auditoria-seo/) en ARS a medida; en inglés (/en/) Landing $199 USD (+ $20/mes) y Technical SEO Audit $150 USD pago único.
-- Stack técnico: HTML estático multipágina + Vite 6 + Tailwind CSS v4 + Cloudflare Pages (public/_headers y public/_redirects).
+- Stack técnico: HTML estático multipágina + Vite 6 + Tailwind CSS v3 + Cloudflare Pages (public/_headers y public/_redirects).
 
 2. REGLAS EDITORIALES Y DE TONO (OBLIGATORIAS)
 - Idioma: Español rioplatense con voseo natural (vos, tenés, podés, hacé, revisá) para contenido en español; inglés claro y directo para /en/.
@@ -143,3 +144,44 @@ Actuá como especialista senior en SEO Técnico (AEO/GEO), Copywriting de Conver
 
 Confirmá con "Listo para trabajar en erikwebsite.com" y esperá mi primera instrucción o reporte.
 ```
+
+---
+
+## 7. Cómo Crear una Página Web para un Cliente o Propuesta a $0 (Sin Usar Recursos de tu PC)
+
+Ya tenés instalado **`@google/gemini-cli`** en tu computadora. **No corre ninguna IA en tu PC:** todo procesa en la nube de Google con tu cuenta gratuita (hasta ~1.000 pedidos diarios gratis) y consume menos RAM que una pestaña de Chrome.
+
+### A. Cómo usar `Gemini CLI` por primera vez (1 minuto)
+1. Abrí PowerShell en la carpeta del proyecto (por ejemplo `cd c:\Users\erikl\Downloads\WebErik` o la carpeta de un cliente nuevo).
+2. Escribí:
+   ```powershell
+   gemini
+   ```
+3. La primera vez te pide elegir tema y **"Login with Google"**: se abre el navegador, iniciás sesión con tu Gmail y listo.
+4. En `WebErik`, Gemini CLI lee automáticamente `GEMINI.md` con todas tus reglas sin que tengas que pegar nada.
+
+### B. Crear una Propuesta Privada o una Web Definitiva de Cliente en 5 Pasos
+1. Abrí `scratch\abrir_panel_erik.bat` y elegí **Opción `[10]` (Clonador de Demo -> Cliente o Propuesta)**:
+   - **Modo 1 (`propuesta`):** Clona la demo que elijas a `WebErik\propuestas\<cliente>\` con `noindex, nofollow`, sin la barra de otras demos, manteniendo tu bloque de `$150.000 ARS` y registrada automáticamente en `vite.config.js`.
+   - **Modo 2 (`cliente`):** Crea una carpeta independiente `c:\Users\erikl\Downloads\cliente-<slug>\` con Vite + Tailwind + `public/_headers` + la demo limpia (sin tu GA4/Pixel/Clarity ni el banner de Erik Website), con el WhatsApp del cliente, tu crédito `dofollow` en el footer (`Diseño web por Erik Website`) y un `GEMINI.md` ya cargado con los datos del cliente.
+2. Si elegiste **Modo 2 (Proyecto de Cliente)**, abrí PowerShell en esa carpeta nueva e instalá dependencias una sola vez:
+   ```powershell
+   cd c:\Users\erikl\Downloads\cliente-NOMBRE
+   npm install
+   ```
+3. Comprimí las fotos que te mandó el cliente a `< 450 KB` (usando **Opción `[8]`** de `panel_erik.py` o `squoosh.app` gratis) y guardalas en `public/images/` del proyecto del cliente.
+4. Escribí `gemini` dentro de la carpeta del cliente y pegá los datos de los 3 audios del cliente con este prompt:
+   ```text
+   Adaptá el sitio de esta carpeta usando los datos reales del cliente que te pego abajo (respetando el archivo GEMINI.md de esta carpeta):
+   - Negocio: [Nombre]
+   - Rubro y servicios con precios: [pegar resumen de audios]
+   - Ciudad y dirección: [Dirección / Barrios]
+   - Colores o estilo pedido: [Paleta o "mantener estilo de la demo"]
+   - Fotos guardadas en public/images/: [listar nombres de archivos]
+   Actualizá textos, precios, títulos SEO (<=60c), meta description (<=160c), Schema LocalBusiness y FAQPage 1:1, botones de WhatsApp y dejá intacto el crédito dofollow a erikwebsite.com en el footer. Al terminar corré npm run build para verificar 0 errores.
+   ```
+5. **Publicar GRATIS en Cloudflare Pages ($0/mes):**
+   - Creá un repositorio privado gratis en GitHub y subí la carpeta del cliente (`git init ; git add . ; git commit -m "init" ; git push`).
+   - En tu cuenta gratuita de **Cloudflare Pages** -> **Create Application -> Connect to Git** -> Build command: `npm run build` -> Output directory: `dist`.
+   - Conectá el dominio `.com.ar` del cliente delegando los DNS en NIC Argentina (TAD) a Cloudflare -> queda online con SSL y velocidad sub-1s por $0/mes.
+
