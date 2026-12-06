@@ -1159,9 +1159,65 @@ El slug de la URL **debe coincidir de forma natural y exacta con la Palabra Clav
 
 ---
 
-## 7. Próximo Comando Dominical Programado (Domingo 6 de Diciembre de 2026)
-- **Evaluación a 2 Semanas del Interlinking de Money Pages (23/11 -> 06/12):** Medir evolución exacta de `/san-juan/` y `/auditoria-seo/` (hoy ya subió de `19` a `45` impr).
-- **Planificación del Clúster SEO para Empresas Consolidadas (Semana 5):** Programar los 4 artículos satélite restantes que empujan hacia `/auditoria-seo/`: (1) recuperación ante caídas de tráfico orgánico, (2) arquitectura SEO multisede/multilínea sin canibalización, (3) KPIs, ROI y señales de alerta de agencia SEO, y (4) deuda técnica SEO en webs corporativas (indexación, JS y velocidad) + sección de diagnósticos en `/auditoria-seo/`.
-- **Evaluación Post-Bloque 0 Semana 4:** Confirmar ruptura de la canibalización de dominios `.ar`/`.com`, mejora del TTFB tras `public/_headers`, impacto del `<title>` Gatekeeper de la Home (`index.html`) y primeros datos de tracción en `/demos/agencia-viajes/`.
-- **Optimización estructural de `blog/index.html` (`588 KB`):** Planificar paginación o carga progresiva en Semana 5 si sigue creciendo por encima de `600 KB`.
-- **Frente Off-Page:** Chequear alta de Google Business Profile de Erik Website en San Juan y menciones externas/enlaces en clientes (`InLinks` en Bing).
+## 7. Evolución Dominical — Semana 5 (Domingo 6 de Diciembre de 2026 · Evaluación 14 Días + Sprint Final de 3 Días)
+
+### A. Tabla Comparativa Real (Semana 4 vs. Semana 5)
+
+| Indicador Clave (KPI) | Semana 4 (29/11/2026) | Semana 5 (06/12/2026) | Variación Semanal |
+| :--- | :--- | :--- | :--- |
+| **URLs Canónicas en `sitemap.xml` / `public/sitemap.xml`** | `218` URLs | **`225` URLs** | **+7 URLs (+3,2%)** |
+| **Guías Activas en `/blog/index.html`** | `192` guías | **`199` guías** (`42` SEO / `51` Maps / `29` Precios) | **+7 guías (+3,6%)** |
+| **Clics Orgánicos en GSC (28d)** | `16` clics | **`23` clics** | **+7 clics (+43,8% semanal · +228,6% vs. S3)** |
+| **Impresiones Totales GSC (28d por página)** | `9.779` impr (`164` págs) | **`11.246` impr (`167` págs)** | **+1.467 impr (+15,0%)** |
+| **Consultas en "Striking Distance" (Pos 4–20 GSC)** | `64` consultas | **`79` consultas** | **+15 consultas (+23,4%)** |
+| **Evaluación 14d Money Page `/auditoria-seo/` (23/11 -> 06/12)** | `45` impr (`19` en S3) | **`63` impr** (`+231,6%` en 14d) | **Tracción sostenida confirmada** |
+| **Evaluación 14d Money Page `/san-juan/` (23/11 -> 06/12)** | `2` impr, Pos `60.5` | **`3` impr, Pos `17.0`** | **Subió 43 puestos a Página 2** |
+| **Tracción Nueva Demo `/demos/agencia-viajes/` (7 días)** | *Recién publicada* | **`19` impr** (`/argentina/` `18`, `/el-calafate-glaciares/` `1`) | **Indexada e imprimiendo en 7 días** |
+| **Tracción Internacional `/en/` (Cobro en USD)** | — | **`2` clics · `30` impr · Pos `4.9`** | **Oportunidad real de facturación en USD** |
+| **Páginas en el Índice de Bing (`InIndex` -> ChatGPT Search)** | `28` páginas | **`71` páginas** | **+43 páginas (+153,6% en 7 días)** |
+| **Errores de Rastreo en Bing (`CrawlErrors`)** | `1` error (`4` en S3) | **`0` errores** (`60` rastreadas 7d) | **100% Salud Técnica en Bing** |
+| **Impresiones en Bing Webmaster Tools** | `9` impr | **`13` impr** (Pos `3` en NIC DNS) | **+44,4%** |
+| **GA4 Tráfico Humano (7d)** | `12` Organic Search | **`9` Organic Search (`60%` eng.) + `4` Organic Social (`75%` eng.)** | **Nota: pico de `1.178` bots en `Direct` (`0,3%` eng.); `1` `generate_lead` + `1` `whatsapp_click`** |
+
+### B. Diagnóstico Forense de Deuda Técnica Restante (`audit_global_hygiene_sprint.py` — 06/12/2026)
+- **Redirects HTTP `301` verificados en vivo:** `/blog/diseno-web-rosario-santa-fe/` responde `301 Moved Permanently` real en Cloudflare Pages (las `45` impr en GSC son arrastre de la ventana de 28d).
+- **Deuda técnica cuantificada en las 199 guías para liquidar antes del 09/12:**
+  - `15` artículos aún en tema oscuro (`bg-slate-950`, incluyendo joyas BoFu en Página 1 como `seo-on-page-checklist-optimizacion`, `presupuesto-diseno-web-argentina` y `seo-b2b-empresas-industriales-argentina`) + `11` con `author: "Erik"` en lugar de `"Erik Ladstatter"`.
+  - `49` artículos con desfase FAQ (`<details>` vs. JSON-LD `FAQPage`).
+  - `87` `<title>` `> 60c`, `72` `<h1>` `> 78c`, `62` `meta description` `> 160c`, `6` con emojis, `10` con tuteo/AI slop y `2` menciones residuales de `"aparecer primero en Google"` (`diseno-web-lomas-de-zamora`, `posicionamiento-seo-wordpress-wix-yoast-seo-sirve`).
+  - `17` imágenes PNG `> 450 KB` (3 de ellas entre `791` y `920 KB`) y `blog/index.html` pesando `594 KB` (`608 KB` compilado).
+  - **Frente Off-Page:** `InLinks = 0` en Bing (cuello de botella #1 para empujar las `79` consultas en Striking Distance al Top 3).
+
+---
+
+## 8. Plan Sprint Final de 3 Días (Domingo 6, Lunes 7 y Martes 8 de Diciembre de 2026 — Máximo ROI Antes del 09/12)
+
+> **Directriz Estratégica del Sprint:** Vence el plan de Antigravity el 09/12. Prioridad absoluta: **(1) dejar `erikwebsite.com` sin deuda técnica y optimizado en piloto automático por 6+ meses**, **(2) exprimir las páginas que YA imprimen y reciben clics para generar caja rápida (ARS + USD)**, y **(3) entregar herramientas 100% gratuitas + guiones comerciales para prospectar y operar en forma autónoma sin suscripciones**.
+
+### [x] Día 1 — Domingo 6/12: "Piloto Automático Blindado" (Saneamiento Masivo Estructural — COMPLETADO)
+1. **[x] Unificación 100% a Tema Claro Editorial:** Migrados los últimos `15` artículos en modo oscuro (`bg-slate-950`) al tema claro editorial (`dark_theme: 15 -> 0`) y corregidos los `11` `author.name: "Erik"` -> `"Erik Ladstatter"` (`author_short: 11 -> 0`).
+2. **[x] Reparación Masiva de Higiene en `/blog/`:**
+   - Reparados los `49` desfases de paridad FAQ (`faq_mismatch: 49 -> 0`, 100% paridad `<details>` == JSON-LD `FAQPage`).
+   - Limpiados los `6` archivos con emojis (`emojis: 6 -> 0`), los `10` con tuteo/AI slop (`slop_tuteo: 10 -> 0`) y las `2` menciones residuales de Regla #31 (`diseno-web-lomas-de-zamora`, `posicionamiento-seo-wordpress-wix-yoast-seo-sirve`).
+   - Comprimidas las `17` imágenes PNG `> 450 KB` a `< 442 KB` en dual-sync (`images/` y `public/images/`, ahorro de **2,90 MB**, `images > 450KB: 17 -> 0`).
+3. **[x] Optimización de `blog/index.html` (`594 KB` -> `230,5 KB`, `-60,8%`):** Reemplazadas las utilidades duplicadas, atributos `data-title`/`data-desc` y 199 SVGs inline por CSS scoped + `content-visibility: auto`, `fetchpriority="high"` en las 3 primeras tarjetas y búsqueda normalizada sin tildes, conservando las 199 tarjetas estáticas 100% rastreables y `verify_article_hygiene.py --hub` en PASS.
+4. **[x] Refuerzo de `/auditoria-seo/` (`+231%` impr):** Agregada la sección **4 Diagnósticos Reales para Empresas Consolidadas** (`#diagnosticos-empresas`) enlazada al clúster B2B (`por-que-web-empresa-no-genera-consultas-seo`, `seo-b2b-empresas-industriales-argentina`, `canibalizacion-palabras-clave-seo`, `auditoria-velocidad-web-core-web-vitals-lcp-inp-google`) y actualizada la tarjeta de prueba a `erikwebsite.com (+225 URLs) · 97/100`.
+
+### [ ] Día 2 — Lunes 7/12: "Operación Dinero en Caja" (CRO + SXO en Money Pages, `/en/` USD y Top BoFu)
+1. **Exprimir Tráfico Internacional en Dólares (`/en/index.html` — `2` clics, Pos `4.9`):** Pulir copy, metadatos, sección de **Technical SEO Audit & Speed Optimization (USD)** y enlaces a demos en inglés para cerrar clientes en USD.
+2. **Cirugía CRO/SXO en Joyas BoFu que YA imprimen en Página 1–2:**
+   - `/blog/diseno-web-zona-sur/` (`249` impr, `7` keywords en Pos `7.9–12.7`).
+   - `/blog/seo-b2b-empresas-industriales-argentina/` (Pos `7.0` en `agencia seo para b2b`).
+   - `/blog/generador-link-qr-whatsapp-gratis/` (`359` impr, Pos `11.8`, `1` clic) -> insertar banner de conversión limpio debajo del generador hacia Landing/Catálogo WhatsApp.
+   - `/blog/precios-shopify-argentina-conviene/` (`139` impr, Pos `13.1`) y `/san-juan/` (subió a Pos `17.0` -> reforzar interlinking + CTA local para saltar a Página 1).
+   - Revisar banners de venta de Erik Website dentro de `/demos/estudio-fitness/` (`75` impr, Pos `9.3`, `1` clic) y `/demos/agencia-viajes/` (`19` impr en 7d).
+3. **Saneamiento Masivo de Metadatos Legacy:** Acortar los `87` `<title> > 60c`, `72` `<h1> > 78c` y `62` `meta desc > 160c` en todo `/blog/` para dejar el sitio en **0 FAIL globales**.
+
+### [ ] Día 3 — Martes 8/12: "Caja de Herramientas de Independencia + Prospección Directa $0"
+1. **Pack Comercial Listo para Facturar Esta Semana (`PACK_VENTAS_Y_PROSPECCION.md`):**
+   - Guiones humanos (WhatsApp, email en frío, audio 45s, DM Instagram y seguimientos) para las 3 ofertas de caja inmediata: Landing `$150.000 ARS`, Web Multipágina Agencias de Viajes `$1.500.000 ARS + $100k/mes` usando `/demos/agencia-viajes/`, y Auditoría SEO Done-For-You usando `auditor_seo_comercial.py`.
+   - **Playbook Off-Page \$0:** paso a paso para Google Business Profile en San Juan, reseñas de clientes reales y enlaces `dofollow` de crédito en footers de clientes (`InLinks: 0 -> 10+`).
+2. **Kit Técnico Autónomo 100% Gratuito (`MANUAL_AUTONOMIA_SIN_IA.md` + `scratch/panel_erik.py`):**
+   - Menú local offline en Python para correr gratis cada domingo: reporte GSC/Bing/GA4/SerpBear, escáner comercial de prospectos, validador de higiene/enlaces y notificador automático (Google Indexing + IndexNow + Bing).
+   - **Prompt Maestro Portable** (para usar en versiones gratuitas de Gemini / ChatGPT / Claude) con todas las reglas de `erikwebsite.com` y `3dmon.shop`.
+3. **Deploy Final + Notificación Masiva a Google, IndexNow y Bing** (dejando todo compilado, verificado y en `origin/main`).
