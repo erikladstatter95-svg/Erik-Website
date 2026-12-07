@@ -1,11 +1,11 @@
 /**
- * Cotizador Express en 15 segundos para Home (/) y /san-juan/
+ * Cotizador Express en 15 segundos para Home (/), /san-juan/ y /en/ (ES ARS + EN USD)
  * Genera resumen transparente de inversión, plazo y mensaje prearmado de WhatsApp.
  */
 
 const WA_PHONE = '5492645185359';
 
-const PROJECT_OPTIONS = {
+const PROJECT_OPTIONS_ES = {
   landing: {
     label: 'Landing / Web 1 sección',
     price: '$150.000 ARS',
@@ -52,9 +52,62 @@ const PROJECT_OPTIONS = {
   }
 };
 
+const PROJECT_OPTIONS_EN = {
+  landing: {
+    label: 'High-Converting Landing / One-Page Site',
+    price: '$199 USD',
+    priceNote: 'One-time fee (50% upfront / 50% on approval) · Optional $20 USD/mo maintenance (1st month free)',
+    timeline: '3 to 5 business days',
+    bullets: [
+      'Sub-second mobile performance built in clean custom HTML/Tailwind/JS',
+      'Sales copywriting included from 3 quick WhatsApp voice notes',
+      'Google Business Profile setup, SSL security, and WhatsApp lead flow'
+    ]
+  },
+  catalogo: {
+    label: 'Interactive Catalog with WhatsApp Checkout',
+    price: 'From $199 USD',
+    priceNote: '0% transaction fees forever · Scaled cleanly to your product catalog size',
+    timeline: '3 to 7 business days',
+    bullets: [
+      'Clients build their order and send the itemized cart directly to your WhatsApp',
+      'Accept Wise, PayPal, Stripe links, bank transfer, or cash with zero platform fees',
+      'Instant mobile speed without bloated Shopify or WooCommerce plugins'
+    ]
+  },
+  multipagina: {
+    label: 'Multi-Page Business / Agency Platform',
+    price: 'Custom Quote (USD)',
+    priceNote: 'For multi-service architectures, regional pages, or bespoke interactive calculators',
+    timeline: '7 to 15 business days',
+    bullets: [
+      'Dedicated SEO-ready service architecture engineered to compete on Google',
+      'Structured JSON-LD Schema, Google Analytics 4, and Meta Pixel installed cleanly',
+      'Direct communication with the engineer building your site, zero middlemen'
+    ]
+  },
+  seo: {
+    label: 'Technical SEO Audit & Core Web Vitals Fix',
+    price: '$150 USD',
+    priceNote: 'One-time full technical audit · Done-For-You code implementation starting at $250 USD',
+    timeline: '2 to 5 business days',
+    bullets: [
+      'Deep crawl of speed (LCP/INP/CLS), indexation, Schema.org, and mobile conversion leaks',
+      'Plain-English action plan or hands-on code fixes across WordPress, Shopify, or custom sites',
+      'Includes free initial 100-point scan of your live URL via WhatsApp'
+    ]
+  }
+};
+
 export function initQuoteWidget() {
   const root = document.getElementById('ew-quote-widget');
   if (!root) return;
+
+  const isEn =
+    (document.documentElement.lang || '').toLowerCase().startsWith('en') ||
+    (window.location.pathname || '').toLowerCase().startsWith('/en');
+
+  const options = isEn ? PROJECT_OPTIONS_EN : PROJECT_OPTIONS_ES;
 
   const typeBtns = root.querySelectorAll('[data-q-type]');
   const domainBtns = root.querySelectorAll('[data-q-domain]');
@@ -86,7 +139,7 @@ export function initQuoteWidget() {
   }
 
   function render() {
-    const cfg = PROJECT_OPTIONS[state.type] || PROJECT_OPTIONS.landing;
+    const cfg = options[state.type] || options.landing;
     setButtonActive(typeBtns, state.type, 'data-q-type');
     setButtonActive(domainBtns, state.domain, 'data-q-domain');
 
@@ -103,13 +156,21 @@ export function initQuoteWidget() {
         .join('');
     }
 
-    const domainText =
-      state.domain === 'si' ? 'Ya tengo dominio propio.' : 'Todavía no tengo dominio (necesito ayuda para registrarlo).';
     const nicheClean = (state.niche || '').trim();
-    const nicheText = nicheClean ? ` Rubro / ciudad: ${nicheClean}.` : '';
-    const pageTag = window.location.pathname.includes('san-juan') ? ' desde la página de San Juan' : '';
+    let msg = '';
 
-    const msg = `Hola Erik! Usé el cotizador express${pageTag}. Me interesa: ${cfg.label} (${cfg.price}). ${domainText}${nicheText} ¿Podemos ver cómo avanzar?`;
+    if (isEn) {
+      const domainText =
+        state.domain === 'si' ? 'I already have my own domain.' : 'I do not have a domain yet and need help setting it up.';
+      const nicheText = nicheClean ? ` Industry / location: ${nicheClean}.` : '';
+      msg = `Hi Erik! I used your express quote builder on erikwebsite.com/en/. I'm interested in: ${cfg.label} (${cfg.price}). ${domainText}${nicheText} Can we discuss next steps?`;
+    } else {
+      const domainText =
+        state.domain === 'si' ? 'Ya tengo dominio propio.' : 'Todavía no tengo dominio (necesito ayuda para registrarlo).';
+      const nicheText = nicheClean ? ` Rubro / ciudad: ${nicheClean}.` : '';
+      const pageTag = window.location.pathname.includes('san-juan') ? ' desde la página de San Juan' : '';
+      msg = `Hola Erik! Usé el cotizador express${pageTag}. Me interesa: ${cfg.label} (${cfg.price}). ${domainText}${nicheText} ¿Podemos ver cómo avanzar?`;
+    }
 
     if (waBtn) {
       waBtn.setAttribute('href', `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(msg)}`);

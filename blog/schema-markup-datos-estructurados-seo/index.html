@@ -91,96 +91,112 @@
   </script>
 
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "BlogPosting",
-      "@id": "https://erikwebsite.com/blog/schema-markup-datos-estructurados-seo/#article",
-      "headline": "Schema Markup y Datos Estructurados en SEO (Guía 2026)",
-      "description": "Guía de Schema Markup y JSON-LD en Argentina: cómo implementar LocalBusiness, FAQPage y Product para mejorar tu visibilidad y fragmentos en Google.",
-      "image": "https://erikwebsite.com/images/guia_schema_markup_datos_estructurados_seo.png",
-      "datePublished": "2026-11-11T20:30:00-03:00",
-      "dateModified": "2026-11-11T20:30:00-03:00",
-      "author": {
-        "@type": "Person",
-        "name": "Erik Ladstatter",
-        "url": "https://erikwebsite.com/"
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://erikwebsite.com/blog/schema-markup-datos-estructurados-seo/#article",
+        "headline": "Schema Markup y Datos Estructurados en SEO (Guía 2026)",
+        "description": "Guía de Schema Markup y JSON-LD en Argentina: cómo implementar LocalBusiness, FAQPage y Product para mejorar tu visibilidad y fragmentos en Google.",
+        "image": "https://erikwebsite.com/images/guia_schema_markup_datos_estructurados_seo.png",
+        "datePublished": "2026-11-11T20:30:00-03:00",
+        "dateModified": "2026-12-07T15:55:00-03:00",
+        "author": {
+          "@type": "Person",
+          "name": "Erik Ladstatter",
+          "url": "https://erikwebsite.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Erik Website",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://erikwebsite.com/images/logo_erikwebsite_ig.png"
+          }
+        },
+        "mainEntityOfPage": "https://erikwebsite.com/blog/schema-markup-datos-estructurados-seo/"
       },
-      "publisher": {
-        "@type": "Organization",
-        "name": "Erik Website",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://erikwebsite.com/images/logo_erikwebsite_ig.png"
-        }
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://erikwebsite.com/blog/schema-markup-datos-estructurados-seo/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://erikwebsite.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://erikwebsite.com/blog/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Schema Markup y Datos Estructurados: Guía Práctica 2026",
+            "item": "https://erikwebsite.com/blog/schema-markup-datos-estructurados-seo/"
+          }
+        ]
       },
-      "mainEntityOfPage": "https://erikwebsite.com/blog/schema-markup-datos-estructurados-seo/"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://erikwebsite.com/blog/schema-markup-datos-estructurados-seo/#breadcrumb",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Inicio",
-          "item": "https://erikwebsite.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Blog",
-          "item": "https://erikwebsite.com/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Schema Markup y Datos Estructurados: Guía Práctica 2026",
-          "item": "https://erikwebsite.com/blog/schema-markup-datos-estructurados-seo/"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://erikwebsite.com/blog/schema-markup-datos-estructurados-seo/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "¿Qué es Schema Markup y por qué ayuda al SEO de una web?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Schema Markup es un vocabulario estandarizado de etiquetas en formato JSON-LD que se coloca en el código HTML de una página para explicarle a Google con precisión matemática qué representa cada dato: si es un negocio local, un producto con precio, una reseña o preguntas frecuentes. Facilita la aparición en fragmentos enriquecidos (rich snippets) que duplican la tasa de clics en la búsqueda."
+      {
+        "@type": "FAQPage",
+        "@id": "https://erikwebsite.com/blog/schema-markup-datos-estructurados-seo/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué es Schema Markup y por qué ayuda al SEO de una web?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Schema Markup es un vocabulario estandarizado de etiquetas en formato JSON-LD que se coloca en el código HTML de una página para explicarle a Google con precisión matemática qué representa cada dato: si es un negocio local, un producto con precio, una reseña o preguntas frecuentes. Facilita la aparición en fragmentos enriquecidos (rich snippets) que duplican la tasa de clics en la búsqueda."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuál es el mejor formato para implementar datos estructurados: JSON-LD o Microdatos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Google recomienda oficialmente JSON-LD. A diferencia de los microdatos o RDFa, JSON-LD se inserta dentro de una sola etiqueta script en el encabezado o al final de la página, sin ensuciar las etiquetas visuales del HTML y sin afectar la velocidad de carga."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Tener Schema Markup garantiza salir con estrellas o preguntas en Google?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No de forma automática. Schema le da a Google la información técnica lista para mostrar, pero el buscador evalúa además la autoridad del dominio, la relevancia del contenido y que los datos declarados en el código coincidan exactamente con lo que el usuario ve en pantalla."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo influye Schema en los motores de búsqueda de IA como ChatGPT y Gemini?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Los modelos de lenguaje y motores de respuesta generativa (AEO/GEO) rastrean y procesan los bloques JSON-LD con prioridad porque extraen entidades estructuradas sin ambigüedad, lo que multiplica las probabilidades de que tu negocio sea citado como fuente recomendada."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo puedo validar si mi código Schema JSON-LD tiene errores antes de publicar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Podés probar tu URL o fragmento de código en la Prueba de Resultados Enriquecidos de Google (Rich Results Test) y en el validador oficial de Schema.org. Ambos te marcan en segundos cualquier propiedad faltante o comilla mal cerrada."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué tipos de Schema son los más importantes para un negocio local o servicio en Argentina?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Los tres bloques más efectivos son LocalBusiness o ProfessionalService (con teléfono, ciudad y servicios), BreadcrumbList para mostrar la ruta limpia en resultados y FAQPage sincronizado exactamente con las preguntas visibles de la página."
+            }
           }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cuál es el mejor formato para implementar datos estructurados: JSON-LD o Microdatos?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Google recomienda oficialmente JSON-LD. A diferencia de los microdatos o RDFa, JSON-LD se inserta dentro de una sola etiqueta script en el encabezado o al final de la página, sin ensuciar las etiquetas visuales del HTML y sin afectar la velocidad de carga."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Tener Schema Markup garantiza salir con estrellas o preguntas en Google?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No de forma automática. Schema le da a Google la información técnica lista para mostrar, pero el buscador evalúa además la autoridad del dominio, la relevancia del contenido y que los datos declarados en el código coincidan exactamente con lo que el usuario ve en pantalla."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cómo influye Schema en los motores de búsqueda de IA como ChatGPT y Gemini?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Los modelos de lenguaje y motores de respuesta generativa (AEO/GEO) rastrean y procesan los bloques JSON-LD con prioridad porque extraen entidades estructuradas sin ambigüedad, lo que multiplica las probabilidades de que tu negocio sea citado como fuente recomendada."
-          }
-        }
-      ]
-    }
-  ]
-}
+        ]
+      }
+    ]
+  }
   </script>
   <!-- Google Preferred Sources (Subscribe with Google) -->
   <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
@@ -189,22 +205,28 @@
   <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1143177121539028&ev=PageView&noscript=1" alt=""></noscript>
 
   <!-- NAVBAR -->
-  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-black/[0.06]">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="/" class="font-display font-extrabold text-lg tracking-tight text-slate-900">
-        Erik <span class="text-emerald-600">Website</span>
+  <header id="main-nav" class="sticky top-0 z-50 transition-all duration-300 bg-white/90 backdrop-blur-md border-b border-black/[0.06]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="/" class="font-display font-bold text-lg sm:text-xl text-neutral-900 tracking-tight flex items-center">
+        <span>Erik <span class="text-emerald-600">Website</span></span>
       </a>
-      <nav aria-label="Navegación principal" class="flex items-center gap-4 sm:gap-6 text-xs sm:text-sm font-medium text-slate-600">
-        <a href="/" class="hover:text-slate-900 transition-colors">Inicio</a>
-        <a href="/auditoria-seo/" class="text-emerald-700 font-semibold hover:text-emerald-800 transition-colors hidden sm:inline">Auditoría SEO</a>
-        <a href="/san-juan/" class="hover:text-slate-900 transition-colors hidden sm:inline">San Juan</a>
-        <a href="/blog/" class="text-slate-900 font-semibold">Blog</a>
-        <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20Vi%20tu%20gu%C3%ADa%20sobre%20Schema%20Markup%20y%20datos%20estructurados%20y%20quiero%20hacerte%20una%20consulta."
-           target="_blank" rel="noopener noreferrer"
-           class="px-3.5 py-2 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-xs transition-all shadow-xs">
-          Consultar por WhatsApp
-        </a>
+
+      <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-6 text-[13px] font-medium text-neutral-600 tracking-tight">
+        <a href="/" class="hover:text-neutral-900 transition-colors">Inicio</a>
+        <a href="/auditoria-seo/" class="hover:text-emerald-700 transition-colors font-semibold text-emerald-600">Auditoría SEO</a>
+        <a href="/san-juan/" class="hover:text-emerald-700 transition-colors font-semibold text-neutral-600">San Juan</a>
+        <a href="/blog/" class="text-emerald-700 font-semibold border-b-2 border-emerald-600 pb-0.5">Blog</a>
       </nav>
+
+      <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20Vi%20tu%20gu%C3%ADa%20sobre%20Schema%20Markup%20y%20datos%20estructurados%20y%20quiero%20hacerte%20una%20consulta."
+         target="_blank"
+         rel="noopener noreferrer"
+         class="inline-flex items-center gap-2 bg-gradient-to-b from-emerald-500 to-emerald-600 shadow-[0_4px_12px_rgba(16,185,129,0.28)] hover:brightness-105 active:scale-[0.98] text-white font-semibold text-xs sm:text-sm px-4 py-2 rounded-full transition-all duration-150 cursor-pointer whitespace-nowrap">
+        <svg aria-hidden="true" class="w-4 h-4 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
+        </svg>
+        <span>Consultar por WhatsApp</span>
+      </a>
     </div>
   </header>
 
@@ -396,6 +418,20 @@
             <p class="text-slate-600 text-sm mt-3 leading-relaxed">
               Los modelos de lenguaje y motores de respuesta generativa (AEO/GEO) rastrean y procesan los bloques JSON-LD con prioridad porque extraen entidades estructuradas sin ambigüedad, lo que multiplica las probabilidades de que tu negocio sea citado como fuente recomendada.
             </p>
+          </details>
+          <details name="faq-accordion" class="group border border-slate-200 rounded-2xl bg-white p-5 transition-all">
+            <summary class="font-semibold text-slate-900 cursor-pointer list-none flex justify-between items-center text-sm sm:text-base">
+              <span>¿Cómo puedo validar si mi código Schema JSON-LD tiene errores antes de publicar?</span>
+              <span class="text-emerald-600 text-lg group-open:rotate-180 transition-transform">↓</span>
+            </summary>
+            <p class="text-slate-600 text-sm mt-3 leading-relaxed">Podés probar tu URL o fragmento de código en la Prueba de Resultados Enriquecidos de Google (Rich Results Test) y en el validador oficial de Schema.org. Ambos te marcan en segundos cualquier propiedad faltante o comilla mal cerrada.</p>
+          </details>
+          <details name="faq-accordion" class="group border border-slate-200 rounded-2xl bg-white p-5 transition-all">
+            <summary class="font-semibold text-slate-900 cursor-pointer list-none flex justify-between items-center text-sm sm:text-base">
+              <span>¿Qué tipos de Schema son los más importantes para un negocio local o servicio en Argentina?</span>
+              <span class="text-emerald-600 text-lg group-open:rotate-180 transition-transform">↓</span>
+            </summary>
+            <p class="text-slate-600 text-sm mt-3 leading-relaxed">Los tres bloques más efectivos son LocalBusiness o ProfessionalService (con teléfono, ciudad y servicios), BreadcrumbList para mostrar la ruta limpia en resultados y FAQPage sincronizado exactamente con las preguntas visibles de la página.</p>
           </details>
         </div>
 

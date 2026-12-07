@@ -90,109 +90,125 @@
 
   <!-- Schema.org JSON-LD -->
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "BlogPosting",
-      "@id": "https://erikwebsite.com/blog/configurar-correo-corporativo-outlook-firma-profesional/#article",
-      "isPartOf": {
-        "@type": "WebSite",
-        "@id": "https://erikwebsite.com/#website",
-        "name": "Erik Website",
-        "url": "https://erikwebsite.com/"
-      },
-      "headline": "Cómo Configurar Correo Corporativo en Outlook y Crear Firma",
-      "description": "Guía paso a paso para configurar e ingresar tu correo corporativo con dominio propio en Microsoft Outlook (PC, Android y iPhone) y armar una firma profesional.",
-      "inLanguage": "es-AR",
-      "mainEntityOfPage": "https://erikwebsite.com/blog/configurar-correo-corporativo-outlook-firma-profesional/",
-      "datePublished": "2026-11-02T18:30:00-03:00",
-      "dateModified": "2026-11-10T15:40:00-03:00",
-      "author": {
-        "@type": "Person",
-        "name": "Erik Ladstatter",
-        "url": "https://erikwebsite.com/"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "Erik Website",
-        "url": "https://erikwebsite.com/",
-        "logo": {
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://erikwebsite.com/blog/configurar-correo-corporativo-outlook-firma-profesional/#article",
+        "isPartOf": {
+          "@type": "WebSite",
+          "@id": "https://erikwebsite.com/#website",
+          "name": "Erik Website",
+          "url": "https://erikwebsite.com/"
+        },
+        "headline": "Cómo Configurar Correo Corporativo en Outlook y Crear Firma",
+        "description": "Guía paso a paso para configurar e ingresar tu correo corporativo con dominio propio en Microsoft Outlook (PC, Android y iPhone) y armar una firma profesional.",
+        "inLanguage": "es-AR",
+        "mainEntityOfPage": "https://erikwebsite.com/blog/configurar-correo-corporativo-outlook-firma-profesional/",
+        "datePublished": "2026-11-02T18:30:00-03:00",
+        "dateModified": "2026-12-07T15:55:00-03:00",
+        "author": {
+          "@type": "Person",
+          "name": "Erik Ladstatter",
+          "url": "https://erikwebsite.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Erik Website",
+          "url": "https://erikwebsite.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://erikwebsite.com/images/logo_erikwebsite_ig.png"
+          }
+        },
+        "image": {
           "@type": "ImageObject",
-          "url": "https://erikwebsite.com/images/logo_erikwebsite_ig.png"
+          "url": "https://erikwebsite.com/images/guia_configurar_correo_corporativo_outlook.png",
+          "width": 1200,
+          "height": 675
         }
       },
-      "image": {
-        "@type": "ImageObject",
-        "url": "https://erikwebsite.com/images/guia_configurar_correo_corporativo_outlook.png",
-        "width": 1200,
-        "height": 675
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://erikwebsite.com/blog/configurar-correo-corporativo-outlook-firma-profesional/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://erikwebsite.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://erikwebsite.com/blog/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Correo Corporativo en Outlook y Firma",
+            "item": "https://erikwebsite.com/blog/configurar-correo-corporativo-outlook-firma-profesional/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://erikwebsite.com/blog/configurar-correo-corporativo-outlook-firma-profesional/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué diferencia hay entre usar IMAP y POP3 al configurar mi correo empresarial en Outlook?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Siempre te recomendamos elegir IMAP. Con IMAP tus correos se sincronizan en tiempo real entre tu computadora, tu teléfono Android o iPhone y el webmail; si leés o respondés un mensaje desde el celular, ya figura como respondido en la oficina."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo crear una firma de correo corporativo profesional que no se rompa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "En lugar de pegar una sola imagen grande (que muchos filtros de spam bloquean), una buena firma de correo corporativo combina texto limpio (Nombre, Cargo, Empresa, Teléfono) con tu logo liviano y un enlace directo a tu página web y a tu WhatsApp."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Se puede crear un correo corporativo en Outlook gratis sin pagar licencias por empleado?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Una vez que delegamos tu dominio en Cloudflare y configuramos el enrutamiento y envío autenticado, podés abrir y responder tus correos @tuempresa.com.ar desde la aplicación gratuita de Outlook en Windows, Mac, Android o iPhone y desde Gmail sin pagar abonos mensuales en dólares por cada casilla."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo abrir un correo empresarial en Outlook desde el celular Android o iPhone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Descargá la app oficial de Microsoft Outlook en Google Play o App Store, tocá en Agregar cuenta, escribí tu correo @tuempresa.com.ar, seleccioná Cambiar proveedor de cuenta → IMAP y completá los mismos datos de servidor entrante (puerto 993) y saliente (puerto 465 o 587) que usás en la computadora."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué registros DNS necesito configurar para que mis correos de Outlook no caigan en Spam?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Es clave tener correctamente publicados tres registros en tu zona DNS: SPF (autoriza qué servidor puede enviar en tu nombre), DKIM (firma criptográfica de autenticidad) y DMARC (política de protección frente a suplantación). Sin esos registros, Gmail y Hotmail suelen filtrar tus presupuestos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Puedo usar mi correo corporativo en Outlook y al mismo tiempo en el celular sin perder mensajes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, siempre que configures la cuenta con el protocolo IMAP (puerto 993 SSL/TLS) en todos tus dispositivos. De esa forma las carpetas de enviados, recibidos y borradores se sincronizan en tiempo real entre tu PC y tu teléfono."
+            }
+          }
+        ]
       }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://erikwebsite.com/blog/configurar-correo-corporativo-outlook-firma-profesional/#breadcrumb",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Inicio",
-          "item": "https://erikwebsite.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Blog",
-          "item": "https://erikwebsite.com/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Correo Corporativo en Outlook y Firma",
-          "item": "https://erikwebsite.com/blog/configurar-correo-corporativo-outlook-firma-profesional/"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://erikwebsite.com/blog/configurar-correo-corporativo-outlook-firma-profesional/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "¿Qué diferencia hay entre usar IMAP y POP3 al configurar mi correo empresarial en Outlook?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Siempre te recomendamos elegir IMAP. Con IMAP tus correos se sincronizan en tiempo real entre tu computadora, tu teléfono Android o iPhone y el webmail; si leés o respondés un mensaje desde el celular, ya figura como respondido en la oficina."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cómo crear una firma de correo corporativo profesional que no se rompa?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "En lugar de pegar una sola imagen grande (que muchos filtros de spam bloquean), una buena firma de correo corporativo combina texto limpio (Nombre, Cargo, Empresa, Teléfono) con tu logo liviano y un enlace directo a tu página web y a tu WhatsApp."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Se puede crear un correo corporativo en Outlook gratis sin pagar licencias por empleado?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí. Una vez que delegamos tu dominio en Cloudflare y configuramos el enrutamiento y envío autenticado, podés abrir y responder tus correos @tuempresa.com.ar desde la aplicación gratuita de Outlook en Windows, Mac, Android o iPhone y desde Gmail sin pagar abonos mensuales en dólares por cada casilla."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cómo abrir un correo empresarial en Outlook desde el celular Android o iPhone?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Descargá la app oficial de Microsoft Outlook en Google Play o App Store, tocá en Agregar cuenta, escribí tu correo @tuempresa.com.ar, seleccioná Cambiar proveedor de cuenta → IMAP y completá los mismos datos de servidor entrante (puerto 993) y saliente (puerto 465 o 587) que usás en la computadora."
-          }
-        }
-      ]
-    }
-  ]
-}
+    ]
+  }
   </script>
   <!-- Google Preferred Sources (Subscribe with Google) -->
   <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
@@ -205,23 +221,26 @@
   </noscript>
 
   <!-- NAVBAR UNIFICADO -->
-  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-black/[0.06]">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between">
-      <a href="/" class="font-display font-extrabold text-lg sm:text-xl text-slate-900 tracking-tight flex items-center">
+  <header id="main-nav" class="sticky top-0 z-50 transition-all duration-300 bg-white/90 backdrop-blur-md border-b border-black/[0.06]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="/" class="font-display font-bold text-lg sm:text-xl text-neutral-900 tracking-tight flex items-center">
         <span>Erik <span class="text-emerald-600">Website</span></span>
       </a>
 
-      <nav class="hidden md:flex items-center gap-6 text-[13px] font-medium text-slate-600 tracking-tight">
-        <a href="/" class="hover:text-slate-900 transition-colors">Inicio</a>
+      <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-6 text-[13px] font-medium text-neutral-600 tracking-tight">
+        <a href="/" class="hover:text-neutral-900 transition-colors">Inicio</a>
         <a href="/auditoria-seo/" class="hover:text-emerald-700 transition-colors font-semibold text-emerald-600">Auditoría SEO</a>
-        <a href="/san-juan/" class="hover:text-emerald-700 transition-colors font-semibold text-slate-600">San Juan</a>
+        <a href="/san-juan/" class="hover:text-emerald-700 transition-colors font-semibold text-neutral-600">San Juan</a>
         <a href="/blog/" class="text-emerald-700 font-semibold border-b-2 border-emerald-600 pb-0.5">Blog</a>
       </nav>
 
       <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20Leí%20tu%20guía%20sobre%20correo%20corporativo%20en%20Outlook%20y%20quiero%20consultar%20por%20una%20página%20web%20con%20dominio%20y%20correos%20para%20mi%20empresa."
          target="_blank"
          rel="noopener noreferrer"
-         class="inline-flex items-center gap-1.5 sm:gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs sm:text-sm px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-xl shadow-xs transition-all cursor-pointer">
+         class="inline-flex items-center gap-2 bg-gradient-to-b from-emerald-500 to-emerald-600 shadow-[0_4px_12px_rgba(16,185,129,0.28)] hover:brightness-105 active:scale-[0.98] text-white font-semibold text-xs sm:text-sm px-4 py-2 rounded-full transition-all duration-150 cursor-pointer whitespace-nowrap">
+        <svg aria-hidden="true" class="w-4 h-4 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
+        </svg>
         <span>Consultar por WhatsApp</span>
       </a>
     </div>
@@ -450,6 +469,20 @@
             <p class="text-sm text-slate-600 mt-3">
               Descargá la app oficial de Microsoft Outlook en Google Play o App Store, tocá en Agregar cuenta, escribí tu correo @tuempresa.com.ar, seleccioná Cambiar proveedor de cuenta → IMAP y completá los mismos datos de servidor entrante (puerto 993) y saliente (puerto 465 o 587) que usás en la computadora.
             </p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Qué registros DNS necesito configurar para que mis correos de Outlook no caigan en Spam?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Es clave tener correctamente publicados tres registros en tu zona DNS: SPF (autoriza qué servidor puede enviar en tu nombre), DKIM (firma criptográfica de autenticidad) y DMARC (política de protección frente a suplantación). Sin esos registros, Gmail y Hotmail suelen filtrar tus presupuestos.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Puedo usar mi correo corporativo en Outlook y al mismo tiempo en el celular sin perder mensajes?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Sí, siempre que configures la cuenta con el protocolo IMAP (puerto 993 SSL/TLS) en todos tus dispositivos. De esa forma las carpetas de enviados, recibidos y borradores se sincronizan en tiempo real entre tu PC y tu teléfono.</p>
           </details>
         </div>
 
