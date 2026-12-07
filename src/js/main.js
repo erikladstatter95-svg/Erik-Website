@@ -57,18 +57,63 @@ document.addEventListener('DOMContentLoaded', () => {
     console.warn('Aviso: navbar scroll listener no asignado:', err);
   }
 
-  // 6. Carga diferida de widgets interactivos y GSAP (0ms de retraso de renderizado para LCP y FCP)
-  const loadDynamicWidgets = () => {
-    import('./animations.js').then((mod) => {
-      if (mod && mod.initAllDynamicWidgets) {
-        mod.initAllDynamicWidgets();
-      }
-    }).catch(err => console.warn('Carga diferida de animaciones:', err));
-  };
+  // 6. Carga condicional de GSAP (evita descargar 124 KB de JS muerto en los 201 artículos del blog)
+  const needsAnimations = Boolean(
+    document.querySelector(
+      '.reveal-on-scroll, .reveal-fade-left, .reveal-fade-right, .reveal-zoom, .mobile-action-dock, [data-before-after], #catering-calculator, #psico-selector-container, #fitness-pricing-toggle, #legal-assistant-container, #emergency-selector'
+    )
+  );
 
-  if ('requestIdleCallback' in window) {
-    window.requestIdleCallback(loadDynamicWidgets, { timeout: 2500 });
-  } else {
-    setTimeout(loadDynamicWidgets, 1200);
+  if (needsAnimations) {
+    const loadDynamicWidgets = () => {
+      import('./animations.js')
+        .then((mod) => {
+          if (mod && mod.initAllDynamicWidgets) {
+            mod.initAllDynamicWidgets();
+          }
+        })
+        .catch((err) => console.warn('Carga diferida de animaciones:', err));
+    };
+
+    if ('requestIdleCallback' in window) {
+      window.requestIdleCallback(loadDynamicWidgets, { timeout: 2500 });
+    } else {
+      setTimeout(loadDynamicWidgets, 1200);
+    }
+  }
+
+  // 7. Barra contextual discreta en artículos del /blog/* (conversión móvil y desktop)
+  const path = (window.location.pathname || '').toLowerCase();
+  if (path.startsWith('/blog/') && path !== '/blog/' && path !== '/blog/index.html') {
+    const loadBlogCta = () => {
+      import('./blog-cta.js')
+        .then((mod) => {
+          if (mod && mod.initBlogFloatingCTA) mod.initBlogFloatingCTA();
+        })
+        .catch((err) => console.warn('Carga de barra contextual del blog:', err));
+    };
+    if ('requestIdleCallback' in window) {
+      window.requestIdleCallback(loadBlogCta, { timeout: 1800 });
+    } else {
+      setTimeout(loadBlogCta, 700);
+    }
+  }
+
+  // 8. Cotizador Express Interactivo (Home y /san-juan/)
+  if (document.getElementById('ew-quote-widget')) {
+    import('./quote-widget.js')
+      .then((mod) => {
+        if (mod && mod.initQuoteWidget) mod.initQuoteWidget();
+      })
+      .catch((err) => console.warn('Carga de cotizador express:', err));
+  }
+
+  // 9. Autodiagnóstico SEO Interactivo (/auditoria-seo/)
+  if (document.getElementById('ew-seo-diagnostico')) {
+    import('./seo-diagnostic.js')
+      .then((mod) => {
+        if (mod && mod.initSeoDiagnostic) mod.initSeoDiagnostic();
+      })
+      .catch((err) => console.warn('Carga de autodiagnóstico SEO:', err));
   }
 });
