@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <!-- Filtro de Trafico Interno (Capa 1: ?soy_erik=1 / localhost / localStorage) -->
+  <script id="ew-internal-filter">
+    (function() {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik');
+        if (mode === '1') {
+          localStorage.setItem('ew_ignore_analytics', '1');
+        } else if (mode === '0') {
+          localStorage.removeItem('ew_ignore_analytics');
+        }
+        if (
+          window.location.hostname === 'localhost' ||
+          window.location.hostname === '127.0.0.1' ||
+          localStorage.getItem('ew_ignore_analytics') === '1'
+        ) {
+          window._ewIgnoreAnalytics = true;
+          window['ga-disable-G-KWD0WYVK4J'] = true;
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Analytics no bloqueante -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (!window._ewIgnoreAnalytics) {
+      gtag('js', new Date());
+      gtag('config', 'G-KWD0WYVK4J');
+    }
+    function loadThirdPartyAnalytics() {
+      if (window._analyticsLoaded || window._ewIgnoreAnalytics) return;
+      window._analyticsLoaded = true;
+      var gtm = document.createElement('script');
+      gtm.async = true;
+      gtm.src = 'https://www.googletagmanager.com/gtag/js?id=G-KWD0WYVK4J';
+      document.head.appendChild(gtm);
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i+"?ref=bwt";
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "ytkayi2nwu");
+    }
+    if ('requestIdleCallback' in window) {
+      window.requestIdleCallback(loadThirdPartyAnalytics, { timeout: 2500 });
+    } else {
+      window.addEventListener('load', function() { setTimeout(loadThirdPartyAnalytics, 1000); });
+    }
+    ['touchstart', 'scroll', 'keydown'].forEach(function(evt) {
+      window.addEventListener(evt, loadThirdPartyAnalytics, { once: true, passive: true });
+    });
+  </script>
+
+  <title>15 Demos Interactivas de Páginas Web | Erik Website</title>
+  <meta name="description" content="Probá en vivo nuestras 15 demos interactivas de páginas web rápidas en Argentina: salud, gastronomía, eventos, estudios, turismo y embudos de venta.">
+  <link rel="canonical" href="https://erikwebsite.com/demos/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://erikwebsite.com/demos/">
+  <meta property="og:title" content="15 Demos Interactivas de Páginas Web | Erik Website">
+  <meta property="og:description" content="Probá en vivo nuestras 15 demos interactivas de páginas web rápidas en Argentina: salud, gastronomía, eventos, estudios, turismo y embudos de venta.">
+  <meta property="og:image" content="https://erikwebsite.com/images/logo_erikwebsite_ig.png">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Erik Website">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="15 Demos Interactivas de Páginas Web | Erik Website">
+  <meta name="twitter:description" content="Probá en vivo nuestras 15 demos interactivas de páginas web rápidas en Argentina: salud, gastronomía, eventos, estudios, turismo y embudos de venta.">
+  <meta name="twitter:image" content="https://erikwebsite.com/images/logo_erikwebsite_ig.png">
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+  </noscript>
+  <link rel="stylesheet" href="/src/styles/main.css">
+
+  <!-- Schema.org CollectionPage + BreadcrumbList + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://erikwebsite.com/demos/#webpage",
+        "url": "https://erikwebsite.com/demos/",
+        "name": "Catálogo de 15 Demos Interactivas de Páginas Web en Vivo",
+        "description": "Modelos reales y navegables de páginas web desarrolladas por Erik Ladstatter para negocios, estudios y empresas en Argentina.",
+        "isPartOf": { "@id": "https://erikwebsite.com/#website" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://erikwebsite.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Demos en Vivo", "item": "https://erikwebsite.com/demos/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Puedo elegir una demo aunque sea de otro rubro y adaptarla a mi negocio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, al 100%. Todas las demos son completamente personalizables en colores, tipografías, fotos, textos comerciales, botones de WhatsApp y estructura para adaptarse a cualquier actividad o profesión."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto sale lanzar una web basada en estas demos de una sección?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Una Landing Page o web de una sección basada en estas demos cuesta $150.000 ARS pago único (50% al iniciar y 50% al aprobar), entregada en 3 a 5 días hábiles, más un mantenimiento opcional de $20.000 ARS/mes a partir del segundo mes (el primer mes es gratis)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué incluye la plataforma multipágina para agencias de viajes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La demo de Agencias de Viajes es un sitio multipágina completo con estructura Madre -> Hijas (San Juan, Argentina e Internacional), fichas detalladas con itinerario, galería y cotizador a WhatsApp ($1.500.000 ARS desarrollo inicial hasta 30 salidas + $100.000 ARS/mes con hasta 15 actualizaciones mensuales)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Puedo probar los cotizadores y botones de las demos desde mi celular?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Cada demo corre en producción con el mismo código rápido que entregamos a nuestros clientes, por lo que podés tocar los botones, probar los cotizadores interactivos y verificar la velocidad real en 4G antes de contratar."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Meta Pixel -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1143177121539028');
+    if (!window._ewIgnoreAnalytics) fbq('track', 'PageView');
+  </script>
+</head>
+<body class="bg-[#fbfbfd] text-neutral-800 flex flex-col min-h-screen">
+  <noscript>
+    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1143177121539028&ev=PageView&noscript=1" alt="" />
+  </noscript>
+
+  <!-- NAVBAR UNIFICADA -->
+  <header id="main-nav" class="sticky top-0 z-50 transition-all duration-300 bg-white/90 backdrop-blur-md border-b border-black/[0.06]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="/" class="font-display font-bold text-lg sm:text-xl text-neutral-900 tracking-tight flex items-center">
+        <span>Erik <span class="text-emerald-600">Website</span></span>
+      </a>
+
+      <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-6 text-[13px] font-medium text-neutral-600 tracking-tight">
+        <a href="/" class="hover:text-neutral-900 transition-colors">Inicio</a>
+        <a href="/demos/" class="text-emerald-700 font-semibold border-b-2 border-emerald-600 pb-0.5" aria-current="page">Demos</a>
+        <a href="/auditoria-seo/" class="hover:text-emerald-700 transition-colors font-semibold text-emerald-600">Auditoría SEO</a>
+        <a href="/san-juan/" class="hover:text-emerald-700 transition-colors font-semibold text-neutral-600">San Juan</a>
+        <a href="/blog/" class="hover:text-emerald-700 transition-colors font-semibold text-neutral-600">Blog</a>
+      </nav>
+
+      <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20Estuve%20mirando%20tus%20demos%20en%20vivo%20y%20quiero%20consultar%20para%20hacer%20mi%20p%C3%A1gina%20web."
+         target="_blank" rel="noopener noreferrer"
+         class="inline-flex items-center gap-2 bg-gradient-to-b from-emerald-500 to-emerald-600 shadow-[0_4px_12px_rgba(16,185,129,0.28)] hover:brightness-105 active:scale-[0.98] text-white font-semibold text-xs sm:text-sm px-4 py-2 rounded-full transition-all duration-150 cursor-pointer whitespace-nowrap">
+        <svg aria-hidden="true" class="w-4 h-4 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
+        </svg>
+        <span>Consultar por WhatsApp</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-grow">
+    <!-- HERO -->
+    <section class="py-12 sm:py-16 bg-white border-b border-black/[0.06]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 text-center max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-50 border border-emerald-200/80 text-emerald-800 text-xs font-semibold mb-4">
+          <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+          <span>15 Modelos Reales y Navegables · 100% Adaptables</span>
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-extrabold font-display text-neutral-900 tracking-[-0.03em] leading-tight mb-4">
+          Probá en vivo nuestras 15 demos interactivas
+        </h1>
+        <p class="text-sm sm:text-base text-neutral-600 leading-relaxed max-w-2xl mx-auto mb-6">
+          No vendemos maquetas estáticas. Entrá a cada demo desde tu celular, probá sus cotizadores, carritos y velocidad real. Las webs de una sección salen <strong>$150.000 ARS pago único</strong> (+ <strong>$20.000 ARS/mes</strong> mantenimiento opcional desde el 2° mes, 1° mes gratis) y quedan listas en 3 a 5 días hábiles.
+        </p>
+
+        <!-- FILTROS POR RUBRO -->
+        <div id="demo-filters" class="flex flex-wrap items-center justify-center gap-2">
+          <button type="button" data-demo-cat="all" aria-pressed="true" class="px-4 py-2 rounded-full text-xs font-semibold border transition-all cursor-pointer bg-emerald-600 text-white border-emerald-600 shadow-xs">Todas (15)</button>
+          <button type="button" data-demo-cat="salud" aria-pressed="false" class="px-4 py-2 rounded-full text-xs font-semibold border transition-all cursor-pointer bg-white text-neutral-700 border-black/[0.08] hover:border-emerald-400">Salud y Estudios (5)</button>
+          <button type="button" data-demo-cat="eventos" aria-pressed="false" class="px-4 py-2 rounded-full text-xs font-semibold border transition-all cursor-pointer bg-white text-neutral-700 border-black/[0.08] hover:border-emerald-400">Eventos y Gastronomía (4)</button>
+          <button type="button" data-demo-cat="servicios" aria-pressed="false" class="px-4 py-2 rounded-full text-xs font-semibold border transition-all cursor-pointer bg-white text-neutral-700 border-black/[0.08] hover:border-emerald-400">Servicios y Empresas (3)</button>
+          <button type="button" data-demo-cat="turismo" aria-pressed="false" class="px-4 py-2 rounded-full text-xs font-semibold border transition-all cursor-pointer bg-white text-neutral-700 border-black/[0.08] hover:border-emerald-400">Turismo, Fitness y Funnels (3)</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- GRILLA DE 15 DEMOS -->
+    <section class="py-14 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div id="demos-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- 1. Agencia de Viajes -->
+          <article data-cat="turismo" class="demo-item bg-white rounded-3xl border-2 border-emerald-500/35 p-6 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 text-[10px] font-bold uppercase tracking-wider">Multipágina · 7 Páginas</span>
+                <span class="text-[11px] font-semibold text-neutral-500">$1.500.000 ARS</span>
+              </div>
+              <h2 class="font-display font-bold text-xl text-neutral-900 mb-2">Agencia de Viajes y Turismo</h2>
+              <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed mb-5">
+                Plataforma completa para agencias receptivas y emisivas: hubs por región (San Juan, Argentina e Internacional), fichas con itinerario, galería y cotizador a WhatsApp.
+              </p>
+            </div>
+            <a href="/demos/agencia-viajes/" class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-full bg-neutral-900 hover:bg-emerald-600 text-white text-xs sm:text-sm font-semibold transition-colors">
+              <span>Probar demo multipágina</span><span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 2. Odontología -->
+          <article data-cat="salud" class="demo-item bg-white rounded-3xl border border-black/[0.06] p-6 shadow-xs hover:shadow-md hover:border-emerald-400/50 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-full bg-cyan-50 text-cyan-800 border border-cyan-200 text-[10px] font-bold uppercase tracking-wider">Salud · Turnos</span>
+                <span class="text-[11px] font-semibold text-emerald-700">$150.000 ARS</span>
+              </div>
+              <h2 class="font-display font-bold text-xl text-neutral-900 mb-2">Centro Odontológico</h2>
+              <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed mb-5">
+                Selector interactivo de tratamientos (ortodoncia, implantes, blanqueamiento), slider antes y después, obras sociales y reserva directa al WhatsApp de recepción.
+              </p>
+            </div>
+            <a href="/demos/odontologia/" class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-full bg-neutral-900 hover:bg-emerald-600 text-white text-xs sm:text-sm font-semibold transition-colors">
+              <span>Probar demo en vivo</span><span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 3. Estética Médica -->
+          <article data-cat="salud" class="demo-item bg-white rounded-3xl border border-black/[0.06] p-6 shadow-xs hover:shadow-md hover:border-emerald-400/50 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-full bg-rose-50 text-rose-800 border border-rose-200 text-[10px] font-bold uppercase tracking-wider">Estética · Editorial</span>
+                <span class="text-[11px] font-semibold text-emerald-700">$150.000 ARS</span>
+              </div>
+              <h2 class="font-display font-bold text-xl text-neutral-900 mb-2">Estética y Medicina Facial</h2>
+              <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed mb-5">
+                Diseño editorial elegante para centros de estética, cosmetología y armonización facial con comparador visual interactivo y turnos filtrados por servicio.
+              </p>
+            </div>
+            <a href="/demos/estetica/" class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-full bg-neutral-900 hover:bg-emerald-600 text-white text-xs sm:text-sm font-semibold transition-colors">
+              <span>Probar demo en vivo</span><span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 4. Psicología -->
+          <article data-cat="salud" class="demo-item bg-white rounded-3xl border border-black/[0.06] p-6 shadow-xs hover:shadow-md hover:border-emerald-400/50 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 text-[10px] font-bold uppercase tracking-wider">Bienestar · Online/Presencial</span>
+                <span class="text-[11px] font-semibold text-emerald-700">$150.000 ARS</span>
+              </div>
+              <h2 class="font-display font-bold text-xl text-neutral-900 mb-2">Consultorio de Psicología</h2>
+              <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed mb-5">
+                Estética cálida y serena con selector de modalidad (presencial u online), motivos de consulta, preguntas frecuentes y contacto privado por WhatsApp.
+              </p>
+            </div>
+            <a href="/demos/psicologia/" class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-full bg-neutral-900 hover:bg-emerald-600 text-white text-xs sm:text-sm font-semibold transition-colors">
+              <span>Probar demo en vivo</span><span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 5. Arquitectura -->
+          <article data-cat="salud" class="demo-item bg-white rounded-3xl border border-black/[0.06] p-6 shadow-xs hover:shadow-md hover:border-emerald-400/50 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 text-[10px] font-bold uppercase tracking-wider">Obras · Cotizador</span>
+                <span class="text-[11px] font-semibold text-emerald-700">$150.000 ARS</span>
+              </div>
+              <h2 class="font-display font-bold text-xl text-neutral-900 mb-2">Estudio de Arquitectura y Reformas</h2>
+              <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed mb-5">
+                Portafolio arquitectónico con galería antes y después, servicios para viviendas y consorcios, y cotizador de metros cuadrados directo a WhatsApp.
+              </p>
+            </div>
+            <a href="/demos/arquitectura/" class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-full bg-neutral-900 hover:bg-emerald-600 text-white text-xs sm:text-sm font-semibold transition-colors">
+              <span>Probar demo en vivo</span><span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 6. Abogados -->
+          <article data-cat="salud" class="demo-item bg-white rounded-3xl border border-black/[0.06] p-6 shadow-xs hover:shadow-md hover:border-emerald-400/50 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-800 border border-slate-200 text-[10px] font-bold uppercase tracking-wider">Jurídico · Calculadora</span>
+                <span class="text-[11px] font-semibold text-emerald-700">$150.000 ARS</span>
+              </div>
+              <h2 class="font-display font-bold text-xl text-neutral-900 mb-2">Estudio Jurídico y Abogados</h2>
+              <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed mb-5">
+                Presencia sobria de alta autoridad con asistente por fuero (laboral, civil, familia, sucesiones) y estimador interactivo de indemnización Art. 245 LCT.
+              </p>
+            </div>
+            <a href="/demos/abogados/" class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-full bg-neutral-900 hover:bg-emerald-600 text-white text-xs sm:text-sm font-semibold transition-colors">
+              <span>Probar demo en vivo</span><span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 7. Vajilla y Catálogo WhatsApp -->
+          <article data-cat="eventos" class="demo-item bg-white rounded-3xl border border-black/[0.06] p-6 shadow-xs hover:shadow-md hover:border-emerald-400/50 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 text-[10px] font-bold uppercase tracking-wider">Catálogo · Carrito 0%</span>
+                <span class="text-[11px] font-semibold text-emerald-700">Desde $150.000</span>
+              </div>
+              <h2 class="font-display font-bold text-xl text-neutral-900 mb-2">Alquiler de Vajilla y Catálogo</h2>
+              <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed mb-5">
+                Catálogo interactivo con carrito sumador en vivo: el cliente elige productos y cantidades y te llega el presupuesto armado por WhatsApp con 0% de comisión.
+              </p>
+            </div>
+            <a href="/demos/vajilla/" class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-full bg-neutral-900 hover:bg-emerald-600 text-white text-xs sm:text-sm font-semibold transition-colors">
+              <span>Probar catálogo en vivo</span><span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 8. Catering -->
+          <article data-cat="eventos" class="demo-item bg-white rounded-3xl border border-black/[0.06] p-6 shadow-xs hover:shadow-md hover:border-emerald-400/50 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-full bg-orange-50 text-orange-800 border border-orange-200 text-[10px] font-bold uppercase tracking-wider">Eventos · Cotizador</span>
+                <span class="text-[11px] font-semibold text-emerald-700">$150.000 ARS</span>
+              </div>
+              <h2 class="font-display font-bold text-xl text-neutral-900 mb-2">Catering y Barras Móviles</h2>
+              <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed mb-5">
+                Menús gourmet, barras de tragos y calculadora interactiva de invitados para filtrar fechas disponibles y recibir consultas calificadas de eventos.
+              </p>
+            </div>
+            <a href="/demos/catering/" class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-full bg-neutral-900 hover:bg-emerald-600 text-white text-xs sm:text-sm font-semibold transition-colors">
+              <span>Probar demo en vivo</span><span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 9. Salones y Quintas -->
+          <article data-cat="eventos" class="demo-item bg-white rounded-3xl border border-black/[0.06] p-6 shadow-xs hover:shadow-md hover:border-emerald-400/50 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 text-[10px] font-bold uppercase tracking-wider">Salones · Reservas</span>
+                <span class="text-[11px] font-semibold text-emerald-700">$150.000 ARS</span>
+              </div>
+              <h2 class="font-display font-bold text-xl text-neutral-900 mb-2">Salones de Eventos y Quintas</h2>
+              <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed mb-5">
+                Galería visual del predio, capacidad, servicios incluidos, mapa interactivo y consulta de fechas para casamientos, cumpleaños de 15 y eventos corporativos.
+              </p>
+            </div>
+            <a href="/demos/salones/" class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-full bg-neutral-900 hover:bg-emerald-600 text-white text-xs sm:text-sm font-semibold transition-colors">
+              <span>Probar demo en vivo</span><span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 10. Restaurante -->
+          <article data-cat="eventos" class="demo-item bg-white rounded-3xl border border-black/[0.06] p-6 shadow-xs hover:shadow-md hover:border-emerald-400/50 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 text-[10px] font-bold uppercase tracking-wider">Gastronomía · Carta HTML</span>
+                <span class="text-[11px] font-semibold text-emerald-700">$150.000 ARS</span>
+              </div>
+              <h2 class="font-display font-bold text-xl text-neutral-900 mb-2">Restaurante, Cava y Reservas</h2>
+              <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed mb-5">
+                Carta digital indexable en Google (sin PDFs pesados), reserva directa de mesas por WhatsApp y presentación editorial de platos y vinos.
+              </p>
+            </div>
+            <a href="/demos/restaurante/" class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-full bg-neutral-900 hover:bg-emerald-600 text-white text-xs sm:text-sm font-semibold transition-colors">
+              <span>Probar demo en vivo</span><span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 11. Estudio Contable -->
+          <article data-cat="servicios" class="demo-item bg-white rounded-3xl border border-black/[0.06] p-6 shadow-xs hover:shadow-md hover:border-emerald-400/50 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-800 border border-slate-200 text-[10px] font-bold uppercase tracking-wider">Contable · Diagnóstico</span>
+                <span class="text-[11px] font-semibold text-emerald-700">$150.000 ARS</span>
+              </div>
+              <h2 class="font-display font-bold text-xl text-neutral-900 mb-2">Estudio Contable e Impositivo</h2>
+              <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed mb-5">
+                Diseño editorial claro para contadores y asesoramiento PyME/Monotributo con selector de situación fiscal que deriva la consulta exacta a WhatsApp.
+              </p>
+            </div>
+            <a href="/demos/contable/" class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-full bg-neutral-900 hover:bg-emerald-600 text-white text-xs sm:text-sm font-semibold transition-colors">
+              <span>Probar demo en vivo</span><span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 12. Urgencias del Hogar -->
+          <article data-cat="servicios" class="demo-item bg-white rounded-3xl border border-black/[0.06] p-6 shadow-xs hover:shadow-md hover:border-emerald-400/50 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 text-[10px] font-bold uppercase tracking-wider">Oficios · 24 hs</span>
+                <span class="text-[11px] font-semibold text-emerald-700">$150.000 ARS</span>
+              </div>
+              <h2 class="font-display font-bold text-xl text-neutral-900 mb-2">Urgencias del Hogar y Oficios</h2>
+              <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed mb-5">
+                Ideal para plomeros, electricistas, gasistas, cerrajeros y destapaciones 24 hs: selector de urgencia en 1 toque que dispara el pedido al instante.
+              </p>
+            </div>
+            <a href="/demos/urgencias-hogar/" class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-full bg-neutral-900 hover:bg-emerald-600 text-white text-xs sm:text-sm font-semibold transition-colors">
+              <span>Probar demo en vivo</span><span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 13. Personal Trainer / Gimnasio -->
+          <article data-cat="servicios" class="demo-item bg-white rounded-3xl border border-black/[0.06] p-6 shadow-xs hover:shadow-md hover:border-emerald-400/50 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 text-[10px] font-bold uppercase tracking-wider">Fitness · Planes</span>
+                <span class="text-[11px] font-semibold text-emerald-700">$150.000 ARS</span>
+              </div>
+              <h2 class="font-display font-bold text-xl text-neutral-900 mb-2">Personal Trainer y Gimnasio</h2>
+              <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed mb-5">
+                Landing de alto impacto visual con comparador de planes mensuales/trimestrales, calculadora fitness y botón directo para inscribir alumnos.
+              </p>
+            </div>
+            <a href="/demos/fitness/" class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-full bg-neutral-900 hover:bg-emerald-600 text-white text-xs sm:text-sm font-semibold transition-colors">
+              <span>Probar demo en vivo</span><span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 14. Estudio Pilates Boutique -->
+          <article data-cat="turismo" class="demo-item bg-white rounded-3xl border border-black/[0.06] p-6 shadow-xs hover:shadow-md hover:border-emerald-400/50 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-full bg-stone-100 text-stone-800 border border-stone-200 text-[10px] font-bold uppercase tracking-wider">Boutique · Clases</span>
+                <span class="text-[11px] font-semibold text-emerald-700">$150.000 ARS</span>
+              </div>
+              <h2 class="font-display font-bold text-xl text-neutral-900 mb-2">Estudio de Pilates y Yoga</h2>
+              <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed mb-5">
+                Estética boutique minimalista con grilla de horarios, abonos claros y reserva de clase de prueba en 2 clics directo a WhatsApp.
+              </p>
+            </div>
+            <a href="/demos/estudio-fitness/" class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-full bg-neutral-900 hover:bg-emerald-600 text-white text-xs sm:text-sm font-semibold transition-colors">
+              <span>Probar demo en vivo</span><span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 15. Página Modo Funnel -->
+          <article data-cat="turismo" class="demo-item bg-white rounded-3xl border border-black/[0.06] p-6 shadow-xs hover:shadow-md hover:border-emerald-400/50 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 text-[10px] font-bold uppercase tracking-wider">Funnel · Order Bump</span>
+                <span class="text-[11px] font-semibold text-emerald-700">$150.000 ARS</span>
+              </div>
+              <h2 class="font-display font-bold text-xl text-neutral-900 mb-2">Landing Modo Funnel (Cursos / Ebooks)</h2>
+              <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed mb-5">
+                Página de venta directa en pesos para cursos, mentorías o infoproductos con Order Bump interactivo y cobro directo sin comisiones de Hotmart ni Stan Store.
+              </p>
+            </div>
+            <a href="/demos/funnel/" class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-full bg-neutral-900 hover:bg-emerald-600 text-white text-xs sm:text-sm font-semibold transition-colors">
+              <span>Probar funnel en vivo</span><span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+        </div>
+
+        <!-- CTA COMERCIAL -->
+        <div class="mt-14 p-7 sm:p-10 rounded-3xl bg-neutral-900 text-white border border-emerald-500/30 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-xl">
+          <div class="flex items-start gap-4 max-w-2xl">
+            <img src="/images/erik-ladstatter.webp" alt="Erik Ladstatter, desarrollador web en Argentina" width="68" height="68" loading="lazy" decoding="async" class="w-16 h-16 rounded-2xl object-cover ring-2 ring-emerald-400/40 flex-shrink-0">
+            <div>
+              <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-emerald-400 mb-1">Adaptación 100% a tu marca · Lista en 3 a 5 días</span>
+              <h2 class="font-display font-bold text-xl sm:text-2xl text-white mb-2">¿Te gustó alguna demo o buscás otro rubro?</h2>
+              <p class="text-xs sm:text-sm text-neutral-300 leading-relaxed">
+                Decime qué estilo te gustó y qué hacés: armamos tu sitio en <strong>$150.000 ARS pago único</strong> (+ <strong>$20.000 ARS/mes</strong> mantenimiento opcional desde el mes 2, con el primer mes gratis).
+              </p>
+            </div>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-3 w-full md:w-auto">
+            <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20Vi%20tus%2015%20demos%20en%20erikwebsite.com%2Fdemos%2F%20y%20quiero%20adaptar%20una%20para%20mi%20negocio."
+               target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-emerald-500 hover:bg-emerald-400 text-neutral-950 font-bold text-sm transition-all whitespace-nowrap">
+              <span>Consultar por WhatsApp</span>
+            </a>
+            <a href="/#cotizador" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full bg-white/10 hover:bg-white/15 text-white font-semibold text-sm border border-white/15 transition-all whitespace-nowrap">
+              <span>Usar Cotizador</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQS -->
+    <section class="py-14 bg-white border-t border-black/[0.06]">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6">
+        <h2 class="text-2xl font-bold font-display text-neutral-900 mb-6 text-center">Preguntas frecuentes sobre nuestras demos</h2>
+        <div class="space-y-3">
+          <details name="faq-accordion" class="group bg-[#fbfbfd] border border-black/[0.06] rounded-2xl p-5">
+            <summary class="flex justify-between items-center cursor-pointer font-semibold text-neutral-900 list-none">
+              <span>¿Puedo elegir una demo aunque sea de otro rubro y adaptarla a mi negocio?</span>
+              <span class="transition group-open:rotate-180 text-emerald-700 font-bold">▾</span>
+            </summary>
+            <p class="mt-3 text-sm text-neutral-600 leading-relaxed">Sí, al 100%. Todas las demos son completamente personalizables en colores, tipografías, fotos, textos comerciales, botones de WhatsApp y estructura para adaptarse a cualquier actividad o profesión.</p>
+          </details>
+          <details name="faq-accordion" class="group bg-[#fbfbfd] border border-black/[0.06] rounded-2xl p-5">
+            <summary class="flex justify-between items-center cursor-pointer font-semibold text-neutral-900 list-none">
+              <span>¿Cuánto sale lanzar una web basada en estas demos de una sección?</span>
+              <span class="transition group-open:rotate-180 text-emerald-700 font-bold">▾</span>
+            </summary>
+            <p class="mt-3 text-sm text-neutral-600 leading-relaxed">Una Landing Page o web de una sección basada en estas demos cuesta $150.000 ARS pago único (50% al iniciar y 50% al aprobar), entregada en 3 a 5 días hábiles, más un mantenimiento opcional de $20.000 ARS/mes a partir del segundo mes (el primer mes es gratis).</p>
+          </details>
+          <details name="faq-accordion" class="group bg-[#fbfbfd] border border-black/[0.06] rounded-2xl p-5">
+            <summary class="flex justify-between items-center cursor-pointer font-semibold text-neutral-900 list-none">
+              <span>¿Qué incluye la plataforma multipágina para agencias de viajes?</span>
+              <span class="transition group-open:rotate-180 text-emerald-700 font-bold">▾</span>
+            </summary>
+            <p class="mt-3 text-sm text-neutral-600 leading-relaxed">La demo de Agencias de Viajes es un sitio multipágina completo con estructura Madre -> Hijas (San Juan, Argentina e Internacional), fichas detalladas con itinerario, galería y cotizador a WhatsApp ($1.500.000 ARS desarrollo inicial hasta 30 salidas + $100.000 ARS/mes con hasta 15 actualizaciones mensuales).</p>
+          </details>
+          <details name="faq-accordion" class="group bg-[#fbfbfd] border border-black/[0.06] rounded-2xl p-5">
+            <summary class="flex justify-between items-center cursor-pointer font-semibold text-neutral-900 list-none">
+              <span>¿Puedo probar los cotizadores y botones de las demos desde mi celular?</span>
+              <span class="transition group-open:rotate-180 text-emerald-700 font-bold">▾</span>
+            </summary>
+            <p class="mt-3 text-sm text-neutral-600 leading-relaxed">Sí. Cada demo corre en producción con el mismo código rápido que entregamos a nuestros clientes, por lo que podés tocar los botones, probar los cotizadores interactivos y verificar la velocidad real en 4G antes de contratar.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER UNIFICADO -->
+  <footer class="bg-[#161617] text-neutral-400 py-10 border-t border-white/[0.08] text-xs overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-5 text-center sm:text-left">
+        <div class="space-y-1">
+          <a href="/" class="font-display font-semibold text-white tracking-tight text-sm hover:text-emerald-400 transition-colors">
+            erikwebsite.com
+          </a>
+          <p class="text-neutral-400 text-xs">
+            Diseño web a medida y consultoría SEO técnica en Argentina.
+          </p>
+          <p class="text-neutral-400 text-xs pt-0.5">
+            <a href="tel:+5492645185359" class="text-neutral-200 hover:text-emerald-400 transition-colors">+54 9 264 518-5359</a>
+            <span class="mx-1.5 text-neutral-600">·</span>
+            <!--email_off--><a href="mailto:erik@erikwebsite.com" class="text-neutral-200 hover:text-emerald-400 transition-colors">erik@erikwebsite.com</a><!--/email_off-->
+          </p>
+        </div>
+        <nav aria-label="Navegación del pie de página" class="flex flex-wrap items-center justify-center sm:justify-end gap-x-6 gap-y-2.5 text-xs">
+          <a href="/" class="text-neutral-300 hover:text-white transition-colors">Inicio</a>
+          <a href="/demos/" class="text-emerald-400 hover:text-emerald-300 font-medium transition-colors">Demos</a>
+          <a href="/auditoria-seo/" class="text-neutral-300 hover:text-white transition-colors">Auditoría SEO</a>
+          <a href="/san-juan/" class="text-neutral-300 hover:text-white transition-colors">San Juan</a>
+          <a href="/blog/" class="text-neutral-300 hover:text-white transition-colors">Blog</a>
+          <a href="/terminos" class="text-neutral-400 hover:text-white transition-colors">Términos y Condiciones</a>
+        </nav>
+      </div>
+      <div class="mt-8 pt-6 border-t border-white/[0.08] flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left text-[11px] text-neutral-500">
+        <p>© 2026 erikwebsite.com · Erik Ladstatter. Todos los derechos reservados.</p>
+        <p>San Juan, Argentina • Diseñado y optimizado para celulares.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      var btns = document.querySelectorAll('#demo-filters [data-demo-cat]');
+      var cards = document.querySelectorAll('#demos-grid .demo-item');
+      btns.forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          var cat = btn.getAttribute('data-demo-cat');
+          btns.forEach(function(b) {
+            var active = b === btn;
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+            b.className = active
+              ? 'px-4 py-2 rounded-full text-xs font-semibold border transition-all cursor-pointer bg-emerald-600 text-white border-emerald-600 shadow-xs'
+              : 'px-4 py-2 rounded-full text-xs font-semibold border transition-all cursor-pointer bg-white text-neutral-700 border-black/[0.08] hover:border-emerald-400';
+          });
+          cards.forEach(function(card) {
+            var show = cat === 'all' || card.getAttribute('data-cat') === cat;
+            card.classList.toggle('hidden', !show);
+          });
+        });
+      });
+    });
+  </script>
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <!-- Filtro de Trafico Interno (Capa 1: ?soy_erik=1 / localhost / localStorage) -->
+  <script id="ew-internal-filter">
+    (function() {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik');
+        if (mode === '1') {
+          localStorage.setItem('ew_ignore_analytics', '1');
+        } else if (mode === '0') {
+          localStorage.removeItem('ew_ignore_analytics');
+        }
+        if (
+          window.location.hostname === 'localhost' ||
+          window.location.hostname === '127.0.0.1' ||
+          localStorage.getItem('ew_ignore_analytics') === '1'
+        ) {
+          window._ewIgnoreAnalytics = true;
+          window['ga-disable-G-KWD0WYVK4J'] = true;
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Analytics no bloqueante -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (!window._ewIgnoreAnalytics) {
+      gtag('js', new Date());
+      gtag('config', 'G-KWD0WYVK4J');
+    }
+    function loadThirdPartyAnalytics() {
+      if (window._analyticsLoaded || window._ewIgnoreAnalytics) return;
+      window._analyticsLoaded = true;
+      var gtm = document.createElement('script');
+      gtm.async = true;
+      gtm.src = 'https://www.googletagmanager.com/gtag/js?id=G-KWD0WYVK4J';
+      document.head.appendChild(gtm);
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i+"?ref=bwt";
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "ytkayi2nwu");
+    }
+    if ('requestIdleCallback' in window) {
+      window.requestIdleCallback(loadThirdPartyAnalytics, { timeout: 2500 });
+    } else {
+      window.addEventListener('load', function() { setTimeout(loadThirdPartyAnalytics, 1000); });
+    }
+    ['touchstart', 'scroll', 'keydown'].forEach(function(evt) {
+      window.addEventListener(evt, loadThirdPartyAnalytics, { once: true, passive: true });
+    });
+  </script>
+
+  <title>Validador de Presupuestos Web en Argentina Gratis (2026)</title>
+  <meta name="description" content="¿Te pasaron un presupuesto de página web? Cargá el monto y detectá costos ocultos, secuestro de dominio y letra chica en segundos antes de pagar la seña.">
+  <link rel="canonical" href="https://erikwebsite.com/blog/validador-presupuesto-pagina-web-argentina/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://erikwebsite.com/blog/validador-presupuesto-pagina-web-argentina/">
+  <meta property="og:title" content="Validador de Presupuestos Web en Argentina Gratis (2026)">
+  <meta property="og:description" content="¿Te pasaron un presupuesto de página web? Cargá el monto y detectá costos ocultos, secuestro de dominio y letra chica en segundos antes de pagar la seña.">
+  <meta property="og:image" content="https://erikwebsite.com/images/guia_validador_presupuesto_web.png">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Erik Website">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Validador de Presupuestos Web en Argentina Gratis (2026)">
+  <meta name="twitter:description" content="¿Te pasaron un presupuesto de página web? Cargá el monto y detectá costos ocultos, secuestro de dominio y letra chica en segundos antes de pagar la seña.">
+  <meta name="twitter:image" content="https://erikwebsite.com/images/guia_validador_presupuesto_web.png">
+  <meta property="article:published_time" content="2026-12-07T16:55:00-03:00">
+  <meta property="article:author" content="Erik Ladstatter">
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+  </noscript>
+  <link rel="stylesheet" href="/src/styles/main.css">
+
+  <!-- Schema.org: WebApplication + BlogPosting + BreadcrumbList + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://erikwebsite.com/blog/validador-presupuesto-pagina-web-argentina/#app",
+        "name": "Validador de Presupuestos de Páginas Web en Argentina",
+        "url": "https://erikwebsite.com/blog/validador-presupuesto-pagina-web-argentina/",
+        "description": "Herramienta interactiva gratuita para auditar presupuestos de páginas web de agencias o freelancers en Argentina y detectar riesgos de propiedad de dominio, sobrecostos y letra chica.",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "All",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "ARS"
+        },
+        "creator": {
+          "@type": "Person",
+          "name": "Erik Ladstatter",
+          "url": "https://erikwebsite.com/"
+        }
+      },
+      {
+        "@type": "BlogPosting",
+        "@id": "https://erikwebsite.com/blog/validador-presupuesto-pagina-web-argentina/#article",
+        "headline": "Validador de Presupuestos de Páginas Web en Argentina (Gratis)",
+        "description": "¿Te pasaron un presupuesto de página web? Cargá el monto y detectá costos ocultos, secuestro de dominio y letra chica en segundos antes de pagar la seña.",
+        "image": "https://erikwebsite.com/images/guia_validador_presupuesto_web.png",
+        "datePublished": "2026-12-07T16:55:00-03:00",
+        "dateModified": "2026-12-07T16:55:00-03:00",
+        "author": {
+          "@type": "Person",
+          "name": "Erik Ladstatter",
+          "url": "https://erikwebsite.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Erik Website",
+          "url": "https://erikwebsite.com/"
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://erikwebsite.com/blog/validador-presupuesto-pagina-web-argentina/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://erikwebsite.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog y Herramientas", "item": "https://erikwebsite.com/blog/" },
+          { "@type": "ListItem", "position": 3, "name": "Validador de Presupuestos Web AR", "item": "https://erikwebsite.com/blog/validador-presupuesto-pagina-web-argentina/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Por qué dos agencias pueden pasar presupuestos tan distintos por una misma página web?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Porque muchas veces cotizan tecnologías y alcances muy distintos. Una puede ofrecer una plantilla pesada de WordPress con estructura grande de vendedores, mientras otra cotiza código limpio a medida o un sitio multipágina con integraciones. Lo clave es comparar el costo total a 12 meses y qué queda realmente a tu nombre."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuál es la trampa más común en presupuestos de páginas web en Argentina?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Registrar el dominio .com.ar o .com a nombre de la agencia en lugar de a tu nombre, y ocultar el costo de mantenimiento mensual obligatorio o licencias de plugins pagos que vencen al año siguiente."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto es un precio razonable por una Landing Page profesional en Argentina en 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Para un sitio de una sección bien optimizado y rápido, el rango lógico va de $150.000 a $450.000 ARS según experiencia y tecnología. En Erik Website la Landing Page de 1 sección cuesta $150.000 ARS pago único (50% inicio y 50% al aprobar) más $20.000 ARS/mes de mantenimiento opcional desde el segundo mes (el primer mes es gratis)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Es normal que una web tenga mantenimiento mensual y cuánto debería costar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, es totalmente normal cuando incluye hosting veloz, certificado SSL, soporte técnico y actualizaciones mensuales de precios o fotos. Lo que conviene vigilar es que sea claro, sin permanencia forzada y acorde al tamaño del sitio (por ejemplo $20.000 ARS/mes para una Landing Page, y no abonos inflados en dólares)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué pasa si ya pagué la seña y la agencia tarda meses en entregarme la web?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Por eso es fundamental pedir el plazo en días hábiles por escrito antes de señar. Si el proveedor se atrasa sin entregar borradores navegables ni accesos, conviene exigir una fecha límite concreta o rescatar tu dominio para no perder meses de ventas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿El validador guarda los datos del presupuesto que cargo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Todo el cálculo y el diagnóstico de alertas corren 100% dentro de tu propio navegador sin enviar ni almacenar tus números en ningún servidor externo."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1143177121539028');
+    if (!window._ewIgnoreAnalytics) fbq('track', 'PageView');
+  </script>
+  <!-- Google Preferred Sources (Subscribe with Google) -->
+  <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
+</head>
+<body class="bg-[#fafafa] text-slate-900 flex flex-col min-h-screen">
+  <noscript>
+    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1143177121539028&ev=PageView&noscript=1" alt="" />
+  </noscript>
+
+  <!-- NAVBAR UNIFICADA -->
+  <header id="main-nav" class="sticky top-0 z-50 transition-all duration-300 bg-white/90 backdrop-blur-md border-b border-black/[0.06]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="/" class="font-display font-bold text-lg sm:text-xl text-neutral-900 tracking-tight flex items-center">
+        <span>Erik <span class="text-emerald-600">Website</span></span>
+      </a>
+
+      <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-6 text-[13px] font-medium text-neutral-600 tracking-tight">
+        <a href="/" class="hover:text-neutral-900 transition-colors">Inicio</a>
+        <a href="/auditoria-seo/" class="hover:text-emerald-700 transition-colors font-semibold text-emerald-600">Auditoría SEO</a>
+        <a href="/san-juan/" class="hover:text-emerald-700 transition-colors font-semibold text-neutral-600">San Juan</a>
+        <a href="/blog/" class="text-emerald-700 font-semibold border-b-2 border-emerald-600 pb-0.5">Blog</a>
+      </nav>
+
+      <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20Us%C3%A9%20tu%20validador%20de%20presupuestos%20web%20y%20quiero%20una%20segunda%20opini%C3%B3n%20sin%20cargo."
+         target="_blank"
+         rel="noopener noreferrer"
+         class="inline-flex items-center gap-2 bg-gradient-to-b from-emerald-500 to-emerald-600 shadow-[0_4px_12px_rgba(16,185,129,0.28)] hover:brightness-105 active:scale-[0.98] text-white font-semibold text-xs sm:text-sm px-4 py-2 rounded-full transition-all duration-150 cursor-pointer whitespace-nowrap">
+        <svg aria-hidden="true" class="w-4 h-4 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
+        </svg>
+        <span>Consultar por WhatsApp</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-grow py-8 sm:py-14">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <!-- BREADCRUMBS -->
+      <nav class="flex items-center gap-2 text-xs text-slate-500 mb-5 font-medium">
+        <a href="/" class="hover:text-emerald-600">Inicio</a>
+        <span>/</span>
+        <a href="/blog/" class="hover:text-emerald-600">Blog y Herramientas</a>
+        <span>/</span>
+        <span class="text-slate-800">Validador de Presupuestos Web</span>
+      </nav>
+
+      <!-- ENCABEZADO -->
+      <header class="mb-8 max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold mb-4">
+          <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+          <span>Herramienta Gratuita 2026 · Sin Registro</span>
+        </div>
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-display text-slate-900 tracking-tight leading-tight mb-4">
+          Validador de Presupuestos de Páginas Web en Argentina (Gratis)
+        </h1>
+        <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+          Con este <strong>validador de presupuestos de páginas web en Argentina</strong> cargás el precio y lo que te ofreció una agencia o freelancer para detectar en segundos costos ocultos a 12 meses, riesgo de secuestro de dominio y las preguntas exactas que conviene hacer antes de transferir la seña.
+        </p>
+      </header>
+
+      <!-- APP INTERACTIVA -->
+      <section id="bv-app" aria-label="Validador interactivo de presupuestos web" class="grid lg:grid-cols-12 gap-6 mb-12 items-start">
+        <!-- Columna Izquierda: Datos del Presupuesto -->
+        <div class="lg:col-span-6 bg-white rounded-3xl border border-slate-200 p-6 sm:p-7 shadow-xs space-y-5">
+          <h2 class="font-display font-bold text-lg text-slate-900 border-b border-slate-100 pb-3">
+            1. Cargá los datos del presupuesto que recibiste
+          </h2>
+
+          <div class="grid sm:grid-cols-3 gap-3">
+            <div class="sm:col-span-2">
+              <label for="bv-amount" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                Precio inicial (creación)
+              </label>
+              <input type="number" id="bv-amount" value="550000" min="0" step="10000"
+                     class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm font-semibold text-slate-900 focus:bg-white focus:outline-hidden focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
+            </div>
+            <div>
+              <label for="bv-currency" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                Moneda
+              </label>
+              <select id="bv-currency" class="w-full px-3 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm font-semibold text-slate-900">
+                <option value="ARS" selected>ARS ($)</option>
+                <option value="USD">USD (US$)</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="bv-usd-wrap" class="hidden">
+            <label for="bv-usd-rate" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+              Tipo de cambio dólar de referencia (ARS)
+            </label>
+            <input type="number" id="bv-usd-rate" value="1450" min="500" step="10"
+                   class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm font-semibold text-slate-900">
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div>
+              <label for="bv-project" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                Tipo de sitio web
+              </label>
+              <select id="bv-project" class="w-full px-3 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900">
+                <option value="landing" selected>Landing / Web 1 sección</option>
+                <option value="multipagina">Web Multipágina (5 a 10 págs)</option>
+                <option value="tienda">Tienda Online / E-commerce</option>
+              </select>
+            </div>
+            <div>
+              <label for="bv-tech" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                Tecnología ofrecida
+              </label>
+              <select id="bv-tech" class="w-full px-3 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900">
+                <option value="wordpress" selected>WordPress / Elementor</option>
+                <option value="wix">Wix / Squarespace / Canva</option>
+                <option value="saas">Tiendanube / Shopify</option>
+                <option value="custom">Código propio a medida</option>
+                <option value="unknown">No me aclararon</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="bv-monthly" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+              Abono / mantenimiento mensual en ARS (poné 0 si no te dijeron)
+            </label>
+            <input type="number" id="bv-monthly" value="65000" min="0" step="5000"
+                   class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm font-semibold text-slate-900 focus:bg-white focus:outline-hidden focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
+          </div>
+
+          <div>
+            <span class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2.5">
+              2. Marcá solo lo que te confirmaron POR ESCRITO:
+            </span>
+            <div class="space-y-2">
+              <label class="flex items-start gap-2.5 p-2.5 rounded-xl bg-slate-50 border border-slate-200/80 hover:border-emerald-300 cursor-pointer text-xs sm:text-sm">
+                <input type="checkbox" data-bv-check="domain_owner" class="mt-0.5 w-4 h-4 accent-emerald-600">
+                <span>El dominio (.com.ar / .com) queda registrado a MI nombre</span>
+              </label>
+              <label class="flex items-start gap-2.5 p-2.5 rounded-xl bg-slate-50 border border-slate-200/80 hover:border-emerald-300 cursor-pointer text-xs sm:text-sm">
+                <input type="checkbox" data-bv-check="no_lockin" class="mt-0.5 w-4 h-4 accent-emerald-600">
+                <span>Mantenimiento opcional sin permanencia obligatoria</span>
+              </label>
+              <label class="flex items-start gap-2.5 p-2.5 rounded-xl bg-slate-50 border border-slate-200/80 hover:border-emerald-300 cursor-pointer text-xs sm:text-sm">
+                <input type="checkbox" data-bv-check="code_ownership" class="mt-0.5 w-4 h-4 accent-emerald-600">
+                <span>Condiciones claras de propiedad / compra del código fuente</span>
+              </label>
+              <label class="flex items-start gap-2.5 p-2.5 rounded-xl bg-slate-50 border border-slate-200/80 hover:border-emerald-300 cursor-pointer text-xs sm:text-sm">
+                <input type="checkbox" data-bv-check="mobile_speed" checked class="mt-0.5 w-4 h-4 accent-emerald-600">
+                <span>Compromiso real de velocidad móvil (sin plantilla lenta)</span>
+              </label>
+              <label class="flex items-start gap-2.5 p-2.5 rounded-xl bg-slate-50 border border-slate-200/80 hover:border-emerald-300 cursor-pointer text-xs sm:text-sm">
+                <input type="checkbox" data-bv-check="analytics_pixel" class="mt-0.5 w-4 h-4 accent-emerald-600">
+                <span>Google Analytics 4 + Píxel de Meta midiendo clics a WhatsApp</span>
+              </label>
+              <label class="flex items-start gap-2.5 p-2.5 rounded-xl bg-slate-50 border border-slate-200/80 hover:border-emerald-300 cursor-pointer text-xs sm:text-sm">
+                <input type="checkbox" data-bv-check="deadline" checked class="mt-0.5 w-4 h-4 accent-emerald-600">
+                <span>Plazo exacto de entrega y rondas de cambios por escrito</span>
+              </label>
+              <label class="flex items-start gap-2.5 p-2.5 rounded-xl bg-slate-50 border border-slate-200/80 hover:border-emerald-300 cursor-pointer text-xs sm:text-sm">
+                <input type="checkbox" data-bv-check="google_maps" class="mt-0.5 w-4 h-4 accent-emerald-600">
+                <span>SEO básico + conexión con mi ficha de Google Maps</span>
+              </label>
+              <label class="flex items-start gap-2.5 p-2.5 rounded-xl bg-slate-50 border border-slate-200/80 hover:border-emerald-300 cursor-pointer text-xs sm:text-sm">
+                <input type="checkbox" data-bv-check="zero_commission" checked class="mt-0.5 w-4 h-4 accent-emerald-600">
+                <span>0% de comisión por venta ni cargos en dólares ocultos</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Dictamen en Vivo -->
+        <div class="lg:col-span-6 bg-slate-900 text-white rounded-3xl border border-emerald-500/30 p-6 sm:p-7 shadow-xl space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-white/10">
+            <span id="bv-verdict-badge" class="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider border bg-rose-500/20 text-rose-300 border-rose-500/40">
+              Alerta: Riesgo Alto o Letra Chica
+            </span>
+            <div class="text-right">
+              <span class="block text-[10px] uppercase tracking-wider text-slate-400">Transparencia</span>
+              <span id="bv-score" class="font-display font-extrabold text-xl text-white tabular-nums">31 / 100</span>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div class="p-4 rounded-2xl bg-white/[0.04] border border-white/[0.08]">
+              <span class="block text-[11px] uppercase tracking-wider text-slate-400 mb-1">Costo real a 12 meses</span>
+              <div id="bv-year1-total" class="font-display font-extrabold text-2xl text-white tabular-nums">$1.330.000 ARS</div>
+              <span class="text-[11px] text-slate-400">Creación + 12 meses de abono</span>
+            </div>
+            <div class="p-4 rounded-2xl bg-emerald-950/60 border border-emerald-500/30">
+              <span class="block text-[11px] uppercase tracking-wider text-emerald-400 mb-1">Referencia Erik Website</span>
+              <div class="font-display font-extrabold text-2xl text-emerald-300 tabular-nums">$150.000 + $20k/m</div>
+              <span class="text-[11px] text-emerald-200/80">1° mes gratis · Landing 1 sección</span>
+            </div>
+          </div>
+
+          <p id="bv-diff-box" class="text-xs text-slate-300 leading-relaxed p-3.5 rounded-2xl bg-white/[0.03] border border-white/[0.06]"></p>
+
+          <div>
+            <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300 mb-2.5">
+              Alertas y puntos a vigilar en este presupuesto:
+            </h3>
+            <ul id="bv-flags-list" class="space-y-2 max-h-64 overflow-y-auto pr-1"></ul>
+          </div>
+
+          <div class="pt-3 border-t border-white/10 space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <label for="bv-questions-text" class="text-xs font-bold uppercase tracking-wider text-emerald-400">
+                Mensaje listo para mandarles antes de señar:
+              </label>
+              <button type="button" id="bv-copy-questions" class="px-3 py-1 rounded-full bg-white/10 hover:bg-white/20 text-white text-[11px] font-semibold transition-colors cursor-pointer">
+                Copiar preguntas
+              </button>
+            </div>
+            <textarea id="bv-questions-text" rows="5" readonly class="w-full p-3 rounded-xl bg-black/40 border border-white/10 text-xs text-slate-200 leading-relaxed resize-none"></textarea>
+          </div>
+
+          <a id="bv-wa-cta"
+             href="https://wa.me/5492645185359?text=Hola%20Erik!%20Us%C3%A9%20tu%20validador%20de%20presupuestos%20web%20y%20quiero%20una%20segunda%20opini%C3%B3n%20sin%20cargo."
+             target="_blank" rel="noopener noreferrer"
+             class="w-full inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm px-6 py-3.5 rounded-full transition-all shadow-lg">
+            <span>Pedir Segunda Opinión Gratis por WhatsApp</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ARTÍCULO EDITORIAL DE SOPORTE -->
+      <article class="max-w-3xl mx-auto space-y-8 text-slate-700 leading-relaxed">
+        <figure class="rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-xs">
+          <img src="/images/guia_validador_presupuesto_web.png"
+               alt="Validador gratuito de presupuestos de páginas web en Argentina para detectar costos ocultos y letra chica"
+               width="1200" height="675" loading="eager" fetchpriority="high" decoding="async"
+               class="w-full h-auto object-cover">
+          <figcaption class="px-4 py-3 text-xs text-slate-500 bg-slate-50 border-t border-slate-100 text-center">
+            Comparar el costo total a 12 meses y la titularidad del dominio evita sorpresas después de transferir la seña.
+          </figcaption>
+        </figure>
+
+        <section class="space-y-4">
+          <h2 class="text-2xl sm:text-3xl font-extrabold font-display text-slate-900">
+            Las 4 trampas más frecuentes en presupuestos de páginas web en Argentina
+          </h2>
+          <p>
+            Cuando pedís cotizaciones para armar la web de tu negocio, mirar solo el número grande de creación engaña. Muchas propuestas baratas al principio esconden costos recurrentes en dólares, y muchas propuestas caras cobran por una plantilla genérica que después nadie mantiene. Revisá siempre estos cuatro puntos (y profundizá en nuestra guía de <a href="/blog/presupuesto-diseno-web-argentina/" class="text-emerald-700 font-semibold underline">qué debe incluir un presupuesto de diseño web en Argentina</a>):
+          </p>
+          <ul class="list-disc pl-6 space-y-2 text-sm sm:text-base">
+            <li><strong>Secuestro del dominio:</strong> algunas agencias compran tu <code>.com.ar</code> o <code>.com</code> a su propio nombre. Si el día de mañana querés cambiar de proveedor, te traban la transferencia o te cobran una fortuna para liberarlo.</li>
+            <li><strong>Mantenimiento inflado o con permanencia:</strong> pagar un abono mensual razonable por hosting rápido, SSL y cambios es normal, pero nunca firmes ataduras de 12 meses ni abonos en dólares sin detalle claro de qué incluyen.</li>
+            <li><strong>Webs sin medición ni Google Maps:</strong> entregar una página sin Google Analytics 4, sin Píxel de Meta y sin conectar tu ficha de Google Maps te deja a ciegas sobre qué trae consultas.</li>
+            <li><strong>Plantillas lentas en 4G:</strong> un WordPress lleno de plugins o un sitio en Wix tarda entre 4 y 6 segundos en abrir en el celular, expulsando a potenciales clientes antes de que vean tu botón de WhatsApp.</li>
+          </ul>
+        </section>
+
+        <section class="space-y-4">
+          <h2 class="text-2xl sm:text-3xl font-extrabold font-display text-slate-900">
+            Cómo trabajamos la transparencia en Erik Website
+          </h2>
+          <p>
+            Para que tengas una referencia real y sin letra chica al comparar: nuestra <strong>Landing Page o web de 1 sección cuesta $150.000 ARS pago único</strong> (50% al iniciar y 50% recién cuando revisás y aprobás la web, entregada en 3 a 5 días hábiles con hasta 2 rondas de cambios).
+          </p>
+          <p>
+            A partir del segundo mes tenés un <strong>mantenimiento opcional de $20.000 ARS/mes</strong> (el primer mes es 100% gratis) que incluye hosting ultrarrápido, certificado SSL, soporte directo por WhatsApp y hasta 3 cambios mensuales. Si en algún momento preferís comprar el código fuente completo y gestionarla por tu cuenta, podés hacerlo por el equivalente a 10 mensualidades ($200.000 ARS). Y si necesitás un sitio multipágina, catálogo grande o funciones a medida, lo cotizamos aparte con el alcance detallado por escrito.
+          </p>
+          <p class="text-sm">
+            <strong>Recursos útiles relacionados:</strong> <a href="/blog/cuanto-cuesta-una-pagina-web-argentina/" class="text-emerald-700 font-semibold underline">cuánto cuesta una página web en Argentina</a>, <a href="/blog/calculadora-comisiones-tiendanube-shopify-argentina/" class="text-emerald-700 font-semibold underline">calculadora de comisiones Tiendanube vs. Shopify</a> y <a href="/demos/" class="text-emerald-700 font-semibold underline">nuestras 15 demos interactivas en vivo</a>.
+          </p>
+        </section>
+
+        <!-- PREGUNTAS FRECUENTES (6/6 PARIDAD EXACTA) -->
+        <section class="pt-6 border-t border-slate-200">
+          <h2 class="text-2xl sm:text-3xl font-extrabold font-display text-slate-900 mb-6">
+            Preguntas frecuentes sobre presupuestos de diseño web
+          </h2>
+          <div class="space-y-3">
+            <details name="faq-accordion" class="group bg-white border border-slate-200 rounded-2xl p-5 open:border-emerald-400">
+              <summary class="flex justify-between items-center cursor-pointer font-semibold text-slate-900 list-none group-open:text-emerald-700">
+                <span>¿Por qué dos agencias pueden pasar presupuestos tan distintos por una misma página web?</span>
+                <span class="transition group-open:rotate-180 text-emerald-700 font-bold">▾</span>
+              </summary>
+              <p class="mt-3 text-sm text-slate-600 leading-relaxed">Porque muchas veces cotizan tecnologías y alcances muy distintos. Una puede ofrecer una plantilla pesada de WordPress con estructura grande de vendedores, mientras otra cotiza código limpio a medida o un sitio multipágina con integraciones. Lo clave es comparar el costo total a 12 meses y qué queda realmente a tu nombre.</p>
+            </details>
+            <details name="faq-accordion" class="group bg-white border border-slate-200 rounded-2xl p-5 open:border-emerald-400">
+              <summary class="flex justify-between items-center cursor-pointer font-semibold text-slate-900 list-none group-open:text-emerald-700">
+                <span>¿Cuál es la trampa más común en presupuestos de páginas web en Argentina?</span>
+                <span class="transition group-open:rotate-180 text-emerald-700 font-bold">▾</span>
+              </summary>
+              <p class="mt-3 text-sm text-slate-600 leading-relaxed">Registrar el dominio .com.ar o .com a nombre de la agencia en lugar de a tu nombre, y ocultar el costo de mantenimiento mensual obligatorio o licencias de plugins pagos que vencen al año siguiente.</p>
+            </details>
+            <details name="faq-accordion" class="group bg-white border border-slate-200 rounded-2xl p-5 open:border-emerald-400">
+              <summary class="flex justify-between items-center cursor-pointer font-semibold text-slate-900 list-none group-open:text-emerald-700">
+                <span>¿Cuánto es un precio razonable por una Landing Page profesional en Argentina en 2026?</span>
+                <span class="transition group-open:rotate-180 text-emerald-700 font-bold">▾</span>
+              </summary>
+              <p class="mt-3 text-sm text-slate-600 leading-relaxed">Para un sitio de una sección bien optimizado y rápido, el rango lógico va de $150.000 a $450.000 ARS según experiencia y tecnología. En Erik Website la Landing Page de 1 sección cuesta $150.000 ARS pago único (50% inicio y 50% al aprobar) más $20.000 ARS/mes de mantenimiento opcional desde el segundo mes (el primer mes es gratis).</p>
+            </details>
+            <details name="faq-accordion" class="group bg-white border border-slate-200 rounded-2xl p-5 open:border-emerald-400">
+              <summary class="flex justify-between items-center cursor-pointer font-semibold text-slate-900 list-none group-open:text-emerald-700">
+                <span>¿Es normal que una web tenga mantenimiento mensual y cuánto debería costar?</span>
+                <span class="transition group-open:rotate-180 text-emerald-700 font-bold">▾</span>
+              </summary>
+              <p class="mt-3 text-sm text-slate-600 leading-relaxed">Sí, es totalmente normal cuando incluye hosting veloz, certificado SSL, soporte técnico y actualizaciones mensuales de precios o fotos. Lo que conviene vigilar es que sea claro, sin permanencia forzada y acorde al tamaño del sitio (por ejemplo $20.000 ARS/mes para una Landing Page, y no abonos inflados en dólares).</p>
+            </details>
+            <details name="faq-accordion" class="group bg-white border border-slate-200 rounded-2xl p-5 open:border-emerald-400">
+              <summary class="flex justify-between items-center cursor-pointer font-semibold text-slate-900 list-none group-open:text-emerald-700">
+                <span>¿Qué pasa si ya pagué la seña y la agencia tarda meses en entregarme la web?</span>
+                <span class="transition group-open:rotate-180 text-emerald-700 font-bold">▾</span>
+              </summary>
+              <p class="mt-3 text-sm text-slate-600 leading-relaxed">Por eso es fundamental pedir el plazo en días hábiles por escrito antes de señar. Si el proveedor se atrasa sin entregar borradores navegables ni accesos, conviene exigir una fecha límite concreta o rescatar tu dominio para no perder meses de ventas.</p>
+            </details>
+            <details name="faq-accordion" class="group bg-white border border-slate-200 rounded-2xl p-5 open:border-emerald-400">
+              <summary class="flex justify-between items-center cursor-pointer font-semibold text-slate-900 list-none group-open:text-emerald-700">
+                <span>¿El validador guarda los datos del presupuesto que cargo?</span>
+                <span class="transition group-open:rotate-180 text-emerald-700 font-bold">▾</span>
+              </summary>
+              <p class="mt-3 text-sm text-slate-600 leading-relaxed">No. Todo el cálculo y el diagnóstico de alertas corren 100% dentro de tu propio navegador sin enviar ni almacenar tus números en ningún servidor externo.</p>
+            </details>
+          </div>
+        </section>
+
+        <!-- Modulo Google Preferred Source (Fuente Preferida en Google) -->
+        <div class="mt-12 p-6 sm:p-7 rounded-3xl bg-neutral-50/80 border border-black/[0.06] shadow-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 not-prose">
+          <div class="flex items-start sm:items-center gap-4">
+            <div class="w-10 h-10 rounded-2xl bg-white border border-black/[0.08] shadow-2xs flex items-center justify-center flex-shrink-0">
+              <svg aria-hidden="true" class="w-5 h-5" viewBox="0 0 24 24">
+                <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+                <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+                <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/>
+                <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 text-[10px] font-bold uppercase tracking-wider mb-1 border border-emerald-100/80">
+                Google Search &amp; AI Overviews
+              </div>
+              <h4 class="font-bold text-sm sm:text-base text-neutral-900 tracking-tight">¿Te resultó útil esta herramienta de erikwebsite.com?</h4>
+              <p class="text-xs text-neutral-500 leading-relaxed max-w-xl">
+                Agreganos como <strong>fuente preferida</strong> en Google para que nuestras herramientas y guías de diseño web y SEO aparezcan prioritarias en tus búsquedas y respuestas de IA.
+              </p>
+            </div>
+          </div>
+          <div class="flex-shrink-0 w-full sm:w-auto flex justify-start sm:justify-end">
+            <div google-add-preferred-source-btn data-theme="light" data-lang="es"></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- FOOTER UNIFICADO -->
+  <footer class="bg-[#161617] text-neutral-400 py-10 border-t border-white/[0.08] text-xs overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-5 text-center sm:text-left">
+        <div class="space-y-1">
+          <a href="/" class="font-display font-semibold text-white tracking-tight text-sm hover:text-emerald-400 transition-colors">
+            erikwebsite.com
+          </a>
+          <p class="text-neutral-400 text-xs">
+            Diseño web a medida y consultoría SEO técnica en Argentina.
+          </p>
+          <p class="text-neutral-400 text-xs pt-0.5">
+            <a href="tel:+5492645185359" class="text-neutral-200 hover:text-emerald-400 transition-colors">+54 9 264 518-5359</a>
+            <span class="mx-1.5 text-neutral-600">·</span>
+            <!--email_off--><a href="mailto:erik@erikwebsite.com" class="text-neutral-200 hover:text-emerald-400 transition-colors">erik@erikwebsite.com</a><!--/email_off-->
+          </p>
+        </div>
+        <nav aria-label="Navegación del pie de página" class="flex flex-wrap items-center justify-center sm:justify-end gap-x-6 gap-y-2.5 text-xs">
+          <a href="/" class="text-neutral-300 hover:text-white transition-colors">Inicio</a>
+          <a href="/demos/" class="text-neutral-300 hover:text-white transition-colors">Demos</a>
+          <a href="/auditoria-seo/" class="text-emerald-400 hover:text-emerald-300 font-medium transition-colors">Auditoría SEO</a>
+          <a href="/san-juan/" class="text-neutral-300 hover:text-white transition-colors">San Juan</a>
+          <a href="/blog/" class="text-neutral-300 hover:text-white transition-colors">Blog</a>
+          <a href="/terminos" class="text-neutral-400 hover:text-white transition-colors">Términos y Condiciones</a>
+        </nav>
+      </div>
+      <div class="mt-8 pt-6 border-t border-white/[0.08] flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left text-[11px] text-neutral-500">
+        <p>© 2026 erikwebsite.com · Erik Ladstatter. Todos los derechos reservados.</p>
+        <p>San Juan, Argentina • Diseñado y optimizado para celulares.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+  <script type="module" src="/src/js/budget-validator-tool.js"></script>
+</body>
+</html>

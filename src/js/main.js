@@ -2,8 +2,16 @@ import { initWhatsAppButtons } from './whatsapp.js';
 import { initAccordion } from './accordion.js';
 import { initScrollTop } from './scroll-top.js';
 import { initCookieBanner } from './cookies.js';
+import { initMobileNav } from './mobile-nav.js';
 
 document.addEventListener('DOMContentLoaded', () => {
+  // 0. Inicializar menú móvil accesible en #main-nav
+  try {
+    initMobileNav();
+  } catch (err) {
+    console.warn('Error al inicializar menú móvil:', err);
+  }
+
   // 1. Inicializar botones de WhatsApp (Prioridad máxima de negocio)
   try {
     initWhatsAppButtons('5492645185359');

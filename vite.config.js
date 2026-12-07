@@ -276,6 +276,8 @@ export default defineConfig({
         blog_por_que_web_empresa_no_genera_consultas_seo: resolve(__dirname, 'blog/por-que-web-empresa-no-genera-consultas-seo/index.html'),
         blog_generador_link_resenas_google_maps_gratis: resolve(__dirname, 'blog/generador-link-resenas-google-maps-gratis/index.html'),
         blog_calculadora_comisiones_tiendanube_shopify_argentina: resolve(__dirname, 'blog/calculadora-comisiones-tiendanube-shopify-argentina/index.html'),
+        blog_validador_presupuesto_pagina_web_argentina: resolve(__dirname, 'blog/validador-presupuesto-pagina-web-argentina/index.html'),
+        demos_index: resolve(__dirname, 'demos/index.html'),
         // Propuestas privadas a clientes (noindex)
         propuestas_template: resolve(__dirname, 'propuestas/template/index.html'),
         propuestas_segu24: resolve(__dirname, 'propuestas/segu24/index.html'),
