@@ -1,6 +1,6 @@
-# GEMINI.md — Contexto Automático para Gemini CLI (`erikwebsite.com`)
+# GEMINI.md — Contexto Automático del Proyecto (`erikwebsite.com`)
 
-Este archivo se carga automáticamente cada vez que ejecutás `gemini` dentro de `c:\Users\erikl\Downloads\WebErik`.
+Este archivo se carga automáticamente en **Antigravity (plan gratuito o pago)** dentro de `c:\Users\erikl\Downloads\WebErik` para mantener todas las reglas sin gastar tokens explicando el contexto.
 
 ## 1. Proyecto e Identidad
 - **Sitio:** `https://erikwebsite.com` — Diseño Web de Alto Impacto y Consultoría SEO Técnica (AEO/GEO).

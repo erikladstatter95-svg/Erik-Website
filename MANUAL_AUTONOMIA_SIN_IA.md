@@ -149,16 +149,16 @@ Confirmá con "Listo para trabajar en erikwebsite.com" y esperá mi primera inst
 
 ## 7. Cómo Crear una Página Web para un Cliente o Propuesta a $0 (Sin Usar Recursos de tu PC)
 
-Ya tenés instalado **`@google/gemini-cli`** en tu computadora. **No corre ninguna IA en tu PC:** todo procesa en la nube de Google con tu cuenta gratuita (hasta ~1.000 pedidos diarios gratis) y consume menos RAM que una pestaña de Chrome.
+> **Buena noticia verificada (Dic 2026):** Cuando vence tu plan pago de Antigravity el 09/12, **no perdés acceso**: tu cuenta pasa automáticamente al **Plan Gratuito de Antigravity ($0/mes)** con una cuota base que se renueva cada semana (y lee automáticamente `GEMINI.md`). *(Nota: Google retiró el login personal gratuito del viejo `gemini-cli`, así que no hace falta usarlo.)*
 
-### A. Cómo usar `Gemini CLI` por primera vez (1 minuto)
-1. Abrí PowerShell en la carpeta del proyecto (por ejemplo `cd c:\Users\erikl\Downloads\WebErik` o la carpeta de un cliente nuevo).
-2. Escribí:
-   ```powershell
-   gemini
-   ```
-3. La primera vez te pide elegir tema y **"Login with Google"**: se abre el navegador, iniciás sesión con tu Gmail y listo.
-4. En `WebErik`, Gemini CLI lee automáticamente `GEMINI.md` con todas tus reglas sin que tengas que pegar nada.
+### A. Tu Estrategia $0 de 2 Capas (100% en la nube, cero carga en tu PC)
+1. **Capa 1 — Antigravity Plan Gratuito ($0/mes, cuota semanal):**
+   - Usá siempre **`scratch/panel_erik.py`** (Opciones `[1]` a `[10]`) para todo lo mecánico a **0 tokens** (clonar demos, limpiar píxeles, comprimir imágenes, validar higiene/enlaces, auditar prospectos, indexar en Google/Bing y compilar).
+   - Guardá tu cuota gratuita semanal de Antigravity exclusivamente para adaptar el HTML/copy de clientes que ya contrataron o hacer ediciones puntuales.
+2. **Capa 2 — Respaldo gratuito cuando se agote la cuota semanal de Antigravity:**
+   - **Google AI Studio (`aistudio.google.com`, $0 web):** Subís el `index.html` que clonó la Opción `[10]` + los datos del cliente y te devuelve el archivo completo adaptado en 1 solo paso.
+   - **VS Code + GitHub Copilot Free ($0 nube):** Ediciones rápidas directo en tu carpeta local sin consumo de GPU/RAM.
+   - **Gemini / ChatGPT / Claude Free (web):** Usando el **Prompt Maestro Portable** de la Sección 6.
 
 ### B. Crear una Propuesta Privada o una Web Definitiva de Cliente en 5 Pasos
 1. Abrí `scratch\abrir_panel_erik.bat` y elegí **Opción `[10]` (Clonador de Demo -> Cliente o Propuesta)**:
@@ -170,7 +170,7 @@ Ya tenés instalado **`@google/gemini-cli`** en tu computadora. **No corre ningu
    npm install
    ```
 3. Comprimí las fotos que te mandó el cliente a `< 450 KB` (usando **Opción `[8]`** de `panel_erik.py` o `squoosh.app` gratis) y guardalas en `public/images/` del proyecto del cliente.
-4. Escribí `gemini` dentro de la carpeta del cliente y pegá los datos de los 3 audios del cliente con este prompt:
+4. Abrí la carpeta del cliente en **Antigravity Free** (o subí su `index.html` a **Google AI Studio `aistudio.google.com`**) y pegá los datos de los 3 audios del cliente con este prompt:
    ```text
    Adaptá el sitio de esta carpeta usando los datos reales del cliente que te pego abajo (respetando el archivo GEMINI.md de esta carpeta):
    - Negocio: [Nombre]
