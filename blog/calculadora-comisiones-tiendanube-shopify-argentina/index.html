@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <!-- Filtro de Trafico Interno (Capa 1: ?soy_erik=1 / localhost / localStorage) -->
+  <script id="ew-internal-filter">
+    (function() {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik');
+        if (mode === '1') {
+          localStorage.setItem('ew_ignore_analytics', '1');
+        } else if (mode === '0') {
+          localStorage.removeItem('ew_ignore_analytics');
+        }
+        if (
+          window.location.hostname === 'localhost' ||
+          window.location.hostname === '127.0.0.1' ||
+          localStorage.getItem('ew_ignore_analytics') === '1'
+        ) {
+          window._ewIgnoreAnalytics = true;
+          window['ga-disable-G-KWD0WYVK4J'] = true;
+        }
+        if (mode === '1' || mode === '0') {
+          window.addEventListener('DOMContentLoaded', function() {
+            var b = document.createElement('div');
+            b.style.cssText = 'position:fixed;bottom:20px;left:20px;z-index:99999;background:#0f172a;color:#10b981;border:1px solid #10b981;padding:12px 18px;border-radius:10px;font-family:sans-serif;font-size:13px;font-weight:600;box-shadow:0 10px 25px rgba(0,0,0,0.5);';
+            b.textContent = mode === '1'
+              ? 'Filtro Interno Activado: Tus visitas y clics en este navegador ya NO cuentan en GA4 ni Meta Pixel.'
+              : 'Filtro Interno Desactivado: Este navegador vuelve a enviar datos a GA4.';
+            document.body.appendChild(b);
+            setTimeout(function() { b.remove(); }, 6000);
+          });
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Analytics no bloqueante -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (!window._ewIgnoreAnalytics) {
+      gtag('js', new Date());
+      gtag('config', 'G-KWD0WYVK4J');
+    }
+    function loadThirdPartyAnalytics() {
+      if (window._analyticsLoaded || window._ewIgnoreAnalytics) return;
+      window._analyticsLoaded = true;
+      var gtm = document.createElement('script');
+      gtm.async = true;
+      gtm.src = 'https://www.googletagmanager.com/gtag/js?id=G-KWD0WYVK4J';
+      document.head.appendChild(gtm);
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i+"?ref=bwt";
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "ytkayi2nwu");
+    }
+    if ('requestIdleCallback' in window) {
+      window.requestIdleCallback(loadThirdPartyAnalytics, { timeout: 2500 });
+    } else {
+      window.addEventListener('load', function() { setTimeout(loadThirdPartyAnalytics, 1000); });
+    }
+    ['touchstart', 'scroll', 'keydown'].forEach(function(evt) {
+      window.addEventListener(evt, loadThirdPartyAnalytics, { once: true, passive: true });
+    });
+  </script>
+
+  <title>Calculadora de Comisiones: Tiendanube vs. Shopify AR 2026</title>
+  <meta name="description" content="Calculá gratis cuánto pagás por mes y por año en Tiendanube, Shopify en dólares y Mercado Pago frente a una página web o catálogo propio sin comisiones.">
+  <link rel="canonical" href="https://erikwebsite.com/blog/calculadora-comisiones-tiendanube-shopify-argentina/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://erikwebsite.com/blog/calculadora-comisiones-tiendanube-shopify-argentina/">
+  <meta property="og:title" content="Calculadora de Comisiones: Tiendanube vs. Shopify AR 2026">
+  <meta property="og:description" content="Calculá gratis cuánto pagás por mes y por año en Tiendanube, Shopify en dólares y Mercado Pago frente a una página web o catálogo propio sin comisiones.">
+  <meta property="og:image" content="https://erikwebsite.com/images/guia_calculadora_comisiones_ecommerce.png">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Erik Website">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Calculadora de Comisiones: Tiendanube vs. Shopify AR 2026">
+  <meta name="twitter:description" content="Calculá gratis cuánto pagás por mes y por año en Tiendanube, Shopify en dólares y Mercado Pago frente a una página web o catálogo propio sin comisiones.">
+  <meta name="twitter:image" content="https://erikwebsite.com/images/guia_calculadora_comisiones_ecommerce.png">
+  <meta property="article:published_time" content="2026-12-07T10:20:00-03:00">
+  <meta property="article:author" content="Erik Ladstatter">
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+  </noscript>
+  <link rel="stylesheet" href="/src/styles/main.css">
+
+  <!-- Schema.org: WebApplication + BlogPosting + BreadcrumbList + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://erikwebsite.com/blog/calculadora-comisiones-tiendanube-shopify-argentina/#app",
+        "name": "Calculadora de Comisiones Tiendanube vs. Shopify vs. Web Propia Argentina",
+        "url": "https://erikwebsite.com/blog/calculadora-comisiones-tiendanube-shopify-argentina/",
+        "description": "Calculadora interactiva gratuita para comercios argentinos: estima el gasto mensual y anual en abonos y comisiones de Shopify en dólares, Tiendanube y Mercado Pago frente a una web propia sin comisiones por venta.",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "All",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "ARS"
+        },
+        "creator": {
+          "@type": "Person",
+          "name": "Erik Ladstatter",
+          "url": "https://erikwebsite.com/"
+        }
+      },
+      {
+        "@type": "BlogPosting",
+        "@id": "https://erikwebsite.com/blog/calculadora-comisiones-tiendanube-shopify-argentina/#article",
+        "headline": "Calculadora de comisiones: Tiendanube vs. Shopify vs. web propia",
+        "description": "Calculá gratis cuánto pagás por mes y por año en Tiendanube, Shopify en dólares y Mercado Pago frente a una página web o catálogo propio sin comisiones.",
+        "url": "https://erikwebsite.com/blog/calculadora-comisiones-tiendanube-shopify-argentina/",
+        "datePublished": "2026-12-07T10:20:00-03:00",
+        "dateModified": "2026-12-07T10:20:00-03:00",
+        "author": {
+          "@type": "Person",
+          "name": "Erik Ladstatter",
+          "url": "https://erikwebsite.com/"
+        },
+        "publisher": {
+          "@type": "ProfessionalService",
+          "name": "Erik Website",
+          "url": "https://erikwebsite.com/"
+        },
+        "image": "https://erikwebsite.com/images/guia_calculadora_comisiones_ecommerce.png",
+        "mainEntityOfPage": "https://erikwebsite.com/blog/calculadora-comisiones-tiendanube-shopify-argentina/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://erikwebsite.com/blog/calculadora-comisiones-tiendanube-shopify-argentina/#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://erikwebsite.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog y Herramientas", "item": "https://erikwebsite.com/blog/" },
+          { "@type": "ListItem", "position": 3, "name": "Calculadora de Comisiones E-commerce", "item": "https://erikwebsite.com/blog/calculadora-comisiones-tiendanube-shopify-argentina/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://erikwebsite.com/blog/calculadora-comisiones-tiendanube-shopify-argentina/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Por qué Shopify cobra un 2% adicional por venta en Argentina?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Shopify Payments no opera en Argentina. Cuando conectás una pasarela externa como Mercado Pago, Payway o Mobbex en el plan Basic, Shopify aplica una comisión extra del 2% en dólares sobre el total de cada orden, que se suma a la comisión propia de Mercado Pago."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué comisión por venta cobra Tiendanube en Argentina en 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Depende del plan y del medio de pago: en los planes iniciales suele aplicar entre 1% y 2% por transacción si usás pasarelas externas como Mercado Pago (bajando a 0,5% en planes más altos), además del abono mensual fijo y los costos de la pasarela."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Puedo ajustar el tipo de cambio del dólar en la calculadora?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. El campo Cotización Dólar es editable en tiempo real para que ingreses el dólar MEP o dólar tarjeta exacto del día en tu banco y obtengas el costo anual real en pesos argentinos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuándo conviene pagar Tiendanube o Shopify y cuándo conviene una web propia?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tiendanube o Shopify convienen si manejás cientos de productos con control automático de stock y envíos masivos integrados. Si vendés servicios, pedidos mayoristas, combos, muebles, alquileres o un catálogo consultivo cerrado por WhatsApp y transferencia, una web propia te ahorra cientos de miles de pesos al año en comisiones."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué incluye una página web o catálogo propio por $150.000 ARS en Erik Website?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Incluye diseño de una sección estilo demo (o cotizador interactivo de ítems predefinidos como nuestra demo de vajilla), carga sub-1 segundo en celulares, botones directos a WhatsApp, dominio y optimización de Google Maps en 3 a 5 días hábiles, con 0% de comisión por venta para siempre."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué pasa si necesito una tienda grande con carrito y decenas de categorías?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Para tiendas multi-producto autoadministrables o catálogos extensos a medida (como 3dmon.shop o plataformas multipágina), cotizamos el desarrollo según volumen de catálogo para que sigas siendo dueño del código y evites comisiones porcentuales sobre tus ventas."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1143177121539028');
+    if (!window._ewIgnoreAnalytics) fbq('track', 'PageView');
+  </script>
+  <!-- Google Preferred Sources (Subscribe with Google) -->
+  <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
+</head>
+<body class="bg-[#fafafa] text-slate-900 flex flex-col min-h-screen">
+  <noscript>
+    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1143177121539028&ev=PageView&noscript=1" alt="" />
+  </noscript>
+
+  <!-- NAVBAR -->
+  <header id="main-nav" class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-18 flex items-center justify-between py-3.5">
+      <a href="/" class="font-display font-extrabold text-lg sm:text-xl text-slate-900 tracking-tight flex items-center">
+        <span>Erik <span class="text-emerald-600">Website</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-[13px] font-medium text-slate-600 tracking-tight">
+        <a href="/" class="hover:text-slate-900 transition-colors">Inicio</a>
+        <a href="/auditoria-seo/" class="hover:text-emerald-700 transition-colors font-semibold text-emerald-600">Auditoría SEO</a>
+        <a href="/san-juan/" class="hover:text-emerald-700 transition-colors font-semibold text-slate-600">San Juan</a>
+        <a href="/blog/" class="text-emerald-700 font-semibold border-b-2 border-emerald-600 pb-0.5">Blog</a>
+      </nav>
+      <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20Us%C3%A9%20la%20calculadora%20de%20Tiendanube%20vs%20Shopify%20y%20quiero%20consultar%20por%20una%20web%20propia%20sin%20comisiones."
+         target="_blank" rel="noopener noreferrer"
+         class="inline-flex items-center gap-1.5 sm:gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs sm:text-sm px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-xl shadow-xs transition-all cursor-pointer">
+        <span>Consultar por WhatsApp</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-grow py-8 sm:py-14">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <!-- BREADCRUMBS -->
+      <nav class="flex items-center gap-2 text-xs text-slate-500 mb-5 font-medium">
+        <a href="/" class="hover:text-emerald-600">Inicio</a>
+        <span>/</span>
+        <a href="/blog/" class="hover:text-emerald-600">Blog y Herramientas</a>
+        <span>/</span>
+        <span class="text-slate-800">Calculadora de Comisiones E-commerce</span>
+      </nav>
+
+      <!-- ENCABEZADO -->
+      <header class="mb-8">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold mb-3">
+          <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+          <span>Simulador Gratuito Argentina 2026 • Cuentas Claras en Pesos</span>
+        </div>
+        <h1 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold font-display text-slate-900 tracking-tight leading-tight mb-3">
+          Calculadora de comisiones: Tiendanube vs. Shopify vs. web propia
+        </h1>
+        <p class="text-slate-600 text-sm sm:text-base max-w-3xl leading-relaxed">
+          Ingresá tu facturación mensual en pesos y descubrí en segundos cuánto se llevan los abonos en dólares, las comisiones por venta y las apps frente a tener tu propia web o catálogo directo a WhatsApp.
+        </p>
+      </header>
+
+      <!-- CALCULADORA INTERACTIVA -->
+      <section aria-label="Calculadora interactiva de comisiones e-commerce Argentina" class="bg-white rounded-3xl border border-slate-200/90 shadow-md p-5 sm:p-8 mb-12">
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <!-- INPUTS (5 COLS) -->
+          <div class="lg:col-span-5 space-y-5">
+            <div>
+              <div class="flex items-center justify-between mb-1.5">
+                <label for="ec-monthly-rev" class="text-xs font-bold uppercase tracking-wider text-slate-700">
+                  1. Facturación mensual (ARS)
+                </label>
+                <span class="text-[11px] text-slate-500">Ticket prom.: <strong id="ec-avg-ticket" class="text-slate-900">$50.000</strong></span>
+              </div>
+              <input type="number" id="ec-monthly-rev" value="3500000" min="100000" step="100000"
+                     class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 font-bold text-base tabular-nums focus:outline-hidden focus:ring-2 focus:ring-emerald-500 focus:bg-white">
+              <input type="range" id="ec-monthly-rev-range" min="300000" max="20000000" step="100000" value="3500000"
+                     aria-label="Deslizador de facturación mensual" class="w-full mt-2 accent-emerald-600 cursor-pointer">
+              <div class="flex flex-wrap gap-1.5 mt-2">
+                <button type="button" data-ec-rev="1000000" class="text-[11px] font-semibold px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-emerald-50 hover:text-emerald-800 border border-slate-200 cursor-pointer">$1M /mes</button>
+                <button type="button" data-ec-rev="3500000" class="text-[11px] font-semibold px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-emerald-50 hover:text-emerald-800 border border-slate-200 cursor-pointer">$3,5M /mes</button>
+                <button type="button" data-ec-rev="8000000" class="text-[11px] font-semibold px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-emerald-50 hover:text-emerald-800 border border-slate-200 cursor-pointer">$8M /mes</button>
+                <button type="button" data-ec-rev="15000000" class="text-[11px] font-semibold px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-emerald-50 hover:text-emerald-800 border border-slate-200 cursor-pointer">$15M /mes</button>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label for="ec-monthly-orders" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                  Pedidos / mes
+                </label>
+                <input type="number" id="ec-monthly-orders" value="70" min="1"
+                       class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 font-semibold text-sm tabular-nums focus:outline-hidden focus:ring-2 focus:ring-emerald-500">
+              </div>
+              <div>
+                <label for="ec-dollar-rate" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                  Dólar MEP / Tarjeta
+                </label>
+                <input type="number" id="ec-dollar-rate" value="1450" min="500" step="10"
+                       class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 font-semibold text-sm tabular-nums focus:outline-hidden focus:ring-2 focus:ring-emerald-500">
+              </div>
+            </div>
+
+            <div>
+              <label for="ec-tn-plan" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                2. Plan de Tiendanube (referencia)
+              </label>
+              <select id="ec-tn-plan" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 text-sm font-medium focus:outline-hidden focus:ring-2 focus:ring-emerald-500">
+                <option value="esencial" selected>Plan Esencial (~$29.999/mes + 2% com.)</option>
+                <option value="impulso">Plan Impulso (~$89.999/mes + 1% com.)</option>
+                <option value="escala">Plan Escala (~$269.999/mes + 0,5% com.)</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="ec-sh-plan" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                3. Plan de Shopify (USD + comisión externa)
+              </label>
+              <select id="ec-sh-plan" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 text-sm font-medium focus:outline-hidden focus:ring-2 focus:ring-emerald-500">
+                <option value="basic_mensual" selected>Basic Mensual ($25 USD/mes + 2% externo)</option>
+                <option value="basic_anual">Basic Pago Anual ($19 USD/mes + 2% externo)</option>
+                <option value="grow">Plan Grow ($69 USD/mes + 1% externo)</option>
+              </select>
+            </div>
+
+            <div class="space-y-2.5 pt-2 border-t border-slate-200 text-xs text-slate-700">
+              <label class="flex items-start gap-2.5 cursor-pointer">
+                <input type="checkbox" id="ec-sh-apps" checked class="mt-0.5 rounded accent-emerald-600">
+                <span>Sumar <strong>+$15 USD/mes</strong> promedio en apps típicas de Shopify (WhatsApp, envíos, reseñas).</span>
+              </label>
+              <label class="flex items-start gap-2.5 cursor-pointer">
+                <input type="checkbox" id="ec-include-mp" class="mt-0.5 rounded accent-emerald-600">
+                <span>Incluir también comisión estimada de <strong>Mercado Pago (~7,6% con IVA)</strong> frente a cobro por transferencia (0%).</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- RESULTADOS EN VIVO (7 COLS) -->
+          <div class="lg:col-span-7 space-y-4">
+            <div class="grid sm:grid-cols-3 gap-3.5">
+              <!-- Shopify -->
+              <div class="p-4 rounded-2xl bg-rose-50/70 border border-rose-200">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-rose-700 block mb-1">Shopify (USD)</span>
+                <p id="ec-sh-month" class="font-display font-extrabold text-xl text-rose-950 tabular-nums">$128.000 /mes</p>
+                <p id="ec-sh-year" class="text-xs font-bold text-rose-700 mt-0.5 tabular-nums">$1.536.000 /año</p>
+                <p id="ec-sh-detail" class="text-[11px] text-slate-600 mt-2 leading-snug"></p>
+              </div>
+
+              <!-- Tiendanube -->
+              <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-amber-800 block mb-1">Tiendanube</span>
+                <p id="ec-tn-month" class="font-display font-extrabold text-xl text-amber-950 tabular-nums">$99.999 /mes</p>
+                <p id="ec-tn-year" class="text-xs font-bold text-amber-800 mt-0.5 tabular-nums">$1.199.988 /año</p>
+                <p id="ec-tn-detail" class="text-[11px] text-slate-600 mt-2 leading-snug"></p>
+              </div>
+
+              <!-- Web Propia -->
+              <div class="p-4 rounded-2xl bg-emerald-50 border-2 border-emerald-500">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-800 block mb-1">Web Propia (0% Com.)</span>
+                <p id="ec-own-month-eq" class="font-display font-extrabold text-xl text-emerald-950 tabular-nums">$30.833 /mes prom.</p>
+                <p id="ec-own-year1" class="text-xs font-bold text-emerald-700 mt-0.5 tabular-nums">$370.000 Año 1</p>
+                <p id="ec-own-year2" class="text-[11px] text-emerald-800 mt-2 leading-snug font-medium">$240.000 /año desde Año 2</p>
+              </div>
+            </div>
+
+            <!-- RESUMEN DE AHORRO ANUAL + ROI + CTA DINÁMICO -->
+            <div class="p-6 rounded-3xl bg-slate-900 text-white border border-slate-800 shadow-lg space-y-4">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-400">Ahorro Neto Estimado en el Primer Año</span>
+                <span class="text-[11px] text-slate-400">Setup $150.000 + $20.000/mes (1° mes gratis)</span>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-3">
+                <div class="p-3.5 rounded-2xl bg-white/5 border border-white/10">
+                  <span class="text-xs text-slate-300 block">Ahorro Año 1 vs. Shopify</span>
+                  <strong id="ec-save-sh" class="font-display text-2xl sm:text-3xl font-extrabold text-emerald-400 tabular-nums">$1.166.000 ARS</strong>
+                </div>
+                <div class="p-3.5 rounded-2xl bg-white/5 border border-white/10">
+                  <span class="text-xs text-slate-300 block">Ahorro Año 1 vs. Tiendanube</span>
+                  <strong id="ec-save-tn" class="font-display text-2xl sm:text-3xl font-extrabold text-emerald-400 tabular-nums">$829.988 ARS</strong>
+                </div>
+              </div>
+
+              <p id="ec-roi-text" class="text-xs sm:text-sm text-slate-200 leading-relaxed"></p>
+
+              <div class="flex flex-col sm:flex-row gap-2.5 pt-2">
+                <a id="ec-wa-cta"
+                   href="https://wa.me/5492645185359?text=Hola%20Erik!%20Us%C3%A9%20la%20calculadora%20de%20comisiones%20y%20quiero%20consultar%20por%20una%20web%20propia%20sin%20comisiones."
+                   target="_blank" rel="noopener noreferrer"
+                   class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs sm:text-sm transition-colors shadow-sm">
+                  <span>Consultar mi Web Propia Sin Comisiones →</span>
+                </a>
+                <a href="/demos/vajilla/" class="inline-flex items-center justify-center px-5 py-3.5 rounded-full bg-white/10 hover:bg-white/15 text-white font-semibold text-xs sm:text-sm border border-white/15 transition-colors whitespace-nowrap">
+                  Probar Demo Catálogo
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GUÍA EDITORIAL SEO/AEO/GEO -->
+      <article class="max-w-3xl mx-auto">
+        <!-- BLOQUE BLUF -->
+        <div class="p-5 sm:p-6 rounded-2xl bg-emerald-50/70 border border-emerald-200 mb-8 text-slate-800">
+          <p class="font-bold text-slate-900 text-base mb-2">
+            Respuesta directa: ¿Cuánto ahorrás usando una web propia frente a Shopify o Tiendanube en Argentina?
+          </p>
+          <p class="text-sm leading-relaxed text-slate-700">
+            En un comercio argentino que factura <strong>$3.500.000 ARS por mes</strong>, Shopify suma más de <strong>$1.500.000 ARS al año</strong> entre abono en dólares, apps y el 2% por pasarela externa, mientras Tiendanube ronda los <strong>$1.200.000 ARS anuales</strong>. Una Landing o catálogo directo a WhatsApp en <strong>Erik Website</strong> cuesta <strong>$150.000 ARS pago único</strong> y 0% de comisión por venta.
+          </p>
+        </div>
+
+        <!-- IMAGEN EDITORIAL -->
+        <figure class="my-8 rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-sm">
+          <img src="/images/guia_calculadora_comisiones_ecommerce.png"
+               alt="Comparativa visual de costos anuales en pesos entre Shopify en dólares, Tiendanube y una página web propia sin comisiones"
+               class="w-full h-auto object-cover" loading="lazy" width="1200" height="675">
+          <figcaption class="p-3 text-xs text-slate-500 text-center bg-slate-50 border-t border-slate-100">
+            Medir el costo real por año evita perder cientos de miles de pesos en abonos fijos y comisiones porcentuales sobre cada venta.
+          </figcaption>
+        </figure>
+
+        <div class="space-y-8 text-slate-700 text-base leading-relaxed">
+          <h2 class="text-2xl font-bold font-display text-slate-900 pt-4 border-t border-slate-200">
+            1. El costo invisible de la "doble comisión" en Argentina
+          </h2>
+          <p>
+            Muchos negocios miran únicamente la tarifa mensual de entrada y pasan por alto la comisión porcentual sobre la facturación bruta. Cuando vendés $3 millones o $10 millones por mes con márgenes ajustados, entregar un 2% fijo a la plataforma más un 6% a 7,6% a la pasarela de pagos equivale a resignar buena parte de tu ganancia neta mensual.
+          </p>
+          <p>
+            Podés revisar el desglose completo de cada plataforma en nuestras guías de <a href="/blog/precios-shopify-argentina-conviene/" class="text-emerald-700 font-semibold hover:underline">precios reales de Shopify en Argentina</a>, <a href="/blog/precios-comisiones-tiendanube-alternativas-argentina/" class="text-emerald-700 font-semibold hover:underline">comisiones de Tiendanube y alternativas</a> y cómo <a href="/blog/integrar-mercado-pago-pagina-web/" class="text-emerald-700 font-semibold hover:underline">integrar Mercado Pago en tu propia web</a>.
+          </p>
+
+          <h2 class="text-2xl font-bold font-display text-slate-900 pt-4 border-t border-slate-200">
+            2. Cuándo conviene cada modelo de venta online
+          </h2>
+          <ul class="list-disc pl-6 space-y-2.5">
+            <li><strong>Shopify:</strong> tiene sentido si exportás al exterior y cobrás en dólares en países donde opera Shopify Payments sin comisión externa.</li>
+            <li><strong>Tiendanube:</strong> funciona bien si gestionás más de 150 SKU con stock automático por talle/color y despachos diarios integrados con Andreani o Correo Argentino.</li>
+            <li><strong>Web propia o Catálogo interactivo a WhatsApp:</strong> es la opción más rentable si vendés servicios, pedidos mayoristas, muebles, alquileres, combos o productos donde el cliente suele abonar por transferencia bancaria (0% comisión) o cerrar detalles por chat. Mirá nuestra guía sobre <a href="/blog/como-crear-catalogo-online-pedidos-whatsapp/" class="text-emerald-700 font-semibold hover:underline">cómo armar un catálogo virtual para WhatsApp</a> o probá nuestra <a href="/demos/funnel/" class="text-emerald-700 font-semibold hover:underline">demo de página modo funnel</a>.</li>
+          </ul>
+
+          <h2 class="text-2xl font-bold font-display text-slate-900 pt-4 border-t border-slate-200">
+            3. Qué pasa si ya tenés tienda en Tiendanube o Shopify pero no vendés orgánicamente
+          </h2>
+          <p>
+            Si ya elegiste tu plataforma pero dependés 100% de pagar anuncios en Instagram para tener visitas, el cuello de botella suele ser técnico: títulos duplicados, colecciones lentas en celulares o falta de arquitectura SEO. En ese caso podés revisar nuestra <a href="/auditoria-seo/" class="text-emerald-700 font-semibold hover:underline">auditoría SEO técnica para comercios</a> o usar nuestro <a href="/blog/generador-link-resenas-google-maps-gratis/" class="text-emerald-700 font-semibold hover:underline">generador gratis de QR para reseñas de Google Maps</a>.
+          </p>
+        </div>
+
+        <!-- PREGUNTAS FRECUENTES (6/6 PARIDAD EXACTA) -->
+        <section class="mt-14 pt-10 border-t border-slate-200">
+          <h2 class="text-2xl font-bold font-display text-slate-900 mb-6">Preguntas frecuentes</h2>
+          <div class="space-y-3.5">
+            <details name="faq-accordion" class="group bg-white border border-slate-200 rounded-2xl p-5 open:border-emerald-400">
+              <summary class="flex justify-between items-center cursor-pointer font-semibold text-slate-900 list-none group-open:text-emerald-700">
+                <span>¿Por qué Shopify cobra un 2% adicional por venta en Argentina?</span>
+                <span class="transition group-open:rotate-180 text-emerald-700 font-bold">&#9662;</span>
+              </summary>
+              <p class="mt-3 text-sm text-slate-600 leading-relaxed">Shopify Payments no opera en Argentina. Cuando conectás una pasarela externa como Mercado Pago, Payway o Mobbex en el plan Basic, Shopify aplica una comisión extra del 2% en dólares sobre el total de cada orden, que se suma a la comisión propia de Mercado Pago.</p>
+            </details>
+            <details name="faq-accordion" class="group bg-white border border-slate-200 rounded-2xl p-5 open:border-emerald-400">
+              <summary class="flex justify-between items-center cursor-pointer font-semibold text-slate-900 list-none group-open:text-emerald-700">
+                <span>¿Qué comisión por venta cobra Tiendanube en Argentina en 2026?</span>
+                <span class="transition group-open:rotate-180 text-emerald-700 font-bold">&#9662;</span>
+              </summary>
+              <p class="mt-3 text-sm text-slate-600 leading-relaxed">Depende del plan y del medio de pago: en los planes iniciales suele aplicar entre 1% y 2% por transacción si usás pasarelas externas como Mercado Pago (bajando a 0,5% en planes más altos), además del abono mensual fijo y los costos de la pasarela.</p>
+            </details>
+            <details name="faq-accordion" class="group bg-white border border-slate-200 rounded-2xl p-5 open:border-emerald-400">
+              <summary class="flex justify-between items-center cursor-pointer font-semibold text-slate-900 list-none group-open:text-emerald-700">
+                <span>¿Puedo ajustar el tipo de cambio del dólar en la calculadora?</span>
+                <span class="transition group-open:rotate-180 text-emerald-700 font-bold">&#9662;</span>
+              </summary>
+              <p class="mt-3 text-sm text-slate-600 leading-relaxed">Sí. El campo Cotización Dólar es editable en tiempo real para que ingreses el dólar MEP o dólar tarjeta exacto del día en tu banco y obtengas el costo anual real en pesos argentinos.</p>
+            </details>
+            <details name="faq-accordion" class="group bg-white border border-slate-200 rounded-2xl p-5 open:border-emerald-400">
+              <summary class="flex justify-between items-center cursor-pointer font-semibold text-slate-900 list-none group-open:text-emerald-700">
+                <span>¿Cuándo conviene pagar Tiendanube o Shopify y cuándo conviene una web propia?</span>
+                <span class="transition group-open:rotate-180 text-emerald-700 font-bold">&#9662;</span>
+              </summary>
+              <p class="mt-3 text-sm text-slate-600 leading-relaxed">Tiendanube o Shopify convienen si manejás cientos de productos con control automático de stock y envíos masivos integrados. Si vendés servicios, pedidos mayoristas, combos, muebles, alquileres o un catálogo consultivo cerrado por WhatsApp y transferencia, una web propia te ahorra cientos de miles de pesos al año en comisiones.</p>
+            </details>
+            <details name="faq-accordion" class="group bg-white border border-slate-200 rounded-2xl p-5 open:border-emerald-400">
+              <summary class="flex justify-between items-center cursor-pointer font-semibold text-slate-900 list-none group-open:text-emerald-700">
+                <span>¿Qué incluye una página web o catálogo propio por $150.000 ARS en Erik Website?</span>
+                <span class="transition group-open:rotate-180 text-emerald-700 font-bold">&#9662;</span>
+              </summary>
+              <p class="mt-3 text-sm text-slate-600 leading-relaxed">Incluye diseño de una sección estilo demo (o cotizador interactivo de ítems predefinidos como nuestra demo de vajilla), carga sub-1 segundo en celulares, botones directos a WhatsApp, dominio y optimización de Google Maps en 3 a 5 días hábiles, con 0% de comisión por venta para siempre.</p>
+            </details>
+            <details name="faq-accordion" class="group bg-white border border-slate-200 rounded-2xl p-5 open:border-emerald-400">
+              <summary class="flex justify-between items-center cursor-pointer font-semibold text-slate-900 list-none group-open:text-emerald-700">
+                <span>¿Qué pasa si necesito una tienda grande con carrito y decenas de categorías?</span>
+                <span class="transition group-open:rotate-180 text-emerald-700 font-bold">&#9662;</span>
+              </summary>
+              <p class="mt-3 text-sm text-slate-600 leading-relaxed">Para tiendas multi-producto autoadministrables o catálogos extensos a medida (como 3dmon.shop o plataformas multipágina), cotizamos el desarrollo según volumen de catálogo para que sigas siendo dueño del código y evites comisiones porcentuales sobre tus ventas.</p>
+            </details>
+          </div>
+        </section>
+
+        <!-- Modulo Google Preferred Source (Fuente Preferida en Google) -->
+        <div class="mt-12 p-6 sm:p-7 rounded-3xl bg-neutral-50/80 border border-black/[0.06] shadow-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 not-prose">
+          <div class="flex items-start sm:items-center gap-4">
+            <div class="w-10 h-10 rounded-2xl bg-white border border-black/[0.08] shadow-2xs flex items-center justify-center flex-shrink-0">
+              <svg aria-hidden="true" class="w-5 h-5" viewBox="0 0 24 24">
+                <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+                <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+                <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/>
+                <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 text-[10px] font-bold uppercase tracking-wider mb-1 border border-emerald-100/80">
+                Google Search &amp; AI Overviews
+              </div>
+              <h4 class="font-bold text-sm sm:text-base text-neutral-900 tracking-tight">¿Te resultó útil esta calculadora de erikwebsite.com?</h4>
+              <p class="text-xs text-neutral-500 leading-relaxed max-w-xl">
+                Agreganos como <strong>fuente preferida</strong> en Google para que nuestras herramientas y guías de diseño web y SEO aparezcan prioritarias en tus búsquedas y respuestas de IA.
+              </p>
+            </div>
+          </div>
+          <div class="flex-shrink-0 w-full sm:w-auto flex justify-start sm:justify-end">
+            <div google-add-preferred-source-btn data-theme="light" data-lang="es"></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-white border-t border-slate-200 py-10 text-slate-600 text-xs">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <a href="/" class="font-display font-bold text-slate-900 text-sm hover:text-emerald-700">erikwebsite.com</a>
+        <p class="text-slate-500 mt-1">Diseño web y consultoría SEO técnica en San Juan y toda Argentina.</p>
+      </div>
+      <nav aria-label="Navegación del pie de página" class="flex flex-wrap items-center gap-5">
+        <a href="/" class="hover:text-emerald-600">Inicio</a>
+        <a href="/auditoria-seo/" class="hover:text-emerald-600 font-semibold text-emerald-700">Auditoría SEO</a>
+        <a href="/san-juan/" class="hover:text-emerald-600">San Juan</a>
+        <a href="/blog/" class="hover:text-emerald-600">Blog</a>
+        <a href="/terminos" class="hover:text-emerald-600">Términos</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+  <script type="module" src="/src/js/ecommerce-calc-tool.js"></script>
+</body>
+</html>

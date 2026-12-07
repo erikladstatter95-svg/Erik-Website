@@ -166,9 +166,9 @@ export function initWhatsAppButtons(defaultPhone = DEFAULT_PORTFOLIO_PHONE) {
         });
       }
 
-      // C. Interacción con Calculadoras / Cotizadores en Demos o Generador QR
+      // C. Interacción con Calculadoras / Cotizadores en Demos o Herramientas Gratuitas
       const calcTrigger = target.closest(
-        '#catering-calculator button, #psico-selector-container button, #fitness-pricing-toggle, #legal-assistant-container button, #emergency-selector button, #arch-quote-form button, #btn-arch-wa, #wa-copy-url, #wa-download-qr, #wa-download-card, [data-qty-btn], [data-bump-toggle], [data-calc-action]'
+        '#catering-calculator button, #psico-selector-container button, #fitness-pricing-toggle, #legal-assistant-container button, #emergency-selector button, #arch-quote-form button, #btn-arch-wa, #wa-copy-url, #wa-download-qr, #wa-download-card, #gr-copy-url, #gr-download-qr, #gr-download-card, #gr-copy-wa-tpl, #ec-tn-plan, #ec-sh-plan, #ec-include-mp, #ec-include-apps, [data-qty-btn], [data-bump-toggle], [data-calc-action]'
       );
       if (calcTrigger && !window._calcTrackedOnPage) {
         window._calcTrackedOnPage = true;

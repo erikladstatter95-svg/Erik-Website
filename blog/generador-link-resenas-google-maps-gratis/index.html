@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <!-- Filtro de Trafico Interno (Capa 1: ?soy_erik=1 / localhost / localStorage) -->
+  <script id="ew-internal-filter">
+    (function() {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik');
+        if (mode === '1') {
+          localStorage.setItem('ew_ignore_analytics', '1');
+        } else if (mode === '0') {
+          localStorage.removeItem('ew_ignore_analytics');
+        }
+        if (
+          window.location.hostname === 'localhost' ||
+          window.location.hostname === '127.0.0.1' ||
+          localStorage.getItem('ew_ignore_analytics') === '1'
+        ) {
+          window._ewIgnoreAnalytics = true;
+          window['ga-disable-G-KWD0WYVK4J'] = true;
+        }
+        if (mode === '1' || mode === '0') {
+          window.addEventListener('DOMContentLoaded', function() {
+            var b = document.createElement('div');
+            b.style.cssText = 'position:fixed;bottom:20px;left:20px;z-index:99999;background:#0f172a;color:#10b981;border:1px solid #10b981;padding:12px 18px;border-radius:10px;font-family:sans-serif;font-size:13px;font-weight:600;box-shadow:0 10px 25px rgba(0,0,0,0.5);';
+            b.textContent = mode === '1'
+              ? 'Filtro Interno Activado: Tus visitas y clics en este navegador ya NO cuentan en GA4 ni Meta Pixel.'
+              : 'Filtro Interno Desactivado: Este navegador vuelve a enviar datos a GA4.';
+            document.body.appendChild(b);
+            setTimeout(function() { b.remove(); }, 6000);
+          });
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Analytics no bloqueante -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (!window._ewIgnoreAnalytics) {
+      gtag('js', new Date());
+      gtag('config', 'G-KWD0WYVK4J');
+    }
+    function loadThirdPartyAnalytics() {
+      if (window._analyticsLoaded || window._ewIgnoreAnalytics) return;
+      window._analyticsLoaded = true;
+      var gtm = document.createElement('script');
+      gtm.async = true;
+      gtm.src = 'https://www.googletagmanager.com/gtag/js?id=G-KWD0WYVK4J';
+      document.head.appendChild(gtm);
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i+"?ref=bwt";
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "ytkayi2nwu");
+    }
+    if ('requestIdleCallback' in window) {
+      window.requestIdleCallback(loadThirdPartyAnalytics, { timeout: 2500 });
+    } else {
+      window.addEventListener('load', function() { setTimeout(loadThirdPartyAnalytics, 1000); });
+    }
+    ['touchstart', 'scroll', 'keydown'].forEach(function(evt) {
+      window.addEventListener(evt, loadThirdPartyAnalytics, { once: true, passive: true });
+    });
+  </script>
+
+  <title>Generador de Link y QR de Reseñas de Google Maps Gratis</title>
+  <meta name="description" content="Creá gratis tu link directo y código QR de reseñas de Google Maps sin vencimiento. Descargá tu tarjeta imprimible de mostrador y mensaje de WhatsApp.">
+  <link rel="canonical" href="https://erikwebsite.com/blog/generador-link-resenas-google-maps-gratis/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://erikwebsite.com/blog/generador-link-resenas-google-maps-gratis/">
+  <meta property="og:title" content="Generador de Link y QR de Reseñas de Google Maps Gratis">
+  <meta property="og:description" content="Creá gratis tu link directo y código QR de reseñas de Google Maps sin vencimiento. Descargá tu tarjeta imprimible de mostrador y mensaje de WhatsApp.">
+  <meta property="og:image" content="https://erikwebsite.com/images/guia_generador_resenas_google_maps.png">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Erik Website">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Generador de Link y QR de Reseñas de Google Maps Gratis">
+  <meta name="twitter:description" content="Creá gratis tu link directo y código QR de reseñas de Google Maps sin vencimiento. Descargá tu tarjeta imprimible de mostrador y mensaje de WhatsApp.">
+  <meta name="twitter:image" content="https://erikwebsite.com/images/guia_generador_resenas_google_maps.png">
+  <meta property="article:published_time" content="2026-12-07T10:15:00-03:00">
+  <meta property="article:author" content="Erik Ladstatter">
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+  </noscript>
+  <link rel="stylesheet" href="/src/styles/main.css">
+
+  <!-- Schema.org: WebApplication + BlogPosting + BreadcrumbList + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://erikwebsite.com/blog/generador-link-resenas-google-maps-gratis/#app",
+        "name": "Generador de Link y Código QR de Reseñas de Google Maps Gratis",
+        "url": "https://erikwebsite.com/blog/generador-link-resenas-google-maps-gratis/",
+        "description": "Herramienta online gratuita para crear enlaces directos y códigos QR permanentes de reseñas de Google Maps, tarjetas imprimibles para mostrador y mensajes de WhatsApp.",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "All",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "ARS"
+        },
+        "creator": {
+          "@type": "Person",
+          "name": "Erik Ladstatter",
+          "url": "https://erikwebsite.com/"
+        }
+      },
+      {
+        "@type": "BlogPosting",
+        "@id": "https://erikwebsite.com/blog/generador-link-resenas-google-maps-gratis/#article",
+        "headline": "Generador de link y QR de reseñas de Google Maps gratis",
+        "description": "Creá gratis tu link directo y código QR de reseñas de Google Maps sin vencimiento. Descargá tu tarjeta imprimible de mostrador y mensaje de WhatsApp.",
+        "url": "https://erikwebsite.com/blog/generador-link-resenas-google-maps-gratis/",
+        "datePublished": "2026-12-07T10:15:00-03:00",
+        "dateModified": "2026-12-07T10:15:00-03:00",
+        "author": {
+          "@type": "Person",
+          "name": "Erik Ladstatter",
+          "url": "https://erikwebsite.com/"
+        },
+        "publisher": {
+          "@type": "ProfessionalService",
+          "name": "Erik Website",
+          "url": "https://erikwebsite.com/"
+        },
+        "image": "https://erikwebsite.com/images/guia_generador_resenas_google_maps.png",
+        "mainEntityOfPage": "https://erikwebsite.com/blog/generador-link-resenas-google-maps-gratis/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://erikwebsite.com/blog/generador-link-resenas-google-maps-gratis/#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://erikwebsite.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog y Herramientas", "item": "https://erikwebsite.com/blog/" },
+          { "@type": "ListItem", "position": 3, "name": "Generador de QR de Reseñas Google Maps", "item": "https://erikwebsite.com/blog/generador-link-resenas-google-maps-gratis/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://erikwebsite.com/blog/generador-link-resenas-google-maps-gratis/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Cómo encuentro mi link oficial de reseñas en Google Business Profile?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Buscá el nombre exacto de tu negocio en Google estando logueado con la cuenta administradora de tu ficha, tocá el botón Solicitar reseñas o Pedir reseñas y copiá el enlace corto que empieza con https://g.page/r/. Pegalo en el generador arriba para obtener tu QR permanente y tu tarjeta imprimible."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Este código QR de reseñas de Google Maps vence o exige suscripción?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No vence nunca. El gráfico QR se genera directamente en tu navegador codificando tu URL oficial de Google sin pasar por acortadores intermediarios ni servidores de pago, por lo que podés imprimirlo en mostradores, cartas o folletos de forma definitiva."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué es el Place ID de Google y cómo funciona en el generador?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El Place ID es un código identificador único que Google asigna a cada comercio (por ejemplo ChIJ...). Si lo pegás en el campo del generador, armamos automáticamente el enlace directo https://search.google.com/local/writereview?placeid=... que abre al instante el cuadro para calificar con estrellas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Por qué conviene que los clientes escaneen el QR con sus propios datos móviles y no con el WiFi del local?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Google aplica filtros anti-spam por dirección IP. Si varios clientes dejan reseñas el mismo día conectados exactamente al WiFi de tu comercio, el algoritmo puede interpretarlas como opiniones artificiales y ocultarlas. Conviene pedirles que escaneen con 4G o mandarles el mensaje por WhatsApp cuando se retiran."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿En qué tamaño conviene imprimir la tarjeta de mostrador descargada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La imagen descargada tiene resolución de 1080x1350 píxeles (proporción vertical 4:5), ideal para imprimir nítida en tamaño A6 (10x15 cm) o A5 (15x21 cm) en cartulina gruesa o plastificada dentro de un portafolleto acrílico junto a la caja."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Alcanza con juntar reseñas en Google Maps sin tener página web propia?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Las reseñas son un factor enorme para ganar confianza, pero Google Maps también evalúa la relevancia y velocidad de tu sitio web oficial vinculado en la ficha. Combinar buenas reseñas con una Landing Page rápida ($150.000 ARS pago único en Erik Website) te ayuda a competir mucho más arriba en búsquedas locales."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1143177121539028');
+    if (!window._ewIgnoreAnalytics) fbq('track', 'PageView');
+  </script>
+  <!-- Google Preferred Sources (Subscribe with Google) -->
+  <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
+</head>
+<body class="bg-[#fafafa] text-slate-900 flex flex-col min-h-screen">
+  <noscript>
+    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1143177121539028&ev=PageView&noscript=1" alt="" />
+  </noscript>
+
+  <!-- NAVBAR -->
+  <header id="main-nav" class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-18 flex items-center justify-between py-3.5">
+      <a href="/" class="font-display font-extrabold text-lg sm:text-xl text-slate-900 tracking-tight flex items-center">
+        <span>Erik <span class="text-emerald-600">Website</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-[13px] font-medium text-slate-600 tracking-tight">
+        <a href="/" class="hover:text-slate-900 transition-colors">Inicio</a>
+        <a href="/auditoria-seo/" class="hover:text-emerald-700 transition-colors font-semibold text-emerald-600">Auditoría SEO</a>
+        <a href="/san-juan/" class="hover:text-emerald-700 transition-colors font-semibold text-slate-600">San Juan</a>
+        <a href="/blog/" class="text-emerald-700 font-semibold border-b-2 border-emerald-600 pb-0.5">Blog</a>
+      </nav>
+      <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20Us%C3%A9%20tu%20generador%20de%20QR%20de%20rese%C3%B1as%20de%20Google%20Maps%20y%20quiero%20consultar%20por%20una%20web%20para%20mi%20negocio."
+         target="_blank" rel="noopener noreferrer"
+         class="inline-flex items-center gap-1.5 sm:gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs sm:text-sm px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-xl shadow-xs transition-all cursor-pointer">
+        <span>Consultar por WhatsApp</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-grow py-8 sm:py-14">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <!-- BREADCRUMBS -->
+      <nav class="flex items-center gap-2 text-xs text-slate-500 mb-5 font-medium">
+        <a href="/" class="hover:text-emerald-600">Inicio</a>
+        <span>/</span>
+        <a href="/blog/" class="hover:text-emerald-600">Blog y Herramientas</a>
+        <span>/</span>
+        <span class="text-slate-800">Generador QR de Reseñas Google Maps</span>
+      </nav>
+
+      <!-- ENCABEZADO -->
+      <header class="mb-8">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold mb-3">
+          <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+          <span>Herramienta Gratuita • QR Sin Vencimiento + Tarjeta para Imprimir</span>
+        </div>
+        <h1 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold font-display text-slate-900 tracking-tight leading-tight mb-3">
+          Generador de link y QR de reseñas de Google Maps gratis
+        </h1>
+        <p class="text-slate-600 text-sm sm:text-base max-w-3xl leading-relaxed">
+          Pegá el enlace de reseñas de tu negocio (<code>g.page/r/.../review</code>) o tu <code>Place ID</code> de Google y descargá en segundos tu <strong>código QR permanente</strong>, tu <strong>tarjeta imprimible de mostrador</strong> y el mensaje listo para pedir opiniones por WhatsApp.
+        </p>
+      </header>
+
+      <!-- HERRAMIENTA INTERACTIVA EN VIVO -->
+      <section aria-label="Generador de Link y QR de Reseñas de Google Maps" class="bg-white rounded-3xl border border-slate-200/90 shadow-md p-5 sm:p-8 mb-12">
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <!-- CONTROLES -->
+          <div class="lg:col-span-7 space-y-6">
+            <div>
+              <label for="gr-biz-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">
+                1. Nombre de tu negocio (aparece en la tarjeta imprimible)
+              </label>
+              <input type="text" id="gr-biz-name" placeholder="Ej: Consultorio Dental Norte o Café Almagro" value="Tu Negocio"
+                     class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 text-sm font-medium focus:outline-hidden focus:ring-2 focus:ring-emerald-500 focus:bg-white">
+            </div>
+
+            <div>
+              <label for="gr-source-input" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">
+                2. Pegá tu link de reseñas de Google (g.page/r/...) o Place ID (ChIJ...)
+              </label>
+              <input type="text" id="gr-source-input" placeholder="Ej: https://g.page/r/CXXX.../review o ChIJN1t_tDeuEmsRUsoyG83frY4"
+                     class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 text-sm font-medium focus:outline-hidden focus:ring-2 focus:ring-emerald-500 focus:bg-white">
+              <p id="gr-source-hint" class="text-[11px] text-slate-500 mt-1.5">
+                Pegá tu link de "Pedir reseñas" (g.page/r/.../review), tu Place ID (ChIJ...) o tu enlace de Google Maps.
+              </p>
+              <div class="mt-2.5 p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600 leading-relaxed">
+                <strong class="text-slate-800">¿Dónde saco mi link en 15 segundos?</strong> Buscá el nombre de tu negocio en Google (con la cuenta que administra tu ficha), tocá <strong>"Solicitar reseñas"</strong>, copiá el link corto y pegalo acá arriba.
+              </div>
+            </div>
+
+            <div>
+              <label for="gr-card-headline" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">
+                3. Frase de tu tarjeta de mostrador y estilo visual
+              </label>
+              <div class="flex flex-wrap gap-1.5 mb-2.5">
+                <button type="button" data-gr-preset="¿Te gustó nuestra atención? Dejanos tu reseña en Google" class="text-xs bg-slate-100 hover:bg-emerald-50 hover:text-emerald-800 text-slate-700 font-medium px-2.5 py-1.5 rounded-lg border border-slate-200 cursor-pointer">Comercio / Local</button>
+                <button type="button" data-gr-preset="¿Disfrutaste tu comida? Contanos tu experiencia en Google" class="text-xs bg-slate-100 hover:bg-emerald-50 hover:text-emerald-800 text-slate-700 font-medium px-2.5 py-1.5 rounded-lg border border-slate-200 cursor-pointer">Restaurante / Café</button>
+                <button type="button" data-gr-preset="¿Cómo fue tu consulta? Tu opinión ayuda a otros pacientes" class="text-xs bg-slate-100 hover:bg-emerald-50 hover:text-emerald-800 text-slate-700 font-medium px-2.5 py-1.5 rounded-lg border border-slate-200 cursor-pointer">Consultorio / Clínica</button>
+                <button type="button" data-gr-preset="¿Quedaste conforme con el trabajo? Calificanos en Google" class="text-xs bg-slate-100 hover:bg-emerald-50 hover:text-emerald-800 text-slate-700 font-medium px-2.5 py-1.5 rounded-lg border border-slate-200 cursor-pointer">Estudio / Servicio</button>
+              </div>
+              <div class="grid sm:grid-cols-12 gap-2.5">
+                <div class="sm:col-span-8">
+                  <input type="text" id="gr-card-headline" value="¿Te gustó nuestra atención? Dejanos tu reseña en Google"
+                         class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 text-xs sm:text-sm focus:outline-hidden focus:ring-2 focus:ring-emerald-500 focus:bg-white">
+                </div>
+                <div class="sm:col-span-4">
+                  <select id="gr-card-theme" aria-label="Estilo de tarjeta imprimible" class="w-full px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 text-xs sm:text-sm font-semibold focus:outline-hidden focus:ring-2 focus:ring-emerald-500">
+                    <option value="dark">Marco Oscuro</option>
+                    <option value="light">Marco Claro</option>
+                    <option value="emerald">Marco Esmeralda</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- LINK FINAL + MENSAJE WHATSAPP -->
+            <div class="p-4 sm:p-5 rounded-2xl bg-emerald-50/80 border border-emerald-200 space-y-4">
+              <div>
+                <label for="gr-result-url" class="block text-xs font-bold uppercase tracking-wider text-emerald-950 mb-2">
+                  Tu enlace directo de reseñas listo para compartir
+                </label>
+                <div class="flex flex-col sm:flex-row gap-2">
+                  <input type="text" id="gr-result-url" readonly
+                         class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-emerald-300 text-slate-800 font-mono text-xs select-all focus:outline-hidden">
+                  <button type="button" id="gr-copy-url" class="shrink-0 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow-xs transition-all cursor-pointer">
+                    Copiar Link
+                  </button>
+                </div>
+                <div class="mt-2 flex items-center justify-between text-xs">
+                  <span class="text-emerald-900">Enlace directo sin acortadores que caduquen</span>
+                  <a id="gr-test-url" href="https://search.google.com/local/writereview?placeid=ChIJN1t_tDeuEmsRUsoyG83frY4" target="_blank" rel="noopener noreferrer" class="font-bold text-emerald-700 hover:underline">
+                    Probar enlace →
+                  </a>
+                </div>
+              </div>
+
+              <div class="pt-3 border-t border-emerald-200/80">
+                <div class="flex items-center justify-between mb-1.5">
+                  <label for="gr-wa-template-output" class="text-xs font-bold uppercase tracking-wider text-emerald-950">
+                    Bonus: Mensaje listo para pedir reseñas por WhatsApp
+                  </label>
+                  <button type="button" id="gr-copy-wa-msg" class="text-xs font-bold text-emerald-800 bg-white border border-emerald-300 hover:bg-emerald-100 px-3 py-1 rounded-lg cursor-pointer">
+                    Copiar mensaje
+                  </button>
+                </div>
+                <textarea id="gr-wa-template-output" rows="2" readonly class="w-full p-2.5 rounded-xl bg-white border border-emerald-200 text-slate-700 text-xs leading-relaxed"></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- VISTA PREVIA TARJETA + DESCARGAS -->
+          <div class="lg:col-span-5">
+            <div class="p-6 rounded-3xl bg-slate-900 text-white border border-slate-800 text-center shadow-lg">
+              <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-400/15 border border-amber-400/30 text-amber-300 text-[11px] font-bold mb-3">
+                <span>5 Estrellas • QR Permanente Sin Vencimiento</span>
+              </div>
+              <p id="gr-preview-biz" class="font-display font-extrabold text-xl text-white mb-1">Tu Negocio</p>
+              <p id="gr-preview-headline" class="text-xs text-slate-300 mb-4 leading-snug">¿Te gustó nuestra atención? Dejanos tu reseña en Google</p>
+
+              <div class="bg-white p-3.5 rounded-2xl inline-block mx-auto shadow-inner">
+                <canvas id="gr-qr-canvas" width="220" height="220" class="mx-auto block"></canvas>
+              </div>
+
+              <div class="mt-5 space-y-2.5">
+                <button type="button" id="gr-download-card" class="w-full inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs sm:text-sm px-4 py-3.5 rounded-xl transition-all cursor-pointer shadow-sm">
+                  <span>Descargar Tarjeta Lista para Imprimir (PNG)</span>
+                </button>
+                <button type="button" id="gr-download-qr" class="w-full inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 text-white font-semibold text-xs px-4 py-2.5 rounded-xl border border-white/15 transition-all cursor-pointer">
+                  <span>Descargar Solo el Código QR (1024x1024)</span>
+                </button>
+              </div>
+              <p class="text-[11px] text-slate-400 mt-3">
+                Formato vertical A5/A6 ideal para mostrador, caja, recepción o mesas.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BANNER CRO COMERCIAL -->
+      <aside aria-label="Oferta de página web y posicionamiento Google Maps" class="mb-14 p-6 sm:p-7 rounded-3xl bg-slate-900 text-white border border-emerald-500/30 shadow-lg flex flex-col lg:flex-row items-start lg:items-center justify-between gap-5">
+        <div class="max-w-2xl">
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-[11px] font-bold uppercase tracking-wider mb-2">
+            Multiplicá el Impacto de tus Reseñas en Google Maps
+          </span>
+          <h2 class="font-display font-bold text-lg sm:text-xl text-white leading-snug mb-1.5">
+            ¿Tu ficha de Google Maps suma reseñas pero todavía no tiene página web propia?
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Google Maps premia a los negocios que enlazan su ficha a una web rápida con servicios claros y datos locales. Armamos tu <strong>Landing Page profesional por $150.000 ARS (pago único)</strong> lista en 3 a 5 días hábiles, con auditoría de tu ficha de Google incluida.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2.5 shrink-0 w-full lg:w-auto">
+          <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20Us%C3%A9%20el%20generador%20de%20QR%20de%20rese%C3%B1as%20de%20Google%20Maps%20y%20quiero%20consultar%20por%20una%20web%20propia%20por%20%24150.000%20ARS."
+             target="_blank" rel="noopener noreferrer"
+             class="flex-1 lg:flex-initial inline-flex items-center justify-center gap-1.5 px-5 py-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs sm:text-sm transition-colors shadow-sm whitespace-nowrap">
+            <span>Consultar por WhatsApp</span>
+            <span>→</span>
+          </a>
+          <a href="/#demos" class="flex-1 lg:flex-initial inline-flex items-center justify-center px-4 py-3 rounded-full bg-white/10 hover:bg-white/15 text-white font-semibold text-xs sm:text-sm border border-white/15 transition-colors whitespace-nowrap">
+            Ver 15 Demos en Vivo
+          </a>
+        </div>
+      </aside>
+
+      <!-- GUÍA EDITORIAL SEO/AEO/GEO -->
+      <article class="max-w-3xl mx-auto">
+        <!-- BLOQUE BLUF -->
+        <div class="p-5 sm:p-6 rounded-2xl bg-emerald-50/70 border border-emerald-200 mb-8 text-slate-800">
+          <p class="font-bold text-slate-900 text-base mb-2">
+            Respuesta directa: ¿Cómo crear un código QR para reseñas de Google Maps que no venza?
+          </p>
+          <p class="text-sm leading-relaxed text-slate-700">
+            Para generar un <strong>código QR de reseñas de Google Maps gratis y permanente</strong>, copiá tu enlace oficial de <strong>Solicitar reseñas</strong> (<code>https://g.page/r/.../review</code>) o tu <strong>Place ID</strong> desde Google Business Profile y codificalo directamente en un QR estático. Al no usar acortadores intermedios pagos, el cartel impreso funciona de por vida.
+          </p>
+        </div>
+
+        <!-- IMAGEN EDITORIAL -->
+        <figure class="my-8 rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-sm">
+          <img src="/images/guia_generador_resenas_google_maps.png"
+               alt="Tarjeta imprimible con código QR permanente para pedir reseñas de cinco estrellas en Google Maps"
+               class="w-full h-auto object-cover" loading="lazy" width="1200" height="675">
+          <figcaption class="p-3 text-xs text-slate-500 text-center bg-slate-50 border-t border-slate-100">
+            Colocar una tarjeta QR en el mostrador y enviar el enlace directo por WhatsApp multiplica la velocidad de reseñas reales en Google Maps.
+          </figcaption>
+        </figure>
+
+        <div class="space-y-8 text-slate-700 text-base leading-relaxed">
+          <h2 class="text-2xl font-bold font-display text-slate-900 pt-4 border-t border-slate-200">
+            1. Por qué un link directo de reseñas triplica las opiniones reales de tus clientes
+          </h2>
+          <p>
+            Casi todos los clientes conformes estarían dispuestos a dejarte una buena opinión, pero si tienen que abrir Google Maps, buscar el nombre exacto de tu local, entrar a la pestaña de reseñas y tocar el botón para escribir, el 90% abandona en el camino. Un enlace directo (<code>g.page/r/.../review</code> o <code>writereview?placeid=...</code>) elimina cuatro pasos y abre al instante las cinco estrellas en pantalla.
+          </p>
+          <p>
+            Si querés una estrategia completa para responder opiniones con palabras clave locales y evitar el borrado automático, podés complementar esta herramienta con nuestra guía sobre <a href="/blog/conseguir-resenas-google-maps-seo/" class="text-emerald-700 font-semibold hover:underline">cómo conseguir más reseñas en Google Maps</a> y nuestro manual de <a href="/blog/seo-local-google-maps-argentina/" class="text-emerald-700 font-semibold hover:underline">SEO local en Google Maps en Argentina</a>.
+          </p>
+
+          <h2 class="text-2xl font-bold font-display text-slate-900 pt-4 border-t border-slate-200">
+            2. Cómo obtener tu link de reseñas de Google Business Profile en 3 pasos
+          </h2>
+          <ol class="list-decimal pl-6 space-y-2.5">
+            <li>Iniciá sesión en Chrome o en tu celular con el correo de Gmail que administra tu ficha de Google.</li>
+            <li>Buscá el nombre exacto de tu comercio en Google hasta ver el panel de gestión de tu perfil de empresa.</li>
+            <li>Tocá el botón <strong>Solicitar reseñas</strong>, copiá la URL corta y pegala en el generador de arriba para descargar tu QR en alta resolución y tu tarjeta lista para imprenta.</li>
+          </ol>
+
+          <h2 class="text-2xl font-bold font-display text-slate-900 pt-4 border-t border-slate-200">
+            3. QR estático gratuito vs. plataformas de QR dinámico con abono en dólares
+          </h2>
+          <div class="overflow-x-auto rounded-2xl border border-slate-200 shadow-xs">
+            <table class="w-full text-left text-sm bg-white">
+              <thead class="bg-slate-900 text-white text-xs uppercase">
+                <tr>
+                  <th class="p-3.5">Característica</th>
+                  <th class="p-3.5">Generadores de QR Dinámico</th>
+                  <th class="p-3.5 text-emerald-300">Generador Estático Erik Website</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                <tr>
+                  <td class="p-3.5 font-semibold text-slate-900">Costo mensual</td>
+                  <td class="p-3.5 text-rose-700">$10 a $35 USD/mes tras 14 días</td>
+                  <td class="p-3.5 font-bold text-emerald-700">$0 para siempre</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold text-slate-900">Vencimiento del cartel impreso</td>
+                  <td class="p-3.5">Se desactiva si dejás de pagar</td>
+                  <td class="p-3.5 font-semibold text-emerald-700">No vence nunca (URL oficial directa)</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold text-slate-900">Registro o tarjeta de crédito</td>
+                  <td class="p-3.5">Obligatorio</td>
+                  <td class="p-3.5">Sin registro ni cuenta</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2 class="text-2xl font-bold font-display text-slate-900 pt-4 border-t border-slate-200">
+            4. Dos errores que hacen que Google oculte tus reseñas nuevas
+          </h2>
+          <ul class="list-disc pl-6 space-y-2">
+            <li><strong>Pedir reseñas usando el WiFi del local:</strong> cuando varias opiniones salen desde la misma IP en pocas horas, el filtro anti-spam las oculta. Pedí que escaneen con datos móviles o enviales el mensaje de WhatsApp una hora después de atenderlos.</li>
+            <li><strong>Tener una ficha sin web o con datos inconsistentes:</strong> si tu ficha todavía no figura bien en búsquedas de tu zona, revisá nuestra guía sobre <a href="/blog/por-que-mi-negocio-no-aparece-en-google-maps/" class="text-emerald-700 font-semibold hover:underline">por qué tu negocio no aparece en Google Maps</a>, probá también nuestro <a href="/blog/generador-link-qr-whatsapp-gratis/" class="text-emerald-700 font-semibold hover:underline">generador de link y QR de WhatsApp gratis</a> o consultanos por una <a href="/auditoria-seo/" class="text-emerald-700 font-semibold hover:underline">auditoría SEO técnica</a>.</li>
+          </ul>
+        </div>
+
+        <!-- PREGUNTAS FRECUENTES (6/6 PARIDAD EXACTA) -->
+        <section class="mt-14 pt-10 border-t border-slate-200">
+          <h2 class="text-2xl font-bold font-display text-slate-900 mb-6">Preguntas frecuentes</h2>
+          <div class="space-y-3.5">
+            <details name="faq-accordion" class="group bg-white border border-slate-200 rounded-2xl p-5 open:border-emerald-400">
+              <summary class="flex justify-between items-center cursor-pointer font-semibold text-slate-900 list-none group-open:text-emerald-700">
+                <span>¿Cómo encuentro mi link oficial de reseñas en Google Business Profile?</span>
+                <span class="transition group-open:rotate-180 text-emerald-700 font-bold">&#9662;</span>
+              </summary>
+              <p class="mt-3 text-sm text-slate-600 leading-relaxed">Buscá el nombre exacto de tu negocio en Google estando logueado con la cuenta administradora de tu ficha, tocá el botón Solicitar reseñas o Pedir reseñas y copiá el enlace corto que empieza con https://g.page/r/. Pegalo en el generador arriba para obtener tu QR permanente y tu tarjeta imprimible.</p>
+            </details>
+            <details name="faq-accordion" class="group bg-white border border-slate-200 rounded-2xl p-5 open:border-emerald-400">
+              <summary class="flex justify-between items-center cursor-pointer font-semibold text-slate-900 list-none group-open:text-emerald-700">
+                <span>¿Este código QR de reseñas de Google Maps vence o exige suscripción?</span>
+                <span class="transition group-open:rotate-180 text-emerald-700 font-bold">&#9662;</span>
+              </summary>
+              <p class="mt-3 text-sm text-slate-600 leading-relaxed">No vence nunca. El gráfico QR se genera directamente en tu navegador codificando tu URL oficial de Google sin pasar por acortadores intermediarios ni servidores de pago, por lo que podés imprimirlo en mostradores, cartas o folletos de forma definitiva.</p>
+            </details>
+            <details name="faq-accordion" class="group bg-white border border-slate-200 rounded-2xl p-5 open:border-emerald-400">
+              <summary class="flex justify-between items-center cursor-pointer font-semibold text-slate-900 list-none group-open:text-emerald-700">
+                <span>¿Qué es el Place ID de Google y cómo funciona en el generador?</span>
+                <span class="transition group-open:rotate-180 text-emerald-700 font-bold">&#9662;</span>
+              </summary>
+              <p class="mt-3 text-sm text-slate-600 leading-relaxed">El Place ID es un código identificador único que Google asigna a cada comercio (por ejemplo ChIJ...). Si lo pegás en el campo del generador, armamos automáticamente el enlace directo https://search.google.com/local/writereview?placeid=... que abre al instante el cuadro para calificar con estrellas.</p>
+            </details>
+            <details name="faq-accordion" class="group bg-white border border-slate-200 rounded-2xl p-5 open:border-emerald-400">
+              <summary class="flex justify-between items-center cursor-pointer font-semibold text-slate-900 list-none group-open:text-emerald-700">
+                <span>¿Por qué conviene que los clientes escaneen el QR con sus propios datos móviles y no con el WiFi del local?</span>
+                <span class="transition group-open:rotate-180 text-emerald-700 font-bold">&#9662;</span>
+              </summary>
+              <p class="mt-3 text-sm text-slate-600 leading-relaxed">Google aplica filtros anti-spam por dirección IP. Si varios clientes dejan reseñas el mismo día conectados exactamente al WiFi de tu comercio, el algoritmo puede interpretarlas como opiniones artificiales y ocultarlas. Conviene pedirles que escaneen con 4G o mandarles el mensaje por WhatsApp cuando se retiran.</p>
+            </details>
+            <details name="faq-accordion" class="group bg-white border border-slate-200 rounded-2xl p-5 open:border-emerald-400">
+              <summary class="flex justify-between items-center cursor-pointer font-semibold text-slate-900 list-none group-open:text-emerald-700">
+                <span>¿En qué tamaño conviene imprimir la tarjeta de mostrador descargada?</span>
+                <span class="transition group-open:rotate-180 text-emerald-700 font-bold">&#9662;</span>
+              </summary>
+              <p class="mt-3 text-sm text-slate-600 leading-relaxed">La imagen descargada tiene resolución de 1080x1350 píxeles (proporción vertical 4:5), ideal para imprimir nítida en tamaño A6 (10x15 cm) o A5 (15x21 cm) en cartulina gruesa o plastificada dentro de un portafolleto acrílico junto a la caja.</p>
+            </details>
+            <details name="faq-accordion" class="group bg-white border border-slate-200 rounded-2xl p-5 open:border-emerald-400">
+              <summary class="flex justify-between items-center cursor-pointer font-semibold text-slate-900 list-none group-open:text-emerald-700">
+                <span>¿Alcanza con juntar reseñas en Google Maps sin tener página web propia?</span>
+                <span class="transition group-open:rotate-180 text-emerald-700 font-bold">&#9662;</span>
+              </summary>
+              <p class="mt-3 text-sm text-slate-600 leading-relaxed">Las reseñas son un factor enorme para ganar confianza, pero Google Maps también evalúa la relevancia y velocidad de tu sitio web oficial vinculado en la ficha. Combinar buenas reseñas con una Landing Page rápida ($150.000 ARS pago único en Erik Website) te ayuda a competir mucho más arriba en búsquedas locales.</p>
+            </details>
+          </div>
+        </section>
+
+        <!-- Modulo Google Preferred Source (Fuente Preferida en Google) -->
+        <div class="mt-12 p-6 sm:p-7 rounded-3xl bg-neutral-50/80 border border-black/[0.06] shadow-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 not-prose">
+          <div class="flex items-start sm:items-center gap-4">
+            <div class="w-10 h-10 rounded-2xl bg-white border border-black/[0.08] shadow-2xs flex items-center justify-center flex-shrink-0">
+              <svg aria-hidden="true" class="w-5 h-5" viewBox="0 0 24 24">
+                <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+                <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+                <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/>
+                <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 text-[10px] font-bold uppercase tracking-wider mb-1 border border-emerald-100/80">
+                Google Search &amp; AI Overviews
+              </div>
+              <h4 class="font-bold text-sm sm:text-base text-neutral-900 tracking-tight">¿Te resultó útil esta herramienta de erikwebsite.com?</h4>
+              <p class="text-xs text-neutral-500 leading-relaxed max-w-xl">
+                Agreganos como <strong>fuente preferida</strong> en Google para que nuestras herramientas y guías de diseño web y SEO aparezcan prioritarias en tus búsquedas y respuestas de IA.
+              </p>
+            </div>
+          </div>
+          <div class="flex-shrink-0 w-full sm:w-auto flex justify-start sm:justify-end">
+            <div google-add-preferred-source-btn data-theme="light" data-lang="es"></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-white border-t border-slate-200 py-10 text-slate-600 text-xs">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <a href="/" class="font-display font-bold text-slate-900 text-sm hover:text-emerald-700">erikwebsite.com</a>
+        <p class="text-slate-500 mt-1">Diseño web y consultoría SEO técnica en San Juan y toda Argentina.</p>
+      </div>
+      <nav aria-label="Navegación del pie de página" class="flex flex-wrap items-center gap-5">
+        <a href="/" class="hover:text-emerald-600">Inicio</a>
+        <a href="/auditoria-seo/" class="hover:text-emerald-600 font-semibold text-emerald-700">Auditoría SEO</a>
+        <a href="/san-juan/" class="hover:text-emerald-600">San Juan</a>
+        <a href="/blog/" class="hover:text-emerald-600">Blog</a>
+        <a href="/terminos" class="hover:text-emerald-600">Términos</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+  <script type="module" src="/src/js/google-reviews-tool.js"></script>
+</body>
+</html>

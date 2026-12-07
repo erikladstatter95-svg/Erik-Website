@@ -58,6 +58,10 @@
 - Parámetros UTM en Google Analytics 4 y Google Maps: https://erikwebsite.com/blog/parametros-utm-google-analytics-4-maps/
 - WordPress Hackeado (Limpiar o Migrar a Código Blindado): https://erikwebsite.com/blog/wordpress-hackeado-limpiar-migrar-seguro/
 - Archivo llms.txt para SEO e IA (ChatGPT y Perplexity): https://erikwebsite.com/blog/archivo-llms-txt-seo-ia/
+## Herramientas Gratuitas Interactivas (Sin Registro)
 - Generador Gratuito de Link y QR de WhatsApp sin Caducidad: https://erikwebsite.com/blog/generador-link-qr-whatsapp-gratis/
-- Hub Completo del Blog (199 Guías): https://erikwebsite.com/blog/
+- Generador Gratuito de Link y QR de Reseñas de Google Maps + Cartel Imprimible: https://erikwebsite.com/blog/generador-link-resenas-google-maps-gratis/
+- Calculadora de Comisiones Tiendanube vs. Shopify vs. Mercado Pago vs. Web Propia (Argentina 2026): https://erikwebsite.com/blog/calculadora-comisiones-tiendanube-shopify-argentina/
+
+- Hub Completo del Blog (201 Guías y Herramientas): https://erikwebsite.com/blog/
 - Mapa del Sitio Oficial: https://erikwebsite.com/sitemap.xml
