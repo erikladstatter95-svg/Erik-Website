@@ -8,6 +8,26 @@ const ERIK_SETUP = 150000;
 const ERIK_MONTHLY = 20000;
 const ERIK_YEAR1 = ERIK_SETUP + ERIK_MONTHLY * 11; // 1° mes gratis = $370.000 ARS año 1
 
+const LIMITS = {
+  ARS: { maxAmount: 50000000, step: 10000, defaultAmount: 550000, hint: 'Máx. $50.000.000 ARS' },
+  USD: { maxAmount: 50000, step: 50, defaultAmount: 400, hint: 'Máx. US$50.000' },
+  minUsdRate: 800,
+  maxUsdRate: 10000,
+  defaultUsdRate: 1450,
+  maxMonthly: 5000000
+};
+
+function clamp(val, min, max) {
+  if (!Number.isFinite(val)) return min;
+  return Math.min(max, Math.max(min, val));
+}
+
+function blockNonNumericKeys(evt) {
+  if (['e', 'E', '+', '-'].includes(evt.key)) {
+    evt.preventDefault();
+  }
+}
+
 const CHECK_RULES = [
   {
     id: 'domain_owner',
@@ -76,6 +96,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (!root) return;
 
   const amountEl = document.getElementById('bv-amount');
+  const amountLimitEl = document.getElementById('bv-amount-limit');
   const currencyEl = document.getElementById('bv-currency');
   const usdRateWrap = document.getElementById('bv-usd-wrap');
   const usdRateEl = document.getElementById('bv-usd-rate');
@@ -93,12 +114,49 @@ document.addEventListener('DOMContentLoaded', () => {
   const copyBtn = document.getElementById('bv-copy-questions');
   const waBtn = document.getElementById('bv-wa-cta');
 
+  let userEditedAmount = false;
+
+  function capInputLive(el, max) {
+    if (!el || el.value === '') return;
+    const n = Number(el.value);
+    if (!Number.isFinite(n) || n > max) {
+      el.value = String(max);
+    } else if (n < 0) {
+      el.value = '0';
+    }
+  }
+
+  function syncCurrencyLimits(fromUserChange) {
+    const currency = currencyEl && currencyEl.value === 'USD' ? 'USD' : 'ARS';
+    const cfg = LIMITS[currency];
+    if (amountEl) {
+      amountEl.max = String(cfg.maxAmount);
+      amountEl.step = String(cfg.step);
+      if (fromUserChange) {
+        if (!userEditedAmount) {
+          amountEl.value = String(cfg.defaultAmount);
+        } else {
+          capInputLive(amountEl, cfg.maxAmount);
+        }
+      }
+    }
+    if (amountLimitEl) {
+      amountLimitEl.textContent = cfg.hint;
+    }
+  }
+
   function evaluate() {
-    const rawAmount = Math.max(0, Number(amountEl.value) || 0);
-    const currency = currencyEl.value || 'ARS';
-    const usdRate = Math.max(500, Number(usdRateEl.value) || 1450);
+    const currency = currencyEl && currencyEl.value === 'USD' ? 'USD' : 'ARS';
+    const cfg = LIMITS[currency];
+
+    capInputLive(amountEl, cfg.maxAmount);
+    capInputLive(usdRateEl, LIMITS.maxUsdRate);
+    capInputLive(monthlyEl, LIMITS.maxMonthly);
+
+    const rawAmount = clamp(Number(amountEl.value) || 0, 0, cfg.maxAmount);
+    const usdRate = clamp(Number(usdRateEl.value) || LIMITS.defaultUsdRate, LIMITS.minUsdRate, LIMITS.maxUsdRate);
     const setupARS = currency === 'USD' ? rawAmount * usdRate : rawAmount;
-    const monthlyARS = Math.max(0, Number(monthlyEl.value) || 0);
+    const monthlyARS = clamp(Number(monthlyEl.value) || 0, 0, LIMITS.maxMonthly);
     const project = projectEl.value || 'landing';
     const tech = techEl.value || 'wordpress';
 
@@ -234,7 +292,51 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  [amountEl, currencyEl, usdRateEl, projectEl, techEl, monthlyEl].forEach((el) => {
+  [amountEl, usdRateEl, monthlyEl].forEach((el) => {
+    if (el) el.addEventListener('keydown', blockNonNumericKeys);
+  });
+
+  if (amountEl) {
+    amountEl.addEventListener('input', () => {
+      userEditedAmount = true;
+      evaluate();
+    });
+    amountEl.addEventListener('blur', () => {
+      const cfg = LIMITS[currencyEl && currencyEl.value === 'USD' ? 'USD' : 'ARS'];
+      const v = clamp(Math.round(Number(amountEl.value) || 0), 0, cfg.maxAmount);
+      amountEl.value = String(v);
+      evaluate();
+    });
+  }
+
+  if (currencyEl) {
+    currencyEl.addEventListener('change', () => {
+      syncCurrencyLimits(true);
+      evaluate();
+    });
+  }
+
+  if (usdRateEl) {
+    usdRateEl.addEventListener('blur', () => {
+      const v = clamp(
+        Math.round(Number(usdRateEl.value) || LIMITS.defaultUsdRate),
+        LIMITS.minUsdRate,
+        LIMITS.maxUsdRate
+      );
+      usdRateEl.value = String(v);
+      evaluate();
+    });
+  }
+
+  if (monthlyEl) {
+    monthlyEl.addEventListener('blur', () => {
+      const v = clamp(Math.round(Number(monthlyEl.value) || 0), 0, LIMITS.maxMonthly);
+      monthlyEl.value = String(v);
+      evaluate();
+    });
+  }
+
+  [usdRateEl, projectEl, techEl, monthlyEl].forEach((el) => {
     if (!el) return;
     el.addEventListener('input', evaluate);
     el.addEventListener('change', evaluate);
@@ -258,5 +360,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  syncCurrencyLimits(false);
   evaluate();
 });

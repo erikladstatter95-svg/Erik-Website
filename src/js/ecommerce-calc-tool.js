@@ -48,14 +48,53 @@ document.addEventListener('DOMContentLoaded', () => {
   const OWN_YEAR1 = OWN_SETUP + OWN_MAINT_MO * 11; // 1° mes gratis = $370.000 ARS año 1
   const OWN_YEAR2 = OWN_MAINT_MO * 12; // $240.000 ARS año 2+
 
+  const LIMITS = {
+    minRev: 100000,
+    maxRev: 100000000,
+    minOrders: 1,
+    maxOrders: 50000,
+    minDollar: 800,
+    maxDollar: 10000,
+    defaultDollar: 1450,
+  };
+
+  function clamp(val, min, max) {
+    if (!Number.isFinite(val)) return min;
+    return Math.min(max, Math.max(min, val));
+  }
+
+  function blockNonNumericKeys(evt) {
+    if (['e', 'E', '+', '-'].includes(evt.key)) {
+      evt.preventDefault();
+    }
+  }
+
+  function capInputLive(el, max) {
+    if (!el || el.value === '') return;
+    const n = Number(el.value);
+    if (!Number.isFinite(n) || n > max) {
+      el.value = String(max);
+    } else if (n < 0) {
+      el.value = '0';
+    }
+  }
+
   function fmtArs(n) {
     return '$' + Math.round(n).toLocaleString('es-AR');
   }
 
   function recalc() {
-    const rev = Math.max(100000, Number(revInput.value) || 0);
-    const orders = Math.max(1, Number(ordersInput ? ordersInput.value : 70) || 1);
-    const dollar = Math.max(500, Number(dollarInput.value) || 1450);
+    capInputLive(revInput, LIMITS.maxRev);
+    capInputLive(ordersInput, LIMITS.maxOrders);
+    capInputLive(dollarInput, LIMITS.maxDollar);
+
+    const rev = clamp(Number(revInput.value) || LIMITS.minRev, LIMITS.minRev, LIMITS.maxRev);
+    const orders = clamp(
+      Math.round(Number(ordersInput ? ordersInput.value : 70) || LIMITS.minOrders),
+      LIMITS.minOrders,
+      LIMITS.maxOrders
+    );
+    const dollar = clamp(Number(dollarInput.value) || LIMITS.defaultDollar, LIMITS.minDollar, LIMITS.maxDollar);
     const tn = TN_PLANS[tnPlanSelect.value] || TN_PLANS.esencial;
     const sh = SH_PLANS[shPlanSelect.value] || SH_PLANS.basic_mensual;
     const appsUsd = shAppsCheck && shAppsCheck.checked ? 15 : 0;
@@ -122,17 +161,48 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
+  [revInput, ordersInput, dollarInput].forEach((el) => {
+    if (el) el.addEventListener('keydown', blockNonNumericKeys);
+  });
+
   if (revRange) {
     revRange.addEventListener('input', () => {
       revInput.value = revRange.value;
       recalc();
     });
-    revInput.addEventListener('input', () => {
-      const v = Math.min(25000000, Math.max(300000, Number(revInput.value) || 300000));
+  }
+
+  revInput.addEventListener('input', () => {
+    capInputLive(revInput, LIMITS.maxRev);
+    if (revRange) {
+      const v = clamp(Number(revInput.value) || 300000, 300000, 20000000);
       revRange.value = String(v);
+    }
+    recalc();
+  });
+
+  revInput.addEventListener('blur', () => {
+    const v = clamp(Number(revInput.value) || LIMITS.minRev, LIMITS.minRev, LIMITS.maxRev);
+    revInput.value = String(Math.round(v));
+    if (revRange) {
+      revRange.value = String(clamp(v, 300000, 20000000));
+    }
+    recalc();
+  });
+
+  if (ordersInput) {
+    ordersInput.addEventListener('blur', () => {
+      const v = clamp(Math.round(Number(ordersInput.value) || LIMITS.minOrders), LIMITS.minOrders, LIMITS.maxOrders);
+      ordersInput.value = String(v);
       recalc();
     });
   }
+
+  dollarInput.addEventListener('blur', () => {
+    const v = clamp(Math.round(Number(dollarInput.value) || LIMITS.defaultDollar), LIMITS.minDollar, LIMITS.maxDollar);
+    dollarInput.value = String(v);
+    recalc();
+  });
 
   [ordersInput, dollarInput, tnPlanSelect, shPlanSelect, shAppsCheck, includeMpCheck].forEach((el) => {
     if (el) {

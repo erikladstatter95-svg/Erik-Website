@@ -282,10 +282,13 @@
 
           <div class="grid sm:grid-cols-3 gap-3">
             <div class="sm:col-span-2">
-              <label for="bv-amount" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
-                Precio inicial (creación)
-              </label>
-              <input type="number" id="bv-amount" value="550000" min="0" step="10000"
+              <div class="flex items-center justify-between gap-2 mb-1.5">
+                <label for="bv-amount" class="block text-xs font-bold uppercase tracking-wider text-slate-700">
+                  Precio inicial (creación)
+                </label>
+                <span id="bv-amount-limit" class="text-[11px] text-slate-500">Máx. $50.000.000 ARS</span>
+              </div>
+              <input type="number" id="bv-amount" value="550000" min="0" max="50000000" step="10000"
                      class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm font-semibold text-slate-900 focus:bg-white focus:outline-hidden focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
             </div>
             <div>
@@ -300,10 +303,13 @@
           </div>
 
           <div id="bv-usd-wrap" class="hidden">
-            <label for="bv-usd-rate" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
-              Tipo de cambio dólar de referencia (ARS)
-            </label>
-            <input type="number" id="bv-usd-rate" value="1450" min="500" step="10"
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <label for="bv-usd-rate" class="block text-xs font-bold uppercase tracking-wider text-slate-700">
+                Tipo de cambio dólar (ARS)
+              </label>
+              <span class="text-[11px] text-slate-500">$800 a $10.000</span>
+            </div>
+            <input type="number" id="bv-usd-rate" value="1450" min="800" max="10000" step="10"
                    class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm font-semibold text-slate-900">
           </div>
 
@@ -333,10 +339,13 @@
           </div>
 
           <div>
-            <label for="bv-monthly" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
-              Abono / mantenimiento mensual en ARS (poné 0 si no te dijeron)
-            </label>
-            <input type="number" id="bv-monthly" value="65000" min="0" step="5000"
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <label for="bv-monthly" class="block text-xs font-bold uppercase tracking-wider text-slate-700">
+                Abono mensual en ARS (0 si no hay)
+              </label>
+              <span class="text-[11px] text-slate-500">Máx. $5.000.000/mes</span>
+            </div>
+            <input type="number" id="bv-monthly" value="65000" min="0" max="5000000" step="5000"
                    class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm font-semibold text-slate-900 focus:bg-white focus:outline-hidden focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
           </div>
 
@@ -396,7 +405,7 @@
           <div class="grid sm:grid-cols-2 gap-3">
             <div class="p-4 rounded-2xl bg-white/[0.04] border border-white/[0.08]">
               <span class="block text-[11px] uppercase tracking-wider text-slate-400 mb-1">Costo real a 12 meses</span>
-              <div id="bv-year1-total" class="font-display font-extrabold text-2xl text-white tabular-nums">$1.330.000 ARS</div>
+              <div id="bv-year1-total" class="font-display font-extrabold text-xl sm:text-2xl text-white tabular-nums">$1.330.000 ARS</div>
               <span class="text-[11px] text-slate-400">Creación + 12 meses de abono</span>
             </div>
             <div class="p-4 rounded-2xl bg-emerald-950/60 border border-emerald-500/30">
@@ -439,16 +448,6 @@
 
       <!-- ARTÍCULO EDITORIAL DE SOPORTE -->
       <article class="max-w-3xl mx-auto space-y-8 text-slate-700 leading-relaxed">
-        <figure class="rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-xs">
-          <img src="/images/guia_validador_presupuesto_web.png"
-               alt="Validador gratuito de presupuestos de páginas web en Argentina para detectar costos ocultos y letra chica"
-               width="1200" height="675" loading="eager" fetchpriority="high" decoding="async"
-               class="w-full h-auto object-cover">
-          <figcaption class="px-4 py-3 text-xs text-slate-500 bg-slate-50 border-t border-slate-100 text-center">
-            Comparar el costo total a 12 meses y la titularidad del dominio evita sorpresas después de transferir la seña.
-          </figcaption>
-        </figure>
-
         <section class="space-y-4">
           <h2 class="text-2xl sm:text-3xl font-extrabold font-display text-slate-900">
             Las 4 trampas más frecuentes en presupuestos de páginas web en Argentina
