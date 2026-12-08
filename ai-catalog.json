@@ -1,30 +1,80 @@
 {
   "$schema": "https://agenticresourcediscovery.org/spec/v1/schema.json",
   "name": "Erik Website",
-  "description": "Desarrollo de páginas web profesionales y ultrarrápidas de alta conversión para comercios, profesionales y PyMEs en Argentina.",
+  "description": "Plataforma de ingeniería web de alta conversión, desarrollo a medida en código limpio y consultoría SEO técnica (AEO/GEO) en San Juan y toda Argentina.",
   "url": "https://erikwebsite.com/",
   "provider": {
     "name": "Erik Ladstatter",
-    "url": "https://erikwebsite.com/"
+    "url": "https://erikwebsite.com/",
+    "email": "erik@erikwebsite.com",
+    "telephone": "+5492645185359"
   },
   "resources": [
     {
-      "name": "Servicio de Diseño Web Pro",
+      "name": "Servicio de Diseño Web y Landings Modo Funnel (Argentina)",
       "type": "service",
       "url": "https://erikwebsite.com/",
-      "description": "Sitios web rápidos con botón directo a WhatsApp y optimización de Google Maps por $150.000 ARS."
+      "description": "Landing o web de 1 sección en código limpio ultrarrápido (< 1s) con WhatsApp, Google Maps y GA4 por $150.000 ARS pago único (entrega en 3 a 5 días hábiles) + mantenimiento opcional $20.000 ARS/mes desde el 2° mes (1° mes gratis)."
     },
     {
-      "name": "Diseño Web en San Juan",
+      "name": "Auditoría SEO Técnica, Velocidad Core Web Vitals y Posicionamiento",
+      "type": "service",
+      "url": "https://erikwebsite.com/auditoria-seo/",
+      "description": "Auditoría SEO técnica llave en mano (Done-For-You) con autodiagnóstico interactivo para sitios existentes en WordPress, Tiendanube, Wix, Shopify o código propio."
+    },
+    {
+      "name": "Diseño Web y Consultor SEO en San Juan",
       "type": "service",
       "url": "https://erikwebsite.com/san-juan/",
-      "description": "Desarrollo local en San Juan Capital, Rivadavia, Santa Lucía y Rawson."
+      "description": "Desarrollo web y posicionamiento en Google Maps para comercios, empresas y profesionales en San Juan Capital, Rivadavia, Santa Lucía y Rawson."
     },
     {
-      "name": "Blog y Guías de Presencia Digital",
+      "name": "International Web Design & Technical SEO Services (USD)",
+      "type": "service",
+      "url": "https://erikwebsite.com/en/",
+      "description": "Custom sub-second landing pages ($199 USD one-time + optional $20 USD/mo maintenance, 1st month free) and Technical SEO Audits ($150 USD one-time; done-for-you fixes from $250 USD)."
+    },
+    {
+      "name": "Catálogo de 15 Demos Interactivas por Rubro",
+      "type": "demo",
+      "url": "https://erikwebsite.com/demos/",
+      "description": "Hub filtrable con 15 demos interactivas reales listas para probar en vivo: abogados, arquitectura, contable, odontología, restaurantes, pilates, fitness, eventos, estética, funnel y turismo."
+    },
+    {
+      "name": "Demo Plataforma Multipágina para Agencias de Viajes (7 Páginas)",
+      "type": "demo",
+      "url": "https://erikwebsite.com/demos/agencia-viajes/",
+      "description": "Plataforma turística multipágina con hubs San Juan, Argentina e Internacional, cotizador a WhatsApp y arquitectura SEO ($1.500.000 ARS hasta 30 salidas + $100.000 ARS/mes)."
+    },
+    {
+      "name": "Validador Gratuito de Presupuestos de Páginas Web (Argentina)",
+      "type": "tool",
+      "url": "https://erikwebsite.com/blog/validador-presupuesto-pagina-web-argentina/",
+      "description": "Herramienta gratuita interactiva para auditar presupuestos de agencias o freelancers en ARS o USD, calcular costo real a 12 meses y detectar costos ocultos o riesgo de secuestro de dominio."
+    },
+    {
+      "name": "Calculadora de Comisiones Tiendanube vs. Shopify Argentina",
+      "type": "tool",
+      "url": "https://erikwebsite.com/blog/calculadora-comisiones-tiendanube-shopify-argentina/",
+      "description": "Calculadora interactiva en pesos y dólares que compara abonos y comisiones de Tiendanube, Shopify y Mercado Pago frente a una web o catálogo propio sin comisiones."
+    },
+    {
+      "name": "Generador de Link y QR de Reseñas de Google Maps Gratis",
+      "type": "tool",
+      "url": "https://erikwebsite.com/blog/generador-link-resenas-google-maps-gratis/",
+      "description": "Generador gratuito sin caducidad de enlace directo, código QR de alta resolución y tarjeta imprimible de mostrador para pedir reseñas en Google Maps."
+    },
+    {
+      "name": "Generador de Link y Código QR de WhatsApp Gratis",
+      "type": "tool",
+      "url": "https://erikwebsite.com/blog/generador-link-qr-whatsapp-gratis/",
+      "description": "Herramienta gratuita sin vencimiento para crear enlaces wa.me personalizados, códigos QR descargables y cartel imprimible para locales."
+    },
+    {
+      "name": "Blog y Guías de Diseño Web, Google Maps y SEO (202 Guías y Herramientas)",
       "type": "documentation",
       "url": "https://erikwebsite.com/blog/",
-      "description": "Artículos informativos sobre costos de páginas web en Argentina, Google Maps y conversión a WhatsApp."
+      "description": "202 guías prácticas y herramientas interactivas sobre precios web en Argentina, Google Maps, dominios NIC.ar, correo corporativo, analítica GA4 y posicionamiento SEO/IA."
     }
   ]
 }
