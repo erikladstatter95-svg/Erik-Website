@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <!-- Filtro de Trafico Interno (Capa 1: ?soy_erik=1 / localhost / localStorage) -->
+  <script id="ew-internal-filter">
+    (function() {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik');
+        if (mode === '1') {
+          localStorage.setItem('ew_ignore_analytics', '1');
+        } else if (mode === '0') {
+          localStorage.removeItem('ew_ignore_analytics');
+        }
+        if (
+          window.location.hostname === 'localhost' ||
+          window.location.hostname === '127.0.0.1' ||
+          localStorage.getItem('ew_ignore_analytics') === '1'
+        ) {
+          window._ewIgnoreAnalytics = true;
+          window['ga-disable-G-KWD0WYVK4J'] = true;
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cómo Poner el Botón de WhatsApp en tu Página Web (2026)</title>
+  <meta name="description" content="Cómo poner el botón de WhatsApp en tu página web sin plugins pesados: código HTML liviano, enlace wa.me correcto, medición en GA4 y conexión con Google Maps.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://erikwebsite.com/blog/como-poner-boton-whatsapp-pagina-web/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Cómo Poner el Botón de WhatsApp en tu Página Web (2026)">
+  <meta property="og:description" content="Cómo poner el botón de WhatsApp en tu página web sin plugins pesados: código HTML liviano, enlace wa.me correcto, medición en GA4 y conexión con Google Maps.">
+  <meta property="og:url" content="https://erikwebsite.com/blog/como-poner-boton-whatsapp-pagina-web/">
+  <meta property="og:image" content="https://erikwebsite.com/images/guia_poner_boton_whatsapp_web.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Erik Website">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cómo Poner el Botón de WhatsApp en tu Página Web (2026)">
+  <meta name="twitter:description" content="Cómo poner el botón de WhatsApp en tu página web sin plugins pesados: código HTML liviano, enlace wa.me correcto, medición en GA4 y conexión con Google Maps.">
+  <meta name="twitter:image" content="https://erikwebsite.com/images/guia_poner_boton_whatsapp_web.png">
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/styles/main.css">
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1143177121539028');
+    if (!window._ewIgnoreAnalytics) fbq('track', 'PageView');
+  </script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWD0WYVK4J"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (!window._ewIgnoreAnalytics) {
+      gtag('js', new Date());
+      gtag('config', 'G-KWD0WYVK4J');
+    }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "Cómo Poner un Botón de WhatsApp en tu Página Web y Google Maps",
+        "description": "Cómo poner el botón de WhatsApp en tu página web sin plugins pesados: código HTML liviano, enlace wa.me correcto, medición en GA4 y conexión con Google Maps.",
+        "url": "https://erikwebsite.com/blog/como-poner-boton-whatsapp-pagina-web/",
+        "datePublished": "2026-12-09T12:50:00-03:00",
+        "dateModified": "2026-12-09T12:50:00-03:00",
+        "image": "https://erikwebsite.com/images/guia_poner_boton_whatsapp_web.png",
+        "author": {
+          "@type": "Person",
+          "name": "Erik Ladstatter",
+          "url": "https://erikwebsite.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Erik Website",
+          "url": "https://erikwebsite.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://erikwebsite.com/images/logo_erikwebsite_ig.png"
+          }
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://erikwebsite.com/blog/como-poner-boton-whatsapp-pagina-web/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://erikwebsite.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://erikwebsite.com/blog/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Cómo Poner Botón de WhatsApp en Web",
+            "item": "https://erikwebsite.com/blog/como-poner-boton-whatsapp-pagina-web/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Cómo escribo correctamente mi número de Argentina en un enlace wa.me?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Para celulares de Argentina usá siempre 549 seguido del código de área sin el 0 y el número sin el 15, sin espacios ni signos. Por ejemplo: https://wa.me/5492645185359."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Conviene usar un plugin de WordPress o un botón HTML directo para WhatsApp?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Siempre conviene un enlace HTML limpio con icono SVG. Muchos plugins de chat cargan scripts externos de 100 a 300 KB que empeoran la velocidad móvil (INP y LCP) y pueden quedar vulnerables si no se actualizan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Por qué es clave agregar un mensaje prearmado en el botón de WhatsApp?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Un texto prearmado elimina la fricción de pensar qué escribir y te permite identificar de qué página o servicio vino cada consulta apenas entra el chat."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo agrego el botón de WhatsApp en mi ficha de Google Maps?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Entrás a Google Business Profile con tu cuenta administradora, tocás Editar perfil, bajás hasta Contacto, elegís Chat y pegás tu enlace oficial wa.me con prefijo 549 para que aparezca el acceso directo en el mapa."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Puedo medir en Google Analytics 4 y Meta Ads cuánta gente toca el botón?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Conectando un evento de clic sobre los enlaces wa.me disparás generate_lead en GA4 y Contact en el Píxel de Meta para saber exactamente qué anuncio o página te trae consultas reales."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Dónde conviene ubicar el botón de WhatsApp en una página web?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La mejor combinación es un botón principal visible arriba del pliegue, botones contextuales junto a cada servicio o precio y un botón flotante discreto abajo a la derecha que no tape el texto en celular."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- Google Preferred Sources (Subscribe with Google) -->
+  <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
+</head>
+<body class="bg-[#fafafa] text-slate-900 font-sans antialiased">
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1143177121539028&ev=PageView&noscript=1" alt="" />
+  </noscript>
+
+  <header id="main-nav" class="sticky top-0 z-50 transition-all duration-300 bg-white/90 backdrop-blur-md border-b border-black/[0.06]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="/" class="font-display font-bold text-lg sm:text-xl text-neutral-900 tracking-tight flex items-center">
+        <span>Erik <span class="text-emerald-600">Website</span></span>
+      </a>
+
+      <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-6 text-[13px] font-medium text-neutral-600 tracking-tight">
+        <a href="/" class="hover:text-neutral-900 transition-colors">Inicio</a>
+        <a href="/auditoria-seo/" class="hover:text-emerald-700 transition-colors font-semibold text-emerald-600">Auditoría SEO</a>
+        <a href="/san-juan/" class="hover:text-emerald-700 transition-colors font-semibold text-neutral-600">San Juan</a>
+        <a href="/blog/" class="text-emerald-700 font-semibold border-b-2 border-emerald-600 pb-0.5">Blog</a>
+      </nav>
+
+      <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20Le%C3%AD%20tu%20gu%C3%ADa%20sobre%20el%20bot%C3%B3n%20de%20WhatsApp%20y%20quiero%20una%20web%20optimizada%20para%20recibir%20consultas."
+         target="_blank"
+         rel="noopener noreferrer"
+         class="inline-flex items-center gap-2 bg-gradient-to-b from-emerald-500 to-emerald-600 shadow-[0_4px_12px_rgba(16,185,129,0.28)] hover:brightness-105 active:scale-[0.98] text-white font-semibold text-xs sm:text-sm px-4 py-2 rounded-full transition-all duration-150 cursor-pointer whitespace-nowrap">
+        <svg aria-hidden="true" class="w-4 h-4 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
+        </svg>
+        <span>Consultar por WhatsApp</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+    <nav aria-label="Breadcrumb" class="text-xs text-slate-500 mb-6 flex items-center gap-2 flex-wrap">
+      <a href="/" class="hover:text-emerald-700">Inicio</a>
+      <span>/</span>
+      <a href="/blog/" class="hover:text-emerald-700">Blog</a>
+      <span>/</span>
+      <span class="text-slate-700 font-medium">Botón de WhatsApp en Página Web</span>
+    </nav>
+
+    <article>
+      <header class="mb-8">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800">
+            WhatsApp &amp; Conversión
+          </span>
+          <span class="text-xs text-slate-400">Actualizado 9 de diciembre de 2026 · 6 min de lectura</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-4xl font-extrabold font-display tracking-tight text-slate-900 leading-[1.15] mb-6">
+          Cómo Poner un Botón de WhatsApp en tu Página Web y Google Maps
+        </h1>
+
+        <!-- BLOQUE DE RESPUESTA DIRECTA AEO / GEO -->
+        <div class="p-5 sm:p-6 rounded-2xl bg-emerald-50/70 border border-emerald-200/80 mb-8">
+          <p class="text-xs font-bold uppercase tracking-wider text-emerald-800 mb-2">
+            Respuesta Directa
+          </p>
+          <p class="text-sm sm:text-base text-slate-800 leading-relaxed">
+            Para <strong>poner el botón de WhatsApp en tu página web</strong> sin frenar la carga móvil, evitá plugins pesados y pegá un enlace HTML limpio con el formato oficial <code>wa.me/[549 + área sin 0 + número sin 15]</code> más un mensaje prearmado. En dos minutos también podés activar el mismo link dentro de tu ficha de Google Maps.
+          </p>
+        </div>
+
+        <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-900">
+          <img src="/images/guia_poner_boton_whatsapp_web.png"
+               alt="Dueño de comercio argentino probando el botón flotante de WhatsApp de su página web desde la computadora y el celular"
+               width="1200" height="675"
+               loading="eager" decoding="async"
+               class="w-full h-auto object-cover">
+        </figure>
+      </header>
+
+      <div class="prose prose-slate max-w-none space-y-6 text-base leading-relaxed">
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          1. Cómo armar bien tu enlace wa.me en Argentina (el error del 0 y el 15)
+        </h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          La falla más común en sitios argentinos es copiar el teléfono con guiones, el 0 adelante de la característica o el 15 intermedio. Cuando hacés eso, WhatsApp muestra "número inválido" y perdés la consulta en seco.
+        </p>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          El formato oficial en Argentina siempre sigue esta regla: <code>549</code> + código de área sin el <code>0</code> + número sin el <code>15</code>. Si querés generar el enlace codificado, el botón HTML y hasta un cartel QR para el local sin tipear nada a mano, usá gratis nuestro <a href="/blog/generador-link-qr-whatsapp-gratis/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">Generador de Link y QR de WhatsApp</a>.
+        </p>
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          2. Código HTML liviano para botón flotante (0 plugins, 0 lentitud)
+        </h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Muchos sitios en WordPress instalan widgets de terceros que cargan 200 KB de JavaScript externo solo para dibujar un círculo verde. Ese peso extra daña la velocidad móvil en 4G. Con este bloque liviano antes de <code>&lt;/body&gt;</code> resolvés el botón flotante en menos de 1 KB:
+        </p>
+        <pre class="p-4 rounded-2xl bg-slate-900 text-emerald-300 text-xs overflow-x-auto leading-relaxed"><code>&lt;a href="https://wa.me/5492645185359?text=Hola!%20Vi%20tu%20web%20y%20quiero%20consultar."
+   target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp"
+   style="position:fixed;right:20px;bottom:20px;z-index:50;background:#10b981;color:#fff;padding:12px 18px;border-radius:9999px;font-weight:700;text-decoration:none;box-shadow:0 10px 25px rgba(16,185,129,.35);"&gt;
+  Consultar por WhatsApp
+&lt;/a&gt;</code></pre>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Cambiá únicamente el número por tu celular argentino y adaptá el texto después de <code>?text=</code>. Usá mensajes distintos en cada sección (por ejemplo "Quiero consultar por implantes" o "Quiero presupuesto para mudanza") para saber qué servicio genera más interés.
+        </p>
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          3. Cómo sumar WhatsApp a tu ficha de Google Maps e Instagram
+        </h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Conectar el mismo enlace oficial en todos tus puntos de contacto cierra el círculo de consultas:
+        </p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Google Maps (Google Business Profile):</strong> entrá a Editar perfil, bajá hasta <strong>Contacto &gt; Chat</strong>, elegí WhatsApp y pegá tu URL oficial de <code>wa.me</code> con prefijo <code>549</code>. Si todavía no creaste tu ficha, seguí nuestra guía de <a href="/blog/como-poner-agregar-negocio-local-google-maps-gratis/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">cómo poner tu negocio en Google Maps gratis</a>.</li>
+          <li><strong>Instagram y Facebook:</strong> evitá poner solo un enlace suelto en la bio. Mandá a la gente a tu propia página web rápida donde ven tus precios, trabajos y reseñas antes de tocar el botón de WhatsApp; así filtrás curiosos (mirá <a href="/blog/whatsapp-business-vs-pagina-web-ventas-argentina/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">WhatsApp Business vs. página web</a>).</li>
+        </ul>
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          4. Cómo medir cada clic al botón en Google Analytics 4 y Meta Ads
+        </h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Poner el botón sin medirlo te deja a ciegas si pagás anuncios. Cada clic en un enlace <code>wa.me</code> debe disparar dos eventos concretos: <code>generate_lead</code> en Google Analytics 4 y <code>Contact</code> en el Píxel de Meta.
+        </p>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Podés ver el paso a paso completo en nuestra guía para <a href="/blog/como-instalar-google-analytics-4-ga4-medir-clics-whatsapp/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">instalar GA4 y medir clics a WhatsApp</a> y en la guía del <a href="/blog/que-es-pixel-de-meta-para-que-sirve-instalar-web/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">Píxel de Meta para anuncios</a>. En todas las Landings que desarrollamos en Erik Website esa medición ya viene configurada y probada desde el día uno.
+        </p>
+
+        <!-- CTA COMERCIAL -->
+        <div class="my-10 p-6 sm:p-8 rounded-3xl bg-slate-900 text-white border border-slate-800 shadow-xl not-prose">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-400 mb-2">
+            Web Lista para Recibir Consultas · $150.000 ARS Pago Único
+          </span>
+          <h3 class="text-xl sm:text-2xl font-extrabold font-display mb-3">
+            ¿Querés una página web rápida con botones a WhatsApp medidos en GA4 y Meta?
+          </h3>
+          <p class="text-slate-300 text-sm leading-relaxed mb-6">
+            Armamos tu Landing comercial en 3 a 5 días hábiles con botones contextuales, cotizador o catálogo a WhatsApp, medición completa y 1° mes de mantenimiento gratis (luego $20.000/mes opcional).
+          </p>
+          <div class="flex flex-col sm:flex-row items-center gap-3.5">
+            <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20Quiero%20una%20web%20r%C3%A1pida%20con%20botones%20de%20WhatsApp%20medidos%20en%20GA4%20y%20Meta."
+               target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm px-6 py-3.5 rounded-xl transition-all cursor-pointer shadow-lg">
+              <span>Consultar por WhatsApp</span>
+            </a>
+            <a href="/blog/generador-link-qr-whatsapp-gratis/"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 text-white font-semibold text-sm px-6 py-3.5 rounded-xl border border-white/15 transition-all">
+              <span>Usar Generador de Link y QR</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- PREGUNTAS FRECUENTES -->
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 pt-4">
+          Preguntas frecuentes
+        </h2>
+        <div class="space-y-4">
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Cómo escribo correctamente mi número de Argentina en un enlace wa.me?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Para celulares de Argentina usá siempre 549 seguido del código de área sin el 0 y el número sin el 15, sin espacios ni signos. Por ejemplo: https://wa.me/5492645185359.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Conviene usar un plugin de WordPress o un botón HTML directo para WhatsApp?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Siempre conviene un enlace HTML limpio con icono SVG. Muchos plugins de chat cargan scripts externos de 100 a 300 KB que empeoran la velocidad móvil (INP y LCP) y pueden quedar vulnerables si no se actualizan.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Por qué es clave agregar un mensaje prearmado en el botón de WhatsApp?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Un texto prearmado elimina la fricción de pensar qué escribir y te permite identificar de qué página o servicio vino cada consulta apenas entra el chat.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Cómo agrego el botón de WhatsApp en mi ficha de Google Maps?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Entrás a Google Business Profile con tu cuenta administradora, tocás Editar perfil, bajás hasta Contacto, elegís Chat y pegás tu enlace oficial wa.me con prefijo 549 para que aparezca el acceso directo en el mapa.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Puedo medir en Google Analytics 4 y Meta Ads cuánta gente toca el botón?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Sí. Conectando un evento de clic sobre los enlaces wa.me disparás generate_lead en GA4 y Contact en el Píxel de Meta para saber exactamente qué anuncio o página te trae consultas reales.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Dónde conviene ubicar el botón de WhatsApp en una página web?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">La mejor combinación es un botón principal visible arriba del pliegue, botones contextuales junto a cada servicio o precio y un botón flotante discreto abajo a la derecha que no tape el texto en celular.</p>
+          </details>
+        </div>
+
+      </div>
+
+      <!-- Modulo Google Preferred Source (Fuente Preferida en Google) -->
+      <div class="mt-12 p-6 sm:p-7 rounded-3xl bg-neutral-50/80 border border-black/[0.06] shadow-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 not-prose">
+        <div class="flex items-start sm:items-center gap-4">
+          <div class="w-10 h-10 rounded-2xl bg-white border border-black/[0.08] shadow-2xs flex items-center justify-center flex-shrink-0">
+            <svg aria-hidden="true" class="w-5 h-5" viewBox="0 0 24 24">
+              <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+              <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+              <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/>
+              <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/>
+            </svg>
+          </div>
+          <div>
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 text-[10px] font-bold uppercase tracking-wider mb-1 border border-emerald-100/80">
+              Google Search &amp; AI Overviews
+            </div>
+            <h4 class="font-bold text-sm sm:text-base text-neutral-900 tracking-tight">¿Te resultó útil esta guía de erikwebsite.com?</h4>
+            <p class="text-xs text-neutral-500 leading-relaxed max-w-xl">
+              Agreganos como <strong>fuente preferida</strong> en Google para que nuestros tutoriales de diseño web y SEO aparezcan prioritarios con la etiqueta «Preferida» en tus búsquedas y respuestas de IA.
+            </p>
+          </div>
+        </div>
+        <div class="flex-shrink-0 w-full sm:w-auto flex justify-start sm:justify-end">
+          <div google-add-preferred-source-btn data-theme="light" data-lang="es"></div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#161617] text-neutral-400 py-10 border-t border-white/[0.08] text-xs overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-5 text-center sm:text-left">
+        <div class="space-y-1">
+          <a href="/" class="font-display font-semibold text-white tracking-tight text-sm hover:text-emerald-400 transition-colors">
+            erikwebsite.com
+          </a>
+          <p class="text-neutral-400 text-xs">
+            Diseño web a medida y consultoría SEO técnica en Argentina.
+          </p>
+          <p class="text-neutral-400 text-xs pt-0.5">
+            <a href="tel:+5492645185359" class="text-neutral-200 hover:text-emerald-400 transition-colors">+54 9 264 518-5359</a>
+            <span class="mx-1.5 text-neutral-600">·</span>
+            <!--email_off--><a href="mailto:erik@erikwebsite.com" class="text-neutral-200 hover:text-emerald-400 transition-colors">erik@erikwebsite.com</a><!--/email_off-->
+          </p>
+        </div>
+        <nav aria-label="Navegación del pie de página" class="flex flex-wrap items-center justify-center sm:justify-end gap-x-6 gap-y-2.5 text-xs">
+          <a href="/" class="text-neutral-300 hover:text-white transition-colors">Inicio</a>
+          <a href="/demos/" class="text-neutral-300 hover:text-white transition-colors">Demos</a>
+          <a href="/auditoria-seo/" class="text-emerald-400 hover:text-emerald-300 font-medium transition-colors">Auditoría SEO</a>
+          <a href="/san-juan/" class="text-neutral-300 hover:text-white transition-colors">San Juan</a>
+          <a href="/blog/" class="text-neutral-300 hover:text-white transition-colors">Blog</a>
+          <a href="/terminos" class="text-neutral-400 hover:text-white transition-colors">Términos y Condiciones</a>
+        </nav>
+      </div>
+      <div class="mt-8 pt-6 border-t border-white/[0.08] flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left text-[11px] text-neutral-500">
+        <p>© 2026 erikwebsite.com · Erik Ladstatter. Todos los derechos reservados.</p>
+        <p>San Juan, Argentina • Diseñado y optimizado para celulares.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

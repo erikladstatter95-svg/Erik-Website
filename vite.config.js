@@ -277,6 +277,12 @@ export default defineConfig({
         blog_generador_link_resenas_google_maps_gratis: resolve(__dirname, 'blog/generador-link-resenas-google-maps-gratis/index.html'),
         blog_calculadora_comisiones_tiendanube_shopify_argentina: resolve(__dirname, 'blog/calculadora-comisiones-tiendanube-shopify-argentina/index.html'),
         blog_validador_presupuesto_pagina_web_argentina: resolve(__dirname, 'blog/validador-presupuesto-pagina-web-argentina/index.html'),
+        blog_crear_pagina_web_con_ia_conviene: resolve(__dirname, 'blog/crear-pagina-web-con-ia-conviene/index.html'),
+        blog_landing_page_vs_pagina_web_argentina: resolve(__dirname, 'blog/landing-page-vs-pagina-web-argentina/index.html'),
+        blog_data_fiscal_arca_boton_arrepentimiento_pagina_web: resolve(__dirname, 'blog/data-fiscal-arca-boton-arrepentimiento-pagina-web/index.html'),
+        blog_como_poner_boton_whatsapp_pagina_web: resolve(__dirname, 'blog/como-poner-boton-whatsapp-pagina-web/index.html'),
+        blog_alternativas_mercado_shops_argentina: resolve(__dirname, 'blog/alternativas-mercado-shops-argentina/index.html'),
+        blog_framer_webflow_argentina_precios_conviene: resolve(__dirname, 'blog/framer-webflow-argentina-precios-conviene/index.html'),
         demos_index: resolve(__dirname, 'demos/index.html'),
         // Propuestas privadas a clientes (noindex)
         propuestas_template: resolve(__dirname, 'propuestas/template/index.html'),

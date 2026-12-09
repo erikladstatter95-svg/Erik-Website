@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <!-- Filtro de Trafico Interno (Capa 1: ?soy_erik=1 / localhost / localStorage) -->
+  <script id="ew-internal-filter">
+    (function() {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik');
+        if (mode === '1') {
+          localStorage.setItem('ew_ignore_analytics', '1');
+        } else if (mode === '0') {
+          localStorage.removeItem('ew_ignore_analytics');
+        }
+        if (
+          window.location.hostname === 'localhost' ||
+          window.location.hostname === '127.0.0.1' ||
+          localStorage.getItem('ew_ignore_analytics') === '1'
+        ) {
+          window._ewIgnoreAnalytics = true;
+          window['ga-disable-G-KWD0WYVK4J'] = true;
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Fiscal ARCA y Botón de Arrepentimiento en tu Web AR</title>
+  <meta name="description" content="Cómo poner el QR Data Fiscal ARCA (ex AFIP F.960/D) y el Botón de Arrepentimiento en tu página web o tienda online en Argentina para cumplir y dar confianza.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://erikwebsite.com/blog/data-fiscal-arca-boton-arrepentimiento-pagina-web/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Data Fiscal ARCA y Botón de Arrepentimiento en tu Web AR">
+  <meta property="og:description" content="Cómo poner el QR Data Fiscal ARCA (ex AFIP F.960/D) y el Botón de Arrepentimiento en tu página web o tienda online en Argentina para cumplir y dar confianza.">
+  <meta property="og:url" content="https://erikwebsite.com/blog/data-fiscal-arca-boton-arrepentimiento-pagina-web/">
+  <meta property="og:image" content="https://erikwebsite.com/images/guia_data_fiscal_arca_pagina_web.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Erik Website">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Data Fiscal ARCA y Botón de Arrepentimiento en tu Web AR">
+  <meta name="twitter:description" content="Cómo poner el QR Data Fiscal ARCA (ex AFIP F.960/D) y el Botón de Arrepentimiento en tu página web o tienda online en Argentina para cumplir y dar confianza.">
+  <meta name="twitter:image" content="https://erikwebsite.com/images/guia_data_fiscal_arca_pagina_web.png">
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/styles/main.css">
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1143177121539028');
+    if (!window._ewIgnoreAnalytics) fbq('track', 'PageView');
+  </script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWD0WYVK4J"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (!window._ewIgnoreAnalytics) {
+      gtag('js', new Date());
+      gtag('config', 'G-KWD0WYVK4J');
+    }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "Data Fiscal ARCA (ex AFIP) y Botón de Arrepentimiento en tu Web",
+        "description": "Cómo poner el QR Data Fiscal ARCA (ex AFIP F.960/D) y el Botón de Arrepentimiento en tu página web o tienda online en Argentina para cumplir y dar confianza.",
+        "url": "https://erikwebsite.com/blog/data-fiscal-arca-boton-arrepentimiento-pagina-web/",
+        "datePublished": "2026-12-09T12:50:00-03:00",
+        "dateModified": "2026-12-09T12:50:00-03:00",
+        "image": "https://erikwebsite.com/images/guia_data_fiscal_arca_pagina_web.png",
+        "author": {
+          "@type": "Person",
+          "name": "Erik Ladstatter",
+          "url": "https://erikwebsite.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Erik Website",
+          "url": "https://erikwebsite.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://erikwebsite.com/images/logo_erikwebsite_ig.png"
+          }
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://erikwebsite.com/blog/data-fiscal-arca-boton-arrepentimiento-pagina-web/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://erikwebsite.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://erikwebsite.com/blog/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Data Fiscal ARCA y Botón de Arrepentimiento",
+            "item": "https://erikwebsite.com/blog/data-fiscal-arca-boton-arrepentimiento-pagina-web/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Es obligatorio poner el QR Data Fiscal de ARCA (ex AFIP) en mi página web?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, corresponde a todos los contribuyentes en Argentina que realicen operaciones de venta de bienes o prestación de servicios a través de sitios web. Se genera el Formulario 960/D desde tu cuenta con Clave Fiscal y se enlaza en el pie de página de tu sitio."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo saco el código HTML del Data Fiscal desde ARCA?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ingresás con CUIT y Clave Fiscal al portal de ARCA, habilitás el servicio Formulario 960/D Data Fiscal, declarás la URL exacta de tu sitio web y copiás el enlace oficial del QR para insertarlo en el footer de tu página."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué sitios deben tener el Botón de Arrepentimiento en Argentina?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La Resolución 424/2020 de Defensa del Consumidor exige que todo comercio que venda productos o servicios online a consumidores finales incluya un Botón de Arrepentimiento visible en el primer acceso, sin obligar a crear usuario ni iniciar sesión."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto tiempo tiene un cliente para usar el Botón de Arrepentimiento?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La Ley 24.240 otorga 10 días corridos desde la compra o la recepción del producto para revocar la operación sin costo. Al completar el pedido de arrepentimiento, el comercio debe responder con un código de gestión dentro de las 24 horas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué pasa si mi web solo muestra servicios y cierra consultas por WhatsApp?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Si tu web no procesa cobros directos online, igual suma credibilidad colocar tu Data Fiscal en el footer, tus datos reales de contacto, localidad y una página clara de Términos y Condiciones para transmitir respaldo comercial."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Poner Data Fiscal y avisos legales ayuda también al posicionamiento y la confianza?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Google evalúa señales de confianza y transparencia del negocio (identidad clara, datos de contacto verificables y políticas visibles), y además reduce el miedo del comprador argentino al transferir o pagar online."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- Google Preferred Sources (Subscribe with Google) -->
+  <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
+</head>
+<body class="bg-[#fafafa] text-slate-900 font-sans antialiased">
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1143177121539028&ev=PageView&noscript=1" alt="" />
+  </noscript>
+
+  <header id="main-nav" class="sticky top-0 z-50 transition-all duration-300 bg-white/90 backdrop-blur-md border-b border-black/[0.06]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="/" class="font-display font-bold text-lg sm:text-xl text-neutral-900 tracking-tight flex items-center">
+        <span>Erik <span class="text-emerald-600">Website</span></span>
+      </a>
+
+      <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-6 text-[13px] font-medium text-neutral-600 tracking-tight">
+        <a href="/" class="hover:text-neutral-900 transition-colors">Inicio</a>
+        <a href="/auditoria-seo/" class="hover:text-emerald-700 transition-colors font-semibold text-emerald-600">Auditoría SEO</a>
+        <a href="/san-juan/" class="hover:text-emerald-700 transition-colors font-semibold text-neutral-600">San Juan</a>
+        <a href="/blog/" class="text-emerald-700 font-semibold border-b-2 border-emerald-600 pb-0.5">Blog</a>
+      </nav>
+
+      <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20Le%C3%AD%20tu%20gu%C3%ADa%20sobre%20Data%20Fiscal%20ARCA%20y%20Bot%C3%B3n%20de%20Arrepentimiento%20y%20quiero%20dejar%20mi%20web%20en%20regla."
+         target="_blank"
+         rel="noopener noreferrer"
+         class="inline-flex items-center gap-2 bg-gradient-to-b from-emerald-500 to-emerald-600 shadow-[0_4px_12px_rgba(16,185,129,0.28)] hover:brightness-105 active:scale-[0.98] text-white font-semibold text-xs sm:text-sm px-4 py-2 rounded-full transition-all duration-150 cursor-pointer whitespace-nowrap">
+        <svg aria-hidden="true" class="w-4 h-4 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
+        </svg>
+        <span>Consultar por WhatsApp</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+    <nav aria-label="Breadcrumb" class="text-xs text-slate-500 mb-6 flex items-center gap-2 flex-wrap">
+      <a href="/" class="hover:text-emerald-700">Inicio</a>
+      <span>/</span>
+      <a href="/blog/" class="hover:text-emerald-700">Blog</a>
+      <span>/</span>
+      <span class="text-slate-700 font-medium">Data Fiscal ARCA y Botón de Arrepentimiento</span>
+    </nav>
+
+    <article>
+      <header class="mb-8">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800">
+            Legal &amp; Data Fiscal AR
+          </span>
+          <span class="text-xs text-slate-400">Actualizado 9 de diciembre de 2026 · 6 min de lectura</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-4xl font-extrabold font-display tracking-tight text-slate-900 leading-[1.15] mb-6">
+          Data Fiscal ARCA (ex AFIP) y Botón de Arrepentimiento en tu Web
+        </h1>
+
+        <!-- BLOQUE DE RESPUESTA DIRECTA AEO / GEO -->
+        <div class="p-5 sm:p-6 rounded-2xl bg-emerald-50/70 border border-emerald-200/80 mb-8">
+          <p class="text-xs font-bold uppercase tracking-wider text-emerald-800 mb-2">
+            Respuesta Directa
+          </p>
+          <p class="text-sm sm:text-base text-slate-800 leading-relaxed">
+            Para dejar en regla tu sitio comercial en Argentina necesitás dos elementos visibles: el <strong>QR Data Fiscal de ARCA (Formulario 960/D)</strong> en el pie de página para comercios con venta web, y el <strong>Botón de Arrepentimiento</strong> (Resolución 424/2020) en el primer acceso si vendés online a consumidores finales. Ambos evitan multas y dan respaldo real al comprador.
+          </p>
+        </div>
+
+        <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-900">
+          <img src="/images/guia_data_fiscal_arca_pagina_web.png"
+               alt="Mostrador comercial en Argentina con código QR Data Fiscal junto a laptop y tablet de pedidos online"
+               width="1200" height="675"
+               loading="eager" decoding="async"
+               class="w-full h-auto object-cover">
+        </figure>
+      </header>
+
+      <div class="prose prose-slate max-w-none space-y-6 text-base leading-relaxed">
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          1. Cómo generar e instalar el QR Data Fiscal ARCA (F.960/D) paso a paso
+        </h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          El Data Fiscal es la versión digital del cartel que ves pegado en las vidrieras físicas. Permite que cualquier cliente verifique tu CUIT y situación fiscal antes de comprarte. Sacarlo lleva menos de cinco minutos desde el portal oficial con tu Clave Fiscal:
+        </p>
+        <ol class="list-decimal pl-6 space-y-2 text-slate-600">
+          <li>Entrá al portal de <strong>ARCA</strong> con tu CUIT y Clave Fiscal (nivel 2 o superior).</li>
+          <li>Si no lo ves en el menú principal, habilitá el servicio <strong>Formulario 960/D - Data Fiscal</strong> desde el Administrador de Relaciones.</li>
+          <li>Cargá el domicilio comercial y la dirección exacta de tu página web (con <code>https://</code>).</li>
+          <li>Generá el código de enlace del formulario: el sistema te entrega una URL verificada y la imagen del QR oficial.</li>
+          <li>Insertá la imagen con el enlace en el <strong>footer (pie de página)</strong> de tu web para que aparezca visible en todas las pantallas.</li>
+        </ol>
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          2. Botón de Arrepentimiento: qué exige la ley argentina en tiendas online
+        </h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Si tu web o tienda vende productos o contrata servicios directos a consumidores finales dentro de Argentina, la <strong>Resolución 424/2020</strong> (reglamentaria de la Ley 24.240 de Defensa del Consumidor) exige un enlace claro llamado <strong>"Botón de Arrepentimiento"</strong>.
+        </p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Ubicación obligatoria:</strong> debe verse en el primer acceso de la portada o en el pie de página de forma directa, sin esconderlo dentro de diez menús.</li>
+          <li><strong>Sin registro previo:</strong> el cliente debe poder completar el reclamo de devolución dentro de los 10 días corridos sin crear cuenta ni recordar contraseñas.</li>
+          <li><strong>Constancia en 24 horas:</strong> una vez enviado el formulario, tu negocio tiene 24 horas para enviar por correo un número de gestión que confirme la revocación.</li>
+          <li><strong>Botón de Baja (servicios por suscripción):</strong> si cobrás abonos mensuales automáticos, la normativa también exige un acceso simple para cancelar el servicio.</li>
+        </ul>
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          3. Checklist legal y de confianza para el pie de página de una web argentina
+        </h2>
+        <div class="overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-xs">
+          <table class="w-full text-left text-sm text-slate-700 bg-white">
+            <thead class="bg-slate-900 text-white text-xs uppercase">
+              <tr>
+                <th class="px-4 py-3.5">Elemento en tu web</th>
+                <th class="px-4 py-3.5">Cuándo aplica</th>
+                <th class="px-4 py-3.5">Impacto en ventas</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200">
+              <tr>
+                <td class="px-4 py-3.5 font-semibold text-slate-900">QR Data Fiscal ARCA (F.960/D)</td>
+                <td class="px-4 py-3.5">Sitios con venta online o prestación de servicios en AR</td>
+                <td class="px-4 py-3.5">Demuestra que detrás hay un comercio real con CUIT</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3.5 font-semibold text-slate-900">Botón de Arrepentimiento</td>
+                <td class="px-4 py-3.5">E-commerce y ventas a consumidor final</td>
+                <td class="px-4 py-3.5">Evita denuncias en Defensa del Consumidor</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3.5 font-semibold text-slate-900">Términos y Política de Privacidad</td>
+                <td class="px-4 py-3.5">Todas las webs con formularios, GA4 o Meta Pixel</td>
+                <td class="px-4 py-3.5">Requisito para pautar en Meta Ads y Google Ads sin bloqueos</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3.5 font-semibold text-slate-900">Certificado SSL (candado HTTPS)</td>
+                <td class="px-4 py-3.5">Obligatorio en el 100% de los sitios</td>
+                <td class="px-4 py-3.5">Sin HTTPS el navegador muestra alerta de "Sitio no seguro"</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Recordá complementar estos avisos con un candado HTTPS activo (mirá nuestra guía de <a href="/blog/seguridad-web-certificados-ssl-https/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">certificados SSL y seguridad web</a>) y un dominio propio a tu nombre (<a href="/blog/como-registrar-dominio-com-ar-nic-argentina/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">cómo registrar tu dominio .com.ar en NIC Argentina</a>). Si cobrás con tarjeta o link de pago, revisá además cómo <a href="/blog/integrar-mercado-pago-pagina-web/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">integrar Mercado Pago en tu página web</a>.
+        </p>
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          4. Aclaración útil: esto es guía técnica, no asesoramiento legal ni contable
+        </h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Cada rubro (farmacias, agencias de viajes con legajo, escribanías, tiendas mayoristas o servicios profesionales) puede tener resoluciones provinciales o sectoriales adicionales. Tu contador te genera el F.960/D en dos minutos y nosotros nos encargamos de dejarlo bien integrado en el diseño, junto con tus términos, candado SSL y formulario de contacto rápido sin ensuciar la estética de tu página.
+        </p>
+
+        <!-- CTA COMERCIAL -->
+        <div class="my-10 p-6 sm:p-8 rounded-3xl bg-slate-900 text-white border border-slate-800 shadow-xl not-prose">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-400 mb-2">
+            Web Profesional y en Regla · Argentina 2026
+          </span>
+          <h3 class="text-xl sm:text-2xl font-extrabold font-display mb-3">
+            ¿Necesitás publicar tu página web profesional con Data Fiscal, SSL y WhatsApp?
+          </h3>
+          <p class="text-slate-300 text-sm leading-relaxed mb-6">
+            Armamos tu Landing de 1 sección por $150.000 ARS pago único en 3 a 5 días hábiles (con 1° mes de mantenimiento gratis y luego $20.000/mes opcional), o auditamos y ponemos al día la web que ya tenés.
+          </p>
+          <div class="flex flex-col sm:flex-row items-center gap-3.5">
+            <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20Quiero%20consultar%20para%20armar%20o%20poner%20al%20d%C3%ADa%20mi%20p%C3%A1gina%20web%20con%20Data%20Fiscal%20y%20SSL."
+               target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm px-6 py-3.5 rounded-xl transition-all cursor-pointer shadow-lg">
+              <span>Consultar por WhatsApp</span>
+            </a>
+            <a href="/demos/"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 text-white font-semibold text-sm px-6 py-3.5 rounded-xl border border-white/15 transition-all">
+              <span>Ver Demos Interactivas</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- PREGUNTAS FRECUENTES -->
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 pt-4">
+          Preguntas frecuentes
+        </h2>
+        <div class="space-y-4">
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Es obligatorio poner el QR Data Fiscal de ARCA (ex AFIP) en mi página web?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Sí, corresponde a todos los contribuyentes en Argentina que realicen operaciones de venta de bienes o prestación de servicios a través de sitios web. Se genera el Formulario 960/D desde tu cuenta con Clave Fiscal y se enlaza en el pie de página de tu sitio.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Cómo saco el código HTML del Data Fiscal desde ARCA?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Ingresás con CUIT y Clave Fiscal al portal de ARCA, habilitás el servicio Formulario 960/D Data Fiscal, declarás la URL exacta de tu sitio web y copiás el enlace oficial del QR para insertarlo en el footer de tu página.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Qué sitios deben tener el Botón de Arrepentimiento en Argentina?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">La Resolución 424/2020 de Defensa del Consumidor exige que todo comercio que venda productos o servicios online a consumidores finales incluya un Botón de Arrepentimiento visible en el primer acceso, sin obligar a crear usuario ni iniciar sesión.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Cuánto tiempo tiene un cliente para usar el Botón de Arrepentimiento?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">La Ley 24.240 otorga 10 días corridos desde la compra o la recepción del producto para revocar la operación sin costo. Al completar el pedido de arrepentimiento, el comercio debe responder con un código de gestión dentro de las 24 horas.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Qué pasa si mi web solo muestra servicios y cierra consultas por WhatsApp?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Si tu web no procesa cobros directos online, igual suma credibilidad colocar tu Data Fiscal en el footer, tus datos reales de contacto, localidad y una página clara de Términos y Condiciones para transmitir respaldo comercial.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Poner Data Fiscal y avisos legales ayuda también al posicionamiento y la confianza?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Sí. Google evalúa señales de confianza y transparencia del negocio (identidad clara, datos de contacto verificables y políticas visibles), y además reduce el miedo del comprador argentino al transferir o pagar online.</p>
+          </details>
+        </div>
+
+      </div>
+
+      <!-- Modulo Google Preferred Source (Fuente Preferida en Google) -->
+      <div class="mt-12 p-6 sm:p-7 rounded-3xl bg-neutral-50/80 border border-black/[0.06] shadow-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 not-prose">
+        <div class="flex items-start sm:items-center gap-4">
+          <div class="w-10 h-10 rounded-2xl bg-white border border-black/[0.08] shadow-2xs flex items-center justify-center flex-shrink-0">
+            <svg aria-hidden="true" class="w-5 h-5" viewBox="0 0 24 24">
+              <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+              <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+              <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/>
+              <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/>
+            </svg>
+          </div>
+          <div>
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 text-[10px] font-bold uppercase tracking-wider mb-1 border border-emerald-100/80">
+              Google Search &amp; AI Overviews
+            </div>
+            <h4 class="font-bold text-sm sm:text-base text-neutral-900 tracking-tight">¿Te resultó útil esta guía de erikwebsite.com?</h4>
+            <p class="text-xs text-neutral-500 leading-relaxed max-w-xl">
+              Agreganos como <strong>fuente preferida</strong> en Google para que nuestros tutoriales de diseño web y SEO aparezcan prioritarios con la etiqueta «Preferida» en tus búsquedas y respuestas de IA.
+            </p>
+          </div>
+        </div>
+        <div class="flex-shrink-0 w-full sm:w-auto flex justify-start sm:justify-end">
+          <div google-add-preferred-source-btn data-theme="light" data-lang="es"></div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#161617] text-neutral-400 py-10 border-t border-white/[0.08] text-xs overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-5 text-center sm:text-left">
+        <div class="space-y-1">
+          <a href="/" class="font-display font-semibold text-white tracking-tight text-sm hover:text-emerald-400 transition-colors">
+            erikwebsite.com
+          </a>
+          <p class="text-neutral-400 text-xs">
+            Diseño web a medida y consultoría SEO técnica en Argentina.
+          </p>
+          <p class="text-neutral-400 text-xs pt-0.5">
+            <a href="tel:+5492645185359" class="text-neutral-200 hover:text-emerald-400 transition-colors">+54 9 264 518-5359</a>
+            <span class="mx-1.5 text-neutral-600">·</span>
+            <!--email_off--><a href="mailto:erik@erikwebsite.com" class="text-neutral-200 hover:text-emerald-400 transition-colors">erik@erikwebsite.com</a><!--/email_off-->
+          </p>
+        </div>
+        <nav aria-label="Navegación del pie de página" class="flex flex-wrap items-center justify-center sm:justify-end gap-x-6 gap-y-2.5 text-xs">
+          <a href="/" class="text-neutral-300 hover:text-white transition-colors">Inicio</a>
+          <a href="/demos/" class="text-neutral-300 hover:text-white transition-colors">Demos</a>
+          <a href="/auditoria-seo/" class="text-emerald-400 hover:text-emerald-300 font-medium transition-colors">Auditoría SEO</a>
+          <a href="/san-juan/" class="text-neutral-300 hover:text-white transition-colors">San Juan</a>
+          <a href="/blog/" class="text-neutral-300 hover:text-white transition-colors">Blog</a>
+          <a href="/terminos" class="text-neutral-400 hover:text-white transition-colors">Términos y Condiciones</a>
+        </nav>
+      </div>
+      <div class="mt-8 pt-6 border-t border-white/[0.08] flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left text-[11px] text-neutral-500">
+        <p>© 2026 erikwebsite.com · Erik Ladstatter. Todos los derechos reservados.</p>
+        <p>San Juan, Argentina • Diseñado y optimizado para celulares.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

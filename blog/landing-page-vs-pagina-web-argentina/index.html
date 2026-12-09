@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <!-- Filtro de Trafico Interno (Capa 1: ?soy_erik=1 / localhost / localStorage) -->
+  <script id="ew-internal-filter">
+    (function() {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik');
+        if (mode === '1') {
+          localStorage.setItem('ew_ignore_analytics', '1');
+        } else if (mode === '0') {
+          localStorage.removeItem('ew_ignore_analytics');
+        }
+        if (
+          window.location.hostname === 'localhost' ||
+          window.location.hostname === '127.0.0.1' ||
+          localStorage.getItem('ew_ignore_analytics') === '1'
+        ) {
+          window._ewIgnoreAnalytics = true;
+          window['ga-disable-G-KWD0WYVK4J'] = true;
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page vs. Página Web: Cuál Elegir en Argentina 2026</title>
+  <meta name="description" content="Diferencias reales entre una Landing Page ($150.000 ARS) y una web institucional multipágina en Argentina: precios, SEO, conversión y cuándo elegir cada una.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://erikwebsite.com/blog/landing-page-vs-pagina-web-argentina/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Landing Page vs. Página Web: Cuál Elegir en Argentina 2026">
+  <meta property="og:description" content="Diferencias reales entre una Landing Page ($150.000 ARS) y una web institucional multipágina en Argentina: precios, SEO, conversión y cuándo elegir cada una.">
+  <meta property="og:url" content="https://erikwebsite.com/blog/landing-page-vs-pagina-web-argentina/">
+  <meta property="og:image" content="https://erikwebsite.com/images/guia_landing_page_vs_pagina_web.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Erik Website">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Landing Page vs. Página Web: Cuál Elegir en Argentina 2026">
+  <meta name="twitter:description" content="Diferencias reales entre una Landing Page ($150.000 ARS) y una web institucional multipágina en Argentina: precios, SEO, conversión y cuándo elegir cada una.">
+  <meta name="twitter:image" content="https://erikwebsite.com/images/guia_landing_page_vs_pagina_web.png">
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/styles/main.css">
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1143177121539028');
+    if (!window._ewIgnoreAnalytics) fbq('track', 'PageView');
+  </script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWD0WYVK4J"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (!window._ewIgnoreAnalytics) {
+      gtag('js', new Date());
+      gtag('config', 'G-KWD0WYVK4J');
+    }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "Landing Page vs. Página Web Institucional: Diferencias Reales",
+        "description": "Diferencias reales entre una Landing Page ($150.000 ARS) y una web institucional multipágina en Argentina: precios, SEO, conversión y cuándo elegir cada una.",
+        "url": "https://erikwebsite.com/blog/landing-page-vs-pagina-web-argentina/",
+        "datePublished": "2026-12-09T12:50:00-03:00",
+        "dateModified": "2026-12-09T12:50:00-03:00",
+        "image": "https://erikwebsite.com/images/guia_landing_page_vs_pagina_web.png",
+        "author": {
+          "@type": "Person",
+          "name": "Erik Ladstatter",
+          "url": "https://erikwebsite.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Erik Website",
+          "url": "https://erikwebsite.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://erikwebsite.com/images/logo_erikwebsite_ig.png"
+          }
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://erikwebsite.com/blog/landing-page-vs-pagina-web-argentina/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://erikwebsite.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://erikwebsite.com/blog/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Landing Page vs. Página Web",
+            "item": "https://erikwebsite.com/blog/landing-page-vs-pagina-web-argentina/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Cuál es la diferencia principal entre una Landing Page y una página web multipágina?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Una Landing Page concentra toda tu propuesta en una sola URL diseñada para generar una acción concreta (por ejemplo, una consulta por WhatsApp o una reserva). Una página web multipágina separa cada servicio, especialidad o destino en URLs independientes para captar búsquedas distintas en Google."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué conviene si hago anuncios en Instagram, Facebook o Google Ads?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Para tráfico pago conviene siempre una Landing Page enfocada en un solo objetivo. Quita menús que distraen al visitante, carga en menos de un segundo en 4G y convierte un porcentaje mayor de clics en mensajes de WhatsApp."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Una Landing Page de 1 sección puede aparecer en Google y Google Maps?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Para un negocio local con un servicio principal (por ejemplo un consultorio odontológico, estudio jurídico general o salón de eventos en una ciudad), una Landing bien optimizada y conectada a Google Maps compite muy bien. Si querés posicionar 8 o 15 servicios distintos por separado, conviene pasar a multipágina."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto cuesta una Landing Page frente a un sitio multipágina en Argentina?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "En Erik Website una Landing Page o web de 1 sección cuesta $150.000 ARS pago único (entrega en 3 a 5 días hábiles) más mantenimiento opcional de $20.000 ARS/mes desde el segundo mes. Un sitio multipágina con varias páginas individuales o catálogo turístico se cotiza a medida según la cantidad de pantallas y funciones."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Puedo empezar hoy con una Landing Page y ampliarla a multipágina más adelante?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, es la estrategia más inteligente para la mayoría de las PyMEs. Arrancás rápido con $150.000 ARS, validás consultas reales desde Google Maps y anuncios, y a medida que crecés sumás páginas individuales para cada servicio o ciudad sobre el mismo dominio."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué formato conviene para una agencia de viajes, inmobiliaria grande o empresa B2B?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cuando vendés muchos destinos, propiedades o unidades de negocio distintas, un sitio multipágina con estructura Madre a Hijas rinde mucho mejor en posicionamiento orgánico y en claridad comercial para el comprador."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- Google Preferred Sources (Subscribe with Google) -->
+  <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
+</head>
+<body class="bg-[#fafafa] text-slate-900 font-sans antialiased">
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1143177121539028&ev=PageView&noscript=1" alt="" />
+  </noscript>
+
+  <header id="main-nav" class="sticky top-0 z-50 transition-all duration-300 bg-white/90 backdrop-blur-md border-b border-black/[0.06]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="/" class="font-display font-bold text-lg sm:text-xl text-neutral-900 tracking-tight flex items-center">
+        <span>Erik <span class="text-emerald-600">Website</span></span>
+      </a>
+
+      <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-6 text-[13px] font-medium text-neutral-600 tracking-tight">
+        <a href="/" class="hover:text-neutral-900 transition-colors">Inicio</a>
+        <a href="/auditoria-seo/" class="hover:text-emerald-700 transition-colors font-semibold text-emerald-600">Auditoría SEO</a>
+        <a href="/san-juan/" class="hover:text-emerald-700 transition-colors font-semibold text-neutral-600">San Juan</a>
+        <a href="/blog/" class="text-emerald-700 font-semibold border-b-2 border-emerald-600 pb-0.5">Blog</a>
+      </nav>
+
+      <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20Le%C3%AD%20tu%20gu%C3%ADa%20de%20Landing%20Page%20vs.%20P%C3%A1gina%20Web%20y%20quiero%20ver%20qu%C3%A9%20formato%20conviene%20para%20mi%20negocio."
+         target="_blank"
+         rel="noopener noreferrer"
+         class="inline-flex items-center gap-2 bg-gradient-to-b from-emerald-500 to-emerald-600 shadow-[0_4px_12px_rgba(16,185,129,0.28)] hover:brightness-105 active:scale-[0.98] text-white font-semibold text-xs sm:text-sm px-4 py-2 rounded-full transition-all duration-150 cursor-pointer whitespace-nowrap">
+        <svg aria-hidden="true" class="w-4 h-4 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
+        </svg>
+        <span>Consultar por WhatsApp</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+    <nav aria-label="Breadcrumb" class="text-xs text-slate-500 mb-6 flex items-center gap-2 flex-wrap">
+      <a href="/" class="hover:text-emerald-700">Inicio</a>
+      <span>/</span>
+      <a href="/blog/" class="hover:text-emerald-700">Blog</a>
+      <span>/</span>
+      <span class="text-slate-700 font-medium">Landing Page vs. Página Web</span>
+    </nav>
+
+    <article>
+      <header class="mb-8">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800">
+            Landing vs. Multipágina
+          </span>
+          <span class="text-xs text-slate-400">Actualizado 9 de diciembre de 2026 · 6 min de lectura</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-4xl font-extrabold font-display tracking-tight text-slate-900 leading-[1.15] mb-6">
+          Landing Page vs. Página Web Institucional: Diferencias Reales
+        </h1>
+
+        <!-- BLOQUE DE RESPUESTA DIRECTA AEO / GEO -->
+        <div class="p-5 sm:p-6 rounded-2xl bg-emerald-50/70 border border-emerald-200/80 mb-8">
+          <p class="text-xs font-bold uppercase tracking-wider text-emerald-800 mb-2">
+            Respuesta Directa
+          </p>
+          <p class="text-sm sm:text-base text-slate-800 leading-relaxed">
+            La diferencia entre una <strong>Landing Page vs. página web institucional</strong> está en el foco y la cantidad de URLs: una Landing reúne tu oferta, pruebas y botón de WhatsApp en una sola hoja rápida ($150.000 ARS pago único) para convertir clics de anuncios y Google Maps; una web multipágina crea páginas separadas para cada servicio o catálogo cuando necesitás atacar varias búsquedas en Google.
+          </p>
+        </div>
+
+        <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-900">
+          <img src="/images/guia_landing_page_vs_pagina_web.png"
+               alt="Comparación visual sobre escritorio entre una Landing Page de conversión en celular y una página web multipágina en laptop"
+               width="1200" height="675"
+               loading="eager" decoding="async"
+               class="w-full h-auto object-cover">
+        </figure>
+      </header>
+
+      <div class="prose prose-slate max-w-none space-y-6 text-base leading-relaxed">
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          1. Por qué elegir mal el formato te hace pagar de más o perder clics
+        </h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Muchas veces un profesional o comercio pide presupuesto para "una página web completa de 10 secciones" cuando en realidad solo quiere mandar tráfico desde Instagram o Google Maps hacia su WhatsApp. Termina pagando el triple y esperando un mes por páginas internas que nadie lee.
+        </p>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Al revés también ocurre: una agencia de viajes con 30 destinos o un estudio jurídico con 6 fueros distintos intenta meter todo en una sola página corta y después se pregunta por qué Google no la muestra cuando alguien busca un servicio puntual. Elegir el formato correcto desde el primer día ahorra presupuesto y acelera el retorno.
+        </p>
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          2. Tabla comparativa: Landing Page vs. Web Multipágina en Argentina
+        </h2>
+        <div class="overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-xs">
+          <table class="w-full text-left text-sm text-slate-700 bg-white">
+            <thead class="bg-slate-900 text-white text-xs uppercase">
+              <tr>
+                <th class="px-4 py-3.5">Criterio</th>
+                <th class="px-4 py-3.5 text-emerald-300">Landing Page (1 sección)</th>
+                <th class="px-4 py-3.5">Web Institucional Multipágina</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200">
+              <tr>
+                <td class="px-4 py-3.5 font-semibold text-slate-900">Objetivo principal</td>
+                <td class="px-4 py-3.5">Convertir visitas en consultas por WhatsApp, turnos o ventas de una oferta</td>
+                <td class="px-4 py-3.5">Posicionar múltiples servicios, destinos o catálogos en URLs separadas</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3.5 font-semibold text-slate-900">Cantidad de páginas</td>
+                <td class="px-4 py-3.5">1 URL larga y estructurada en bloques claros</td>
+                <td class="px-4 py-3.5">5 a 30+ páginas individuales con jerarquía SEO</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3.5 font-semibold text-slate-900">Rendimiento en Ads</td>
+                <td class="px-4 py-3.5 font-semibold text-emerald-700">Óptimo: cero fugas ni menús que distraigan</td>
+                <td class="px-4 py-3.5">Bueno si cada anuncio aterriza en su página específica</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3.5 font-semibold text-slate-900">Plazo de entrega</td>
+                <td class="px-4 py-3.5">3 a 5 días hábiles</td>
+                <td class="px-4 py-3.5">10 a 15 días hábiles según alcance</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3.5 font-semibold text-slate-900">Inversión orientativa</td>
+                <td class="px-4 py-3.5 font-semibold text-emerald-700">$150.000 ARS pago único + $20k/mes opcional</td>
+                <td class="px-4 py-3.5">Presupuesto a medida según volumen de páginas</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          3. Cuándo conviene una Landing Page (90% de los comercios y profesionales)
+        </h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          La Landing Page comercial de 1 sección (como los modelos que podés probar en vivo en nuestro <a href="/demos/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">catálogo de 15 demos interactivas</a>) es la mejor elección si cumplís cualquiera de estas condiciones:
+        </p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Vendés un servicio local o profesional:</strong> odontólogos, abogados, contadores, estéticas, estudios de pilates, oficios, catering o salones.</li>
+          <li><strong>Hacés pauta en Instagram, Facebook o Google Ads:</strong> el usuario llega, entiende tu precio o diferencial en diez segundos y toca el botón de WhatsApp.</li>
+          <li><strong>Vendés un infoproducto o servicio puntual:</strong> para cursos o asesorías conviene el formato que explicamos en nuestra guía sobre <a href="/blog/que-es-un-funnel-de-ventas-para-que-sirve-argentina/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">qué es un funnel de ventas</a> y nuestra <a href="/demos/funnel/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">demo modo funnel</a>.</li>
+          <li><strong>Querés salir rápido sin inmovilizar capital:</strong> con $150.000 ARS pago único y el primer mes de mantenimiento gratis empezás a medir consultas reales esta misma semana.</li>
+        </ul>
+
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 mt-10 mb-4">
+          4. Cuándo sí necesitás una Página Web Multipágina a medida
+        </h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Pasar a una arquitectura multipágina tiene sentido real cuando tu negocio maneja varias líneas distintas que la gente busca por separado en Google. Por ejemplo:
+        </p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Agencias de viajes y turismo:</strong> necesitás páginas separadas por destino (San Juan, Argentina, Internacional) y fichas individuales de cada salida, como nuestra <a href="/demos/agencia-viajes/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">demo multipágina para agencias de viajes</a>.</li>
+          <li><strong>Empresas B2B o estudios con muchas especialidades:</strong> cada especialidad merece su propio título, preguntas frecuentes y URL para competir en Google sin mezclarse.</li>
+          <li><strong>Catálogos grandes con filtros complejos:</strong> distribuidoras o marcas con muchas líneas de producto que requieren navegación por categorías.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Si todavía tenés dudas sobre presupuestos que recibiste, podés revisar nuestra guía de <a href="/blog/presupuesto-diseno-web-argentina/" class="text-emerald-700 font-semibold underline hover:text-emerald-800">qué debe incluir un presupuesto web</a> o probar el <a href="/#cotizador" class="text-emerald-700 font-semibold underline hover:text-emerald-800">cotizador express en 15 segundos</a> en nuestra portada.
+        </p>
+
+        <!-- CTA COMERCIAL -->
+        <div class="my-10 p-6 sm:p-8 rounded-3xl bg-slate-900 text-white border border-slate-800 shadow-xl not-prose">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-400 mb-2">
+            Asesoramiento Directo Sin Vueltas
+          </span>
+          <h3 class="text-xl sm:text-2xl font-extrabold font-display mb-3">
+            ¿No sabés si tu negocio necesita Landing de $150.000 o web multipágina?
+          </h3>
+          <p class="text-slate-300 text-sm leading-relaxed mb-6">
+            Contame en dos líneas a qué te dedicás por WhatsApp y te digo con honestidad qué formato te va a rendir mejor sin hacerte gastar en páginas que no necesitás.
+          </p>
+          <div class="flex flex-col sm:flex-row items-center gap-3.5">
+            <a href="https://wa.me/5492645185359?text=Hola%20Erik!%20Quiero%20saber%20si%20a%20mi%20negocio%20le%20conviene%20una%20Landing%20de%20%24150.000%20o%20una%20web%20multip%C3%A1gina."
+               target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm px-6 py-3.5 rounded-xl transition-all cursor-pointer shadow-lg">
+              <span>Consultar por WhatsApp</span>
+            </a>
+            <a href="/demos/"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 text-white font-semibold text-sm px-6 py-3.5 rounded-xl border border-white/15 transition-all">
+              <span>Explorar Demos por Rubro</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- PREGUNTAS FRECUENTES -->
+        <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 pt-4">
+          Preguntas frecuentes
+        </h2>
+        <div class="space-y-4">
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Cuál es la diferencia principal entre una Landing Page y una página web multipágina?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Una Landing Page concentra toda tu propuesta en una sola URL diseñada para generar una acción concreta (por ejemplo, una consulta por WhatsApp o una reserva). Una página web multipágina separa cada servicio, especialidad o destino en URLs independientes para captar búsquedas distintas en Google.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Qué conviene si hago anuncios en Instagram, Facebook o Google Ads?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Para tráfico pago conviene siempre una Landing Page enfocada en un solo objetivo. Quita menús que distraen al visitante, carga en menos de un segundo en 4G y convierte un porcentaje mayor de clics en mensajes de WhatsApp.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Una Landing Page de 1 sección puede aparecer en Google y Google Maps?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Sí. Para un negocio local con un servicio principal (por ejemplo un consultorio odontológico, estudio jurídico general o salón de eventos en una ciudad), una Landing bien optimizada y conectada a Google Maps compite muy bien. Si querés posicionar 8 o 15 servicios distintos por separado, conviene pasar a multipágina.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Cuánto cuesta una Landing Page frente a un sitio multipágina en Argentina?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">En Erik Website una Landing Page o web de 1 sección cuesta $150.000 ARS pago único (entrega en 3 a 5 días hábiles) más mantenimiento opcional de $20.000 ARS/mes desde el segundo mes. Un sitio multipágina con varias páginas individuales o catálogo turístico se cotiza a medida según la cantidad de pantallas y funciones.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Puedo empezar hoy con una Landing Page y ampliarla a multipágina más adelante?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Sí, es la estrategia más inteligente para la mayoría de las PyMEs. Arrancás rápido con $150.000 ARS, validás consultas reales desde Google Maps y anuncios, y a medida que crecés sumás páginas individuales para cada servicio o ciudad sobre el mismo dominio.</p>
+          </details>
+          <details name="faq-accordion" class="group p-5 rounded-2xl bg-white border border-slate-200 transition-all">
+            <summary class="font-display font-bold text-slate-900 text-base cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>¿Qué formato conviene para una agencia de viajes, inmobiliaria grande o empresa B2B?</span>
+              <span class="text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
+            </summary>
+            <p class="text-sm text-slate-600 mt-3">Cuando vendés muchos destinos, propiedades o unidades de negocio distintas, un sitio multipágina con estructura Madre a Hijas rinde mucho mejor en posicionamiento orgánico y en claridad comercial para el comprador.</p>
+          </details>
+        </div>
+
+      </div>
+
+      <!-- Modulo Google Preferred Source (Fuente Preferida en Google) -->
+      <div class="mt-12 p-6 sm:p-7 rounded-3xl bg-neutral-50/80 border border-black/[0.06] shadow-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 not-prose">
+        <div class="flex items-start sm:items-center gap-4">
+          <div class="w-10 h-10 rounded-2xl bg-white border border-black/[0.08] shadow-2xs flex items-center justify-center flex-shrink-0">
+            <svg aria-hidden="true" class="w-5 h-5" viewBox="0 0 24 24">
+              <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+              <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+              <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/>
+              <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/>
+            </svg>
+          </div>
+          <div>
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 text-[10px] font-bold uppercase tracking-wider mb-1 border border-emerald-100/80">
+              Google Search &amp; AI Overviews
+            </div>
+            <h4 class="font-bold text-sm sm:text-base text-neutral-900 tracking-tight">¿Te resultó útil esta guía de erikwebsite.com?</h4>
+            <p class="text-xs text-neutral-500 leading-relaxed max-w-xl">
+              Agreganos como <strong>fuente preferida</strong> en Google para que nuestros tutoriales de diseño web y SEO aparezcan prioritarios con la etiqueta «Preferida» en tus búsquedas y respuestas de IA.
+            </p>
+          </div>
+        </div>
+        <div class="flex-shrink-0 w-full sm:w-auto flex justify-start sm:justify-end">
+          <div google-add-preferred-source-btn data-theme="light" data-lang="es"></div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#161617] text-neutral-400 py-10 border-t border-white/[0.08] text-xs overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-5 text-center sm:text-left">
+        <div class="space-y-1">
+          <a href="/" class="font-display font-semibold text-white tracking-tight text-sm hover:text-emerald-400 transition-colors">
+            erikwebsite.com
+          </a>
+          <p class="text-neutral-400 text-xs">
+            Diseño web a medida y consultoría SEO técnica en Argentina.
+          </p>
+          <p class="text-neutral-400 text-xs pt-0.5">
+            <a href="tel:+5492645185359" class="text-neutral-200 hover:text-emerald-400 transition-colors">+54 9 264 518-5359</a>
+            <span class="mx-1.5 text-neutral-600">·</span>
+            <!--email_off--><a href="mailto:erik@erikwebsite.com" class="text-neutral-200 hover:text-emerald-400 transition-colors">erik@erikwebsite.com</a><!--/email_off-->
+          </p>
+        </div>
+        <nav aria-label="Navegación del pie de página" class="flex flex-wrap items-center justify-center sm:justify-end gap-x-6 gap-y-2.5 text-xs">
+          <a href="/" class="text-neutral-300 hover:text-white transition-colors">Inicio</a>
+          <a href="/demos/" class="text-neutral-300 hover:text-white transition-colors">Demos</a>
+          <a href="/auditoria-seo/" class="text-emerald-400 hover:text-emerald-300 font-medium transition-colors">Auditoría SEO</a>
+          <a href="/san-juan/" class="text-neutral-300 hover:text-white transition-colors">San Juan</a>
+          <a href="/blog/" class="text-neutral-300 hover:text-white transition-colors">Blog</a>
+          <a href="/terminos" class="text-neutral-400 hover:text-white transition-colors">Términos y Condiciones</a>
+        </nav>
+      </div>
+      <div class="mt-8 pt-6 border-t border-white/[0.08] flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left text-[11px] text-neutral-500">
+        <p>© 2026 erikwebsite.com · Erik Ladstatter. Todos los derechos reservados.</p>
+        <p>San Juan, Argentina • Diseñado y optimizado para celulares.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
